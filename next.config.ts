@@ -39,6 +39,12 @@ const nextConfig: NextConfig = {
         destination: "/:locale/zonas/el-campello",
         statusCode: 301,
       },
+      // "Bussot" -> "Busot" (official spelling); old slug kept alive.
+      {
+        source: "/:locale(es|en)/zonas/bussot",
+        destination: "/:locale/zonas/busot",
+        statusCode: 301,
+      },
     ];
   },
   experimental: {

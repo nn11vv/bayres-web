@@ -1,4 +1,4 @@
-import { SITE } from "@/lib/constants";
+import { SITE, REGULAR_AREA_NAMES } from "@/lib/constants";
 
 type Props = {
   serviceName: string;
@@ -20,10 +20,10 @@ export default function SchemaService({
     description,
     serviceType: serviceName,
     url,
-    areaServed: {
-      "@type": "State",
-      name: "Alicante",
-    },
+    areaServed: Object.values(REGULAR_AREA_NAMES).map((name) => ({
+      "@type": "City",
+      name,
+    })),
     provider: {
       "@id": `${SITE.domain}/#business`,
     },

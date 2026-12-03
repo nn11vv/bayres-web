@@ -86,10 +86,9 @@ export default async function NosotrosPage({
             </p>
             <p>
               Trabajamos en Alicante y alrededores — Alicante, San
-              Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El
-              Campello, Mutxamel, Bussot, Villajoyosa y Benidorm — y
-              atendemos consultas en zonas ampliadas como Jávea y
-              Altea. Buena parte de nuestros clientes son residentes
+              Vicente del Raspeig, San Juan de Alicante, Playa de San Juan, El
+              Campello, Mutxamel, Busot y Villajoyosa — y atendemos bajo
+              consulta en Benidorm, Altea y Jávea. Buena parte de nuestros clientes son residentes
               británicos y nórdicos de la zona, así que también atendemos en
               inglés sin problema.
             </p>
@@ -135,10 +134,9 @@ export default async function NosotrosPage({
             </p>
             <p>
               We work in and around Alicante — Alicante, San
-              Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El
-              Campello, Mutxamel, Bussot, Villajoyosa and Benidorm — and take
-              enquiries from extended areas like Jávea and
-              Altea. A good share of our customers are British and
+              Vicente del Raspeig, San Juan de Alicante, Playa de San Juan, El
+              Campello, Mutxamel, Busot and Villajoyosa — and take enquiries
+              on request from Benidorm, Altea and Jávea. A good share of our customers are British and
               Nordic residents of the area, so we handle English calls and
               visits without any issue.
             </p>

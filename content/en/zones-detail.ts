@@ -61,7 +61,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Regular service in the area",
     },
     intro:
-      "San Juan de Alicante is its own municipality, next to Playa San Juan. We cover it regularly, both private homes and residents' communities.\n\nIf you need repairs, installation or made-to-measure fly screens in San Juan de Alicante, get in touch and we'll arrange a visit.",
+      "San Juan de Alicante is its own municipality, next to Playa San Juan. We cover it regularly, both private homes and residents' communities.\n\nNot to be confused with Playa de San Juan: San Juan de Alicante (Sant Joan d'Alacant) is a separate municipality, and Playa de San Juan has its own page.\n\nIf you need repairs, installation or made-to-measure fly screens in San Juan de Alicante, get in touch and we'll arrange a visit.",
     localContext: {
       title: "What we know about San Juan de Alicante",
       points: [
@@ -112,7 +112,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Regular service area",
     },
     intro:
-      "Playa San Juan is one of the areas we work in most: tall blocks of flats, sea views, and a salty breeze that doesn't do blinds any favours. The mechanism seizing up or the strap wearing out before its time is, by far, the most common issue we come across here.\n\nWe work in this area regularly, in both private flats and the residents' associations that run the tall buildings so typical of Playa San Juan. Most blinds here are aluminium, built to handle the coastal weather, but even aluminium struggles after years of salt exposure if the mechanism isn't looked after.\n\nPlaya San Juan also has a large community of foreign residents — British, Nordic, German — so in this particular area we use English almost as often as Spanish. From our base in Mutxamel we're there in 15-20 minutes, so when something's urgent in Playa San Juan we can usually sort it out quickly.\n\nBeyond repairs, we install a fair number of new fly screens here too — flats with sea views tend to want their windows open without letting insects in — and we motorise blinds for residents who'd rather not raise and lower them by hand several times a day.",
+      "Playa San Juan is one of the areas we work in most: tall blocks of flats, sea views, and a salty breeze that doesn't do blinds any favours. The mechanism seizing up or the strap wearing out before its time is, by far, the most common issue we come across here.\n\nWe work in this area regularly, in both private flats and the residents' associations that run the tall buildings so typical of Playa San Juan. Most blinds here are aluminium, built to handle the coastal weather, but even aluminium struggles after years of salt exposure if the mechanism isn't looked after.\n\nPlaya San Juan also has a large community of foreign residents — British, Nordic, German — so in this particular area we use English almost as often as Spanish. From our base in Mutxamel we're there in 15-20 minutes, so when something's urgent in Playa San Juan we can usually sort it out quickly.\n\nBeyond repairs, we install a fair number of new fly screens here too — flats with sea views tend to want their windows open without letting insects in — and we motorise blinds for residents who'd rather not raise and lower them by hand several times a day.\n\nNot to be confused with San Juan de Alicante (Sant Joan d'Alacant), which is a separate municipality with its own page.",
     localContext: {
       title: "What we know about Playa San Juan",
       points: [
@@ -353,18 +353,18 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
   },
 
-  bussot: {
-    name: "Bussot",
-    slug: "bussot",
+  busot: {
+    name: "Busot",
+    slug: "busot",
     hero: {
-      title: "Blind Repair in Bussot",
+      title: "Blind Repair in Busot",
       subtitle: "Installation and repairs inland from Alicante.",
       badge: "Regular service area",
     },
     intro:
-      "Bussot is a small inland village, and the type of work changes quite a bit compared to the coast: instead of one-off repairs, in Bussot we're asked more often for full installations, especially in detached houses where blinds were sometimes left unresolved during the build.\n\nBeing a rural area with bigger-than-average houses, the blinds tend to be larger too, which makes motorisation particularly useful here — raising a standard blind by hand is one thing, raising a large country-house one is another.\n\nWe're in Bussot in around 15 minutes from Mutxamel. It's not an area where we visit every day, but we know it well and have been working there regularly for years.\n\nIf you're building or renovating a property in Bussot and haven't decided on blinds yet, we're happy to talk you through the PVC and aluminium options before you buy anything.",
+      "Busot is a small inland village, and the type of work changes quite a bit compared to the coast: instead of one-off repairs, in Busot we're asked more often for full installations, especially in detached houses where blinds were sometimes left unresolved during the build.\n\nBeing a rural area with bigger-than-average houses, the blinds tend to be larger too, which makes motorisation particularly useful here — raising a standard blind by hand is one thing, raising a large country-house one is another.\n\nWe're in Busot in around 15 minutes from Mutxamel. It's not an area where we visit every day, but we know it well and have been working there regularly for years.\n\nIf you're building or renovating a property in Busot and haven't decided on blinds yet, we're happy to talk you through the PVC and aluminium options before you buy anything.",
     localContext: {
-      title: "What we know about Bussot",
+      title: "What we know about Busot",
       points: [
         "More demand for full installations than repairs: plenty of houses being built or renovated.",
         "Larger-than-average blinds, typical of the village's rural housing.",
@@ -386,26 +386,26 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         icon: "⚡",
         title: "Motorisation",
-        description: "Especially useful on the large blinds you tend to find in Bussot.",
+        description: "Especially useful on the large blinds you tend to find in Busot.",
       },
     ],
     faq: [
       {
-        question: "Do you install new blinds in properties being built in Bussot?",
+        question: "Do you install new blinds in properties being built in Busot?",
         answer:
           "Yes, it's one of the jobs we do most in the area. We talk you through the PVC and aluminium options before you decide.",
       },
       {
         question: "Do you handle oversized blinds?",
-        answer: "Yes, it's common in Bussot's houses. Motorisation tends to stand out a lot more than on a standard-sized blind.",
+        answer: "Yes, it's common in Busot's houses. Motorisation tends to stand out a lot more than on a standard-sized blind.",
       },
       {
-        question: "How quickly can you get to Bussot?",
+        question: "How quickly can you get to Busot?",
         answer: "Around 15 minutes from our base in Mutxamel.",
       },
     ],
     cta: {
-      title: "Building or renovating in Bussot?",
+      title: "Building or renovating in Busot?",
       subtitle: "We'll talk you through the options before you decide.",
     },
   },
@@ -415,56 +415,53 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     slug: "benidorm",
     hero: {
       title: "Blind Repair in Benidorm",
-      subtitle: "Blinds and fly screens for flats and residents' associations.",
-      badge: "Edge of our regular area",
+      subtitle: "Service on request, especially for residents' communities and multiple flats.",
+      badge: "On request",
     },
     intro:
-      "Benidorm is the furthest area from our usual radius — around 40-45 minutes from Mutxamel — but we still go regularly, especially to specific areas like Rincón de Loix and Cala Finestrat, where there's a good number of permanent foreign residents.\n\nThe city has a particular type of housing: plenty of holiday flats and residents' associations with high tenant turnover, which means blinds tend to wear out faster than usual. It's common for us to get a call to check several flats in the same building at once, especially before the high season.\n\nSince Benidorm sits at the edge of our usual area, for small one-off jobs we sometimes coordinate several visits in the city on the same day to make the trip worthwhile. For larger installations or multi-flat projects, going out on a dedicated visit is no problem at all.\n\nIf you manage a residents' association or several flats in Benidorm, tell us how many units need checking and we'll coordinate the visit as efficiently as possible for everyone.",
+      "Benidorm is outside our regular service area, but we take enquiries, especially from residents' communities or owners of several flats at once.\n\nFor a small one-off repair, tell us about it and we'll see whether we can coordinate it with other visits.",
     localContext: {
       title: "What we know about Benidorm",
       points: [
-        "Edge of our usual radius: 40-45 minutes from Mutxamel.",
-        "Plenty of holiday flats with high tenant turnover and faster blind wear.",
-        "Permanent foreign residents concentrated in areas like Rincón de Loix and Cala Finestrat.",
-        "We coordinate several visits on the same day when there are multiple flats or a whole building involved.",
+        "Outside our regular service area: on request.",
+        "We work with residents' communities and private homes.",
+        "For small jobs, we see whether we can coordinate them with other visits.",
       ],
     },
     servicesOffered: [
       {
         icon: "🪟",
         title: "Blind repair",
-        description: "For the faster wear typical of high-turnover holiday flats.",
+        description: "Straps, cords, spindles and motors replaced, on request.",
       },
       {
         icon: "🦟",
         title: "Made-to-measure fly screens",
-        description: "Fitted in both holiday flats and permanent homes.",
+        description: "Pleated, roller and fixed, on request.",
       },
       {
         icon: "⚡",
         title: "Motorisation",
-        description: "For residents' associations looking to upgrade several flats at once.",
+        description: "We automate existing blinds, on request.",
       },
     ],
     faq: [
       {
-        question: "Do you come to Benidorm even though it's far from your base?",
-        answer:
-          "Yes, we go regularly, especially to areas like Rincón de Loix and Cala Finestrat. For small one-off jobs, we sometimes coordinate several visits on the same day.",
+        question: "Do you come out to Benidorm even though it's far from your base?",
+        answer: "Yes, on request: tell us about the job and we'll let you know whether we can arrange it.",
       },
       {
-        question: "Do you work with residents' associations managing several flats?",
-        answer: "Yes, it's a common job in Benidorm. Tell us how many units need checking and we'll coordinate the visit efficiently.",
+        question: "Do you work with residents' communities with several flats?",
+        answer: "Yes. Tell us how many units need checking and we'll see how to arrange the visit.",
       },
       {
-        question: "Is there an English-speaking service in Benidorm?",
-        answer:
-          "Yes, there are plenty of permanent foreign residents in the city and we deal with English calls and visits without any issue.",
+        question: "Do you speak English in Benidorm?",
+        answer: "Yes, no problem.",
       },
     ],
     cta: {
       title: "Need help in Benidorm?",
-      subtitle: "Tell us about your flat or building and we'll coordinate the visit.",
+      subtitle: "Tell us about your flat or building and we'll let you know if we can come out.",
     },
   },
 
@@ -474,7 +471,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     hero: {
       title: "Blind Repair in Jávea",
       subtitle: "Service on request for larger jobs.",
-      badge: "Extended area · on request",
+      badge: "On request",
     },
     intro:
       "Jávea sits outside our usual working area, on the northern coast of the province, but we take on enquiries for larger jobs. It's an area with plenty of British residents and a fairly premium market, where higher-end blinds and fly screens tend to be the norm.\n\nWe don't travel to Jávea for a small one-off repair — the trip doesn't make sense for that — but we do for full installations or multi-property projects. If your enquiry fits that description, message us with the details and we'll see if we can arrange a visit.",
@@ -521,7 +518,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     hero: {
       title: "Blind Repair in Altea",
       subtitle: "Service on request for larger jobs.",
-      badge: "Extended area · on request",
+      badge: "On request",
     },
     intro:
       "Altea has a large international community and a very particular traditional architecture: houses with wooden blinds combined with more modern aluminium installations. It's a combination that takes knowing both materials well.\n\nAs with other extended areas, in Altea we take on enquiries on request, prioritising full installations or renovation projects over small one-off repairs. If you've got a traditionally built property and need to repair or replace wooden blinds, send us the details.",

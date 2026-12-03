@@ -1,4 +1,4 @@
-import type { BusinessInfo, Locale, Location, Service, ServiceSlug } from "./types";
+import type { BusinessInfo, Locale, Location, Service, ServiceSlug, ZoneSlug } from "./types";
 
 // Single number for calls and WhatsApp, in both locales — there is no
 // separate English line anymore.
@@ -10,9 +10,10 @@ export const WHATSAPP_EN = "https://wa.me/34695266981";
 
 export const DOMAIN = "https://persianasbayres.com";
 
-// Order = Mutxamel-centric coverage order (sede en Mutxamel), also drives
-// the home pills (components/home/Zones.tsx) and the "otras zonas
-// cercanas" picks on each zone page (app/[locale]/zonas/[zona]/page.tsx).
+// Order drives the home pills and /zonas cards (components/home/Zones.tsx,
+// app/[locale]/zonas/page.tsx) and the "otras zonas cercanas" picks on
+// each zone page. extended: false = group 1 "zona de servicio habitual";
+// extended: true = group 2 "bajo consulta".
 export const LOCATIONS: Location[] = [
   {
     slug: "alicante",
@@ -55,7 +56,7 @@ export const LOCATIONS: Location[] = [
     coordinates: { lat: 38.4089, lng: -0.4744 },
   },
   {
-    slug: "bussot",
+    slug: "busot",
     priority: 7,
     extended: false,
     coordinates: { lat: 38.4344, lng: -0.4394 },
@@ -66,25 +67,60 @@ export const LOCATIONS: Location[] = [
     extended: false,
     coordinates: { lat: 38.5077, lng: -0.2337 },
   },
+  // Group 2 — "bajo consulta" / "on request". Benidorm keeps its page
+  // and URL but is no longer part of the regular service area.
   {
     slug: "benidorm",
     priority: 9,
-    extended: false,
+    extended: true,
     coordinates: { lat: 38.5411, lng: -0.1225 },
   },
   {
-    slug: "javea",
-    priority: 10,
-    extended: true,
-    coordinates: { lat: 38.7897, lng: 0.1611 },
-  },
-  {
     slug: "altea",
-    priority: 11,
+    priority: 10,
     extended: true,
     coordinates: { lat: 38.5989, lng: -0.0517 },
   },
+  {
+    slug: "javea",
+    priority: 11,
+    extended: true,
+    coordinates: { lat: 38.7897, lng: 0.1611 },
+  },
 ];
+
+// Neighbourhoods named inside their parent municipality's page/card (no
+// pages or pills of their own). Proper nouns, same in both locales.
+export const NEIGHBOURHOODS: Partial<Record<ZoneSlug, string[]>> = {
+  alicante: ["Villafranqueza", "La Albufereta", "Cabo de las Huertas"],
+  mutxamel: ["Bonalba"],
+  "el-campello": ["Coveta Fumà", "Fabraquer"],
+};
+
+// Municipality display names for schema.org areaServed (group 1 only).
+export const REGULAR_AREA_NAMES: Record<Exclude<ZoneSlug, "benidorm" | "altea" | "javea">, string> = {
+  alicante: "Alicante",
+  "san-vicente-del-raspeig": "San Vicente del Raspeig",
+  "san-juan-de-alicante": "San Juan de Alicante",
+  "playa-san-juan": "Playa de San Juan",
+  "el-campello": "El Campello",
+  mutxamel: "Mutxamel",
+  busot: "Busot",
+  villajoyosa: "Villajoyosa",
+};
+
+// "Atendemos todos los barrios, incluidos X, Y y Z." — locale-aware list.
+export function neighbourhoodsSentence(slug: ZoneSlug, locale: Locale): string | null {
+  const list = NEIGHBOURHOODS[slug];
+  if (!list || list.length === 0) return null;
+  const joiner = locale === "es" ? " y " : " and ";
+  const joined =
+    list.length === 1 ? list[0] : `${list.slice(0, -1).join(", ")}${joiner}${list[list.length - 1]}`;
+  if (locale === "es") {
+    return `Atendemos todos los barrios, ${list.length === 1 ? "incluido" : "incluidos"} ${joined}.`;
+  }
+  return `We cover every neighbourhood, including ${joined}.`;
+}
 
 // Service URL slugs are per-locale so /en/servicios/* can carry its own
 // English paths (e.g. for Ads landing pages) independent of the Spanish

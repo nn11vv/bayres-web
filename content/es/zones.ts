@@ -9,11 +9,11 @@ const COPY: Record<string, { name: string; description: string }> = {
   },
   "san-juan-de-alicante": {
     // TODO: contenido genérico — reemplazar con detalle local real antes de publicar.
-    name: "San Juan de Alicante",
+    name: "San Juan de Alicante (Sant Joan d'Alacant)",
     description: "Servicio habitual en el municipio, junto a Playa San Juan.",
   },
   "playa-san-juan": {
-    name: "Playa San Juan",
+    name: "Playa de San Juan",
     description: "Nuestra zona de mayor actividad, a minutos de Mutxamel.",
   },
   "el-campello": {
@@ -28,21 +28,21 @@ const COPY: Record<string, { name: string; description: string }> = {
     name: "Alicante",
     description: "Cobertura en toda la ciudad y sus barrios.",
   },
-  bussot: {
-    name: "Bussot",
+  busot: {
+    name: "Busot",
     description: "Servicio habitual en el pueblo y alrededores.",
   },
   benidorm: {
     name: "Benidorm",
-    description: "Atendemos viviendas y comunidades de la zona.",
+    description: "Bajo consulta: consulta disponibilidad sin compromiso.",
   },
   javea: {
-    name: "Jávea",
-    description: "Zona ampliada: consulta disponibilidad sin compromiso.",
+    name: "Jávea (Xàbia)",
+    description: "Bajo consulta: consulta disponibilidad sin compromiso.",
   },
   altea: {
     name: "Altea",
-    description: "Zona ampliada: consulta disponibilidad sin compromiso.",
+    description: "Bajo consulta: consulta disponibilidad sin compromiso.",
   },
   villajoyosa: {
     name: "Villajoyosa",

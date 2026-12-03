@@ -38,7 +38,7 @@ export type ZoneSlug =
   | "playa-san-juan"
   | "el-campello"
   | "mutxamel"
-  | "bussot"
+  | "busot"
   | "villajoyosa"
   | "benidorm"
   | "javea"
@@ -94,7 +94,10 @@ export interface HomeContent {
     label: string;
     title: string;
     subtitle: string;
-    extendedNote: string;
+    regular: { badge: string; title: string };
+    onRequest: { badge: string; title: string };
+    /** Secondary line under the regular-area pills (neighbourhoods). */
+    neighbourhoodsNote: string;
   };
   contact: {
     label: string;

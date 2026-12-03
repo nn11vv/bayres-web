@@ -67,7 +67,7 @@ export const home: HomeContent = {
         icon: "pin",
         title: "Alicante y alrededores",
         description:
-          "Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El Campello, Mutxamel, Bussot, Villajoyosa y Benidorm. Tu barrio, nuestra zona.",
+          "Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa de San Juan, El Campello, Mutxamel, Busot y Villajoyosa. Tu barrio, nuestra zona.",
       },
     ],
   },
@@ -81,7 +81,10 @@ export const home: HomeContent = {
     label: "Dónde trabajamos",
     title: "Zonas de servicio en Alicante y alrededores",
     subtitle: "Zonas donde vamos habitualmente. Fuera de estas, consulta sin compromiso.",
-    extendedNote: "También atendemos, bajo consulta: Jávea y Altea.",
+    regular: { badge: "Zona de servicio habitual", title: "Alicante y área metropolitana" },
+    onRequest: { badge: "Bajo consulta", title: "Otras localidades" },
+    neighbourhoodsNote:
+      "Atendemos todos los barrios, incluidos Villafranqueza, La Albufereta y Cabo de las Huertas (Alicante), Bonalba (Mutxamel), y Coveta Fumà y Fabraquer (El Campello).",
   },
   contact: {
     label: "Contacto",

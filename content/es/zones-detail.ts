@@ -61,7 +61,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "San Juan de Alicante es un municipio propio, junto a Playa San Juan. Atendemos aquí de forma habitual, tanto viviendas como comunidades de vecinos.\n\nSi necesitas reparación, instalación o mosquiteras a medida en San Juan de Alicante, contáctanos y coordinamos una visita.",
+      "San Juan de Alicante es un municipio propio, junto a Playa San Juan. Atendemos aquí de forma habitual, tanto viviendas como comunidades de vecinos.\n\nNo hay que confundirlo con Playa de San Juan: San Juan de Alicante (Sant Joan d'Alacant) es un municipio aparte, y Playa de San Juan tiene su propia página.\n\nSi necesitas reparación, instalación o mosquiteras a medida en San Juan de Alicante, contáctanos y coordinamos una visita.",
     localContext: {
       title: "Lo que sabemos de San Juan de Alicante",
       points: [
@@ -112,7 +112,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "Playa San Juan es una de las zonas donde más trabajamos: bloques de pisos altos, mucha vista al mar y una brisa marina que no perdona a las persianas. Es habitual que la sal del aire termine gripando el mecanismo o desgastando la cinta antes de tiempo, y ese es justamente el problema que más nos encontramos cuando vamos a Playa San Juan.\n\nTrabajamos aquí de forma habitual, tanto en viviendas particulares como en comunidades de vecinos de los edificios altos que caracterizan la zona. La mayoría son persianas de aluminio, pensadas para aguantar el clima costero, pero incluso el aluminio sufre con los años si el mecanismo no se cuida.\n\nPlaya San Juan también tiene una comunidad grande de residentes extranjeros —ingleses, nórdicos, alemanes— y por eso en esta zona en particular la atención en inglés se usa casi tanto como en español. Desde nuestra base en Mutxamel llegamos en 15-20 minutos, así que cuando algo urge en Playa San Juan, normalmente podemos organizarnos rápido.\n\nAdemás de reparación, en Playa San Juan instalamos bastantes mosquiteras nuevas —los pisos con vistas al mar suelen querer tener las ventanas abiertas sin bichos— y motorizamos persianas para vecinos que ya no quieren subir y bajar a mano varias veces al día.",
+      "Playa San Juan es una de las zonas donde más trabajamos: bloques de pisos altos, mucha vista al mar y una brisa marina que no perdona a las persianas. Es habitual que la sal del aire termine gripando el mecanismo o desgastando la cinta antes de tiempo, y ese es justamente el problema que más nos encontramos cuando vamos a Playa San Juan.\n\nTrabajamos aquí de forma habitual, tanto en viviendas particulares como en comunidades de vecinos de los edificios altos que caracterizan la zona. La mayoría son persianas de aluminio, pensadas para aguantar el clima costero, pero incluso el aluminio sufre con los años si el mecanismo no se cuida.\n\nPlaya San Juan también tiene una comunidad grande de residentes extranjeros —ingleses, nórdicos, alemanes— y por eso en esta zona en particular la atención en inglés se usa casi tanto como en español. Desde nuestra base en Mutxamel llegamos en 15-20 minutos, así que cuando algo urge en Playa San Juan, normalmente podemos organizarnos rápido.\n\nAdemás de reparación, en Playa San Juan instalamos bastantes mosquiteras nuevas —los pisos con vistas al mar suelen querer tener las ventanas abiertas sin bichos— y motorizamos persianas para vecinos que ya no quieren subir y bajar a mano varias veces al día.\n\nNo hay que confundirla con San Juan de Alicante (Sant Joan d'Alacant), que es un municipio aparte y tiene su propia página.",
     localContext: {
       title: "Lo que sabemos de Playa San Juan",
       points: [
@@ -366,18 +366,18 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
   },
 
-  bussot: {
-    name: "Bussot",
-    slug: "bussot",
+  busot: {
+    name: "Busot",
+    slug: "busot",
     hero: {
-      title: "Persianista en Bussot",
+      title: "Persianista en Busot",
       subtitle: "Instalación y reparación en el interior de Alicante.",
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "Bussot es un pueblo pequeño del interior, y ahí el tipo de trabajo cambia bastante respecto a la costa: en lugar de reparaciones puntuales, en Bussot nos piden más instalaciones completas, sobre todo en chalets con persianas grandes que a veces se dejaron sin resolver durante la construcción de la vivienda.\n\nAl ser una zona rural con casas más grandes que la media, las persianas también suelen ser más grandes de lo habitual, lo que hace que la motorización sea especialmente útil aquí: no es lo mismo subir a mano una persiana estándar que una de chalet.\n\nLlegamos a Bussot en unos 15 minutos desde Mutxamel. No es una zona donde hagamos visitas todos los días, pero la conocemos bien y trabajamos ahí de forma habitual desde hace años.\n\nSi estás construyendo o reformando una vivienda en Bussot y todavía no decidiste qué persianas instalar, con gusto te explicamos las opciones de PVC y aluminio antes de que compres nada.",
+      "Busot es un pueblo pequeño del interior, y ahí el tipo de trabajo cambia bastante respecto a la costa: en lugar de reparaciones puntuales, en Busot nos piden más instalaciones completas, sobre todo en chalets con persianas grandes que a veces se dejaron sin resolver durante la construcción de la vivienda.\n\nAl ser una zona rural con casas más grandes que la media, las persianas también suelen ser más grandes de lo habitual, lo que hace que la motorización sea especialmente útil aquí: no es lo mismo subir a mano una persiana estándar que una de chalet.\n\nLlegamos a Busot en unos 15 minutos desde Mutxamel. No es una zona donde hagamos visitas todos los días, pero la conocemos bien y trabajamos ahí de forma habitual desde hace años.\n\nSi estás construyendo o reformando una vivienda en Busot y todavía no decidiste qué persianas instalar, con gusto te explicamos las opciones de PVC y aluminio antes de que compres nada.",
     localContext: {
-      title: "Lo que sabemos de Bussot",
+      title: "Lo que sabemos de Busot",
       points: [
         "Más demanda de instalación completa que de reparación: muchos chalets en construcción o reforma.",
         "Persianas de mayor tamaño de lo habitual, típicas de las viviendas rurales del pueblo.",
@@ -400,27 +400,27 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         icon: "⚡",
         title: "Motorización",
-        description: "Especialmente útil en las persianas grandes que se ven en Bussot.",
+        description: "Especialmente útil en las persianas grandes que se ven en Busot.",
       },
     ],
     faq: [
       {
-        question: "¿Instalan persianas nuevas en viviendas en construcción en Bussot?",
+        question: "¿Instalan persianas nuevas en viviendas en construcción en Busot?",
         answer:
           "Sí, es uno de los trabajos que más hacemos en la zona. Te explicamos las opciones de PVC y aluminio antes de decidir.",
       },
       {
         question: "¿Trabajan con persianas de gran tamaño?",
         answer:
-          "Sí, es habitual en los chalets de Bussot. Ahí la motorización suele notarse mucho más que en una persiana estándar.",
+          "Sí, es habitual en los chalets de Busot. Ahí la motorización suele notarse mucho más que en una persiana estándar.",
       },
       {
-        question: "¿Cuánto tardan en llegar a Bussot?",
+        question: "¿Cuánto tardan en llegar a Busot?",
         answer: "Unos 15 minutos desde nuestra base en Mutxamel.",
       },
     ],
     cta: {
-      title: "¿Estás construyendo o reformando en Bussot?",
+      title: "¿Estás construyendo o reformando en Busot?",
       subtitle: "Te explicamos las opciones antes de que decidas nada.",
     },
   },
@@ -430,57 +430,53 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     slug: "benidorm",
     hero: {
       title: "Persianista en Benidorm",
-      subtitle: "Persianas y mosquiteras en apartamentos y comunidades.",
-      badge: "Zona límite habitual",
+      subtitle: "Servicio bajo consulta, sobre todo para comunidades y varios apartamentos.",
+      badge: "Bajo consulta",
     },
     intro:
-      "Benidorm es la zona más alejada de nuestro radio habitual —unos 40-45 minutos desde Mutxamel— pero seguimos yendo de forma regular, sobre todo a zonas concretas como Rincón de Loix y Cala Finestrat, donde hay bastantes residentes extranjeros permanentes.\n\nLa ciudad tiene un tipo de vivienda particular: muchos apartamentos vacacionales y comunidades de propietarios con alta rotación de inquilinos, lo que hace que las persianas se desgasten más rápido de lo normal. Es habitual que nos llamen para revisar varios apartamentos del mismo edificio a la vez, sobre todo antes de temporada alta.\n\nComo Benidorm queda al límite de nuestra zona habitual, para trabajos puntuales pequeños a veces coordinamos varias visitas del mismo día en la ciudad para que tenga sentido el desplazamiento. Para instalaciones grandes o proyectos de varios apartamentos, no hay problema en ir de forma dedicada.\n\nSi administras una comunidad de propietarios o varios apartamentos en Benidorm, cuéntanos cuántas unidades necesitan revisión y coordinamos la visita de la forma más eficiente para todos.",
+      "Benidorm queda fuera de nuestra zona habitual, pero atendemos consultas, sobre todo de comunidades de propietarios o de varios apartamentos a la vez.\n\nPara una reparación pequeña puntual, cuéntanos el caso y vemos si podemos coordinarla con otras visitas.",
     localContext: {
       title: "Lo que sabemos de Benidorm",
       points: [
-        "Zona límite de nuestro radio habitual: 40-45 minutos desde Mutxamel.",
-        "Muchos apartamentos vacacionales con alta rotación de inquilinos y desgaste acelerado de persianas.",
-        "Residentes extranjeros permanentes concentrados en zonas como Rincón de Loix y Cala Finestrat.",
-        "Coordinamos varias visitas el mismo día cuando hay varios apartamentos o un edificio completo.",
+        "Fuera de nuestra zona habitual: atendemos bajo consulta.",
+        "Atendemos comunidades de propietarios y viviendas particulares.",
+        "Para trabajos pequeños, vemos si podemos coordinarlos con otras visitas.",
       ],
     },
     servicesOffered: [
       {
         icon: "🪟",
         title: "Reparación de persianas",
-        description: "Para el desgaste acelerado típico de apartamentos con alta rotación de inquilinos.",
+        description: "Cambio de cintas, correas, ejes y motores, bajo consulta.",
       },
       {
         icon: "🦟",
         title: "Mosquiteras a medida",
-        description: "Instalación en apartamentos vacacionales y viviendas permanentes.",
+        description: "Plisadas, enrollables y fijas, bajo consulta.",
       },
       {
         icon: "⚡",
         title: "Motorización",
-        description: "Para comunidades de propietarios que buscan mejorar varios apartamentos a la vez.",
+        description: "Automatizamos persianas existentes, bajo consulta.",
       },
     ],
     faq: [
       {
         question: "¿Vais a Benidorm aunque esté lejos de vuestra base?",
-        answer:
-          "Sí, vamos de forma habitual, sobre todo a zonas como Rincón de Loix y Cala Finestrat. Para trabajos puntuales pequeños, a veces coordinamos varias visitas el mismo día.",
+        answer: "Sí, bajo consulta: cuéntanos el caso y te decimos si podemos coordinarlo.",
       },
       {
         question: "¿Atienden comunidades de propietarios con varios apartamentos?",
-        answer:
-          "Sí, es un trabajo habitual en Benidorm. Cuéntanos cuántas unidades necesitan revisión y coordinamos la visita de forma eficiente.",
+        answer: "Sí. Cuéntanos cuántas unidades necesitan revisión y vemos cómo coordinar la visita.",
       },
       {
         question: "¿Hablan inglés en Benidorm?",
-        answer:
-          "Sí, hay bastantes residentes extranjeros permanentes en la ciudad y atendemos en inglés sin problema.",
+        answer: "Sí, sin problema.",
       },
     ],
     cta: {
       title: "¿Necesitas ayuda en Benidorm?",
-      subtitle: "Cuéntanos tu caso, particular o comunidad, y coordinamos la visita.",
+      subtitle: "Cuéntanos tu caso, particular o comunidad, y te decimos si podemos ir.",
     },
   },
 
@@ -490,7 +486,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     hero: {
       title: "Persianista en Jávea",
       subtitle: "Servicio bajo consulta para trabajos grandes.",
-      badge: "Zona ampliada · bajo consulta",
+      badge: "Bajo consulta",
     },
     intro:
       "Jávea queda fuera de nuestra zona de trabajo habitual, en la costa norte de la provincia, pero atendemos consultas para trabajos de cierto tamaño. Es una zona con mucho residente británico y un mercado bastante premium, donde suelen buscar persianas y mosquiteras de gama alta.\n\nNo vamos a Jávea para una reparación puntual pequeña —el desplazamiento no lo justifica— pero sí para instalaciones completas o proyectos de varias viviendas. Si tu consulta es de ese tipo, escríbenos contando qué necesitas y evaluamos si podemos coordinar una visita.",
@@ -537,7 +533,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     hero: {
       title: "Persianista en Altea",
       subtitle: "Servicio bajo consulta para trabajos grandes.",
-      badge: "Zona ampliada · bajo consulta",
+      badge: "Bajo consulta",
     },
     intro:
       "Altea es una zona con mucho residente internacional y arquitectura tradicional muy particular: casas con persianas de madera combinadas con instalaciones más modernas de aluminio. Es una combinación que requiere conocer bien ambos materiales.\n\nComo con otras zonas ampliadas, en Altea atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional y necesitas reemplazar o reparar persianas de madera, cuéntanos el caso con detalle.",

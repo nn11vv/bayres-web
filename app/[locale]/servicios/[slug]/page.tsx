@@ -9,7 +9,14 @@ import SchemaFAQ from "@/components/seo/SchemaFAQ";
 import SchemaBreadcrumb from "@/components/seo/SchemaBreadcrumb";
 import { getContent } from "@/lib/i18n";
 import { isLocale, DEFAULT_LOCALE } from "@/lib/i18n";
-import { SITE, SERVICES, LOCATIONS, serviceByLocaleSlug, servicePath } from "@/lib/constants";
+import {
+  SITE,
+  SERVICES,
+  LOCATIONS,
+  REGULAR_AREA_NAMES,
+  serviceByLocaleSlug,
+  servicePath,
+} from "@/lib/constants";
 import type { Locale, ServiceContent, ServiceFaqContent, ServiceSlug } from "@/lib/types";
 
 // Parent [locale] layout already generates one call of this per locale
@@ -281,10 +288,7 @@ export default async function ServiceDetailPage({
                 href={`/${locale}/zonas/${location.slug}`}
                 className="rounded-full border border-white/10 bg-white/[0.02] px-4 py-2 text-sm text-white/80 transition-colors hover:border-primary/30 hover:bg-white/5"
               >
-                {location.slug
-                  .split("-")
-                  .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-                  .join(" ")}
+                {REGULAR_AREA_NAMES[location.slug as keyof typeof REGULAR_AREA_NAMES]}
               </Link>
             ))}
           </div>
