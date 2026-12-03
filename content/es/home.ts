@@ -84,7 +84,7 @@ export const home: HomeContent = {
     regular: { badge: "Zona de servicio habitual", title: "Alicante y área metropolitana" },
     onRequest: { badge: "Bajo consulta", title: "Otras localidades" },
     neighbourhoodsNote:
-      "Atendemos todos los barrios, incluidos Villafranqueza, La Albufereta y Cabo de las Huertas (Alicante), Bonalba (Mutxamel), y Coveta Fumà y Fabraquer (El Campello).",
+      "Atendemos todos los barrios, incluidos Villafranqueza, La Albufereta y Cabo de las Huertas (Alicante), Bonalba (Mutxamel) y Coveta Fumà y Fabraquer (El Campello).",
   },
   contact: {
     label: "Contacto",

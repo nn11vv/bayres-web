@@ -84,7 +84,7 @@ export const home: HomeContent = {
     regular: { badge: "Regular service area", title: "Alicante and metropolitan area" },
     onRequest: { badge: "On request", title: "Other towns" },
     neighbourhoodsNote:
-      "We cover every neighbourhood, including Villafranqueza, La Albufereta and Cabo de las Huertas (Alicante), Bonalba (Mutxamel), and Coveta Fumà and Fabraquer (El Campello).",
+      "We cover every neighbourhood, including Villafranqueza, La Albufereta and Cabo de las Huertas (Alicante), Bonalba (Mutxamel) and Coveta Fumà and Fabraquer (El Campello).",
   },
   contact: {
     label: "Contact",

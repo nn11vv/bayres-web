@@ -4,13 +4,14 @@ export const gallery: GalleryContent = {
   label: "Our work",
   title: "On the job",
   subtitle: "Real photos from our day-to-day work.",
-  serviceTitle: "How we work, in pictures",
+  serviceTitle: "Our work",
   photos: [
     {
       src: "/fotos/equipo-bayres-montando-persiana-alicante-01.webp",
       width: 1600,
       height: 1067,
       alt: "Two members of the Persianas Bayres team fitting a blind shaft inside the roller box",
+      objectPosition: "50% 20%",
       services: ["persianas"],
     },
     {

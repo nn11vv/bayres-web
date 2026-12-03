@@ -223,6 +223,8 @@ export interface GalleryPhoto {
   width: number;
   height: number;
   alt: string;
+  /** CSS object-position for the cropped 4:3 tile (default: center). */
+  objectPosition?: string;
   /** Service pages that also show this photo. */
   services?: ServiceSlug[];
 }

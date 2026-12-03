@@ -100,7 +100,13 @@ export default async function ZonaPage({
   const labels = LABELS[locale];
 
   const currentLocation = LOCATIONS.find((location) => location.slug === zona);
-  const nearby = LOCATIONS.filter((location) => location.slug !== zona).slice(0, 3);
+  // "Bajo consulta" pages only suggest the other on-request towns: listing
+  // regular-area zones there (subtitle "Servicio habitual en la zona")
+  // contradicted the page's own framing.
+  const nearby = LOCATIONS.filter(
+    (location) =>
+      location.slug !== zona && location.extended === (currentLocation?.extended ?? false),
+  ).slice(0, 3);
   const review = reviews[(currentLocation?.priority ?? 0) % reviews.length];
   const neighbourhoods = neighbourhoodsSentence(zona as ZoneSlug, locale);
 

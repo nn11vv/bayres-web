@@ -4,13 +4,14 @@ export const gallery: GalleryContent = {
   label: "Trabajos",
   title: "Nuestro trabajo",
   subtitle: "Fotos reales de nuestro día a día.",
-  serviceTitle: "Así trabajamos",
+  serviceTitle: "Nuestro trabajo",
   photos: [
     {
       src: "/fotos/equipo-bayres-montando-persiana-alicante-01.webp",
       width: 1600,
       height: 1067,
       alt: "Dos miembros del equipo de Persianas Bayres montando el eje de una persiana en el cajón",
+      objectPosition: "50% 20%",
       services: ["persianas"],
     },
     {
