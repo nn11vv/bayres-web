@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useId, useState, type FormEvent } from "react";
 import type { Locale, ServiceContent } from "@/lib/types";
 import { isServiceAvailable } from "@/lib/constants";
 import { cn } from "@/lib/utils";
@@ -62,6 +62,11 @@ export default function AppointmentForm({
   services: ServiceContent[];
 }) {
   const labels = LABELS[locale];
+  // The form renders twice on the home (hero + contact): per-instance ids
+  // keep them unique and each <label htmlFor> on its own field. `name`
+  // attributes (what /api/citas reads) are unchanged.
+  const uid = useId();
+  const fieldId = (field: string) => `${uid}-${field}`;
   const [status, setStatus] = useState<FormStatus>("idle");
   const bookableServices = services.filter((service) => isServiceAvailable(service.slug));
 
@@ -105,24 +110,24 @@ export default function AppointmentForm({
   return (
     <form onSubmit={handleSubmit} className="grid grid-cols-1 gap-4 sm:grid-cols-2">
       <div className="sm:col-span-1">
-        <label htmlFor="name" className={labelClass}>
+        <label htmlFor={fieldId("name")} className={labelClass}>
           {labels.name}
         </label>
-        <input id="name" name="name" type="text" required className={fieldClass} />
+        <input id={fieldId("name")} name="name" type="text" required className={fieldClass} />
       </div>
 
       <div className="sm:col-span-1">
-        <label htmlFor="phone" className={labelClass}>
+        <label htmlFor={fieldId("phone")} className={labelClass}>
           {labels.phone}
         </label>
-        <input id="phone" name="phone" type="tel" required className={fieldClass} />
+        <input id={fieldId("phone")} name="phone" type="tel" required className={fieldClass} />
       </div>
 
       <div className="sm:col-span-1">
-        <label htmlFor="service" className={labelClass}>
+        <label htmlFor={fieldId("service")} className={labelClass}>
           {labels.service}
         </label>
-        <select id="service" name="service" required defaultValue="" className={fieldClass}>
+        <select id={fieldId("service")} name="service" required defaultValue="" className={fieldClass}>
           <option value="" disabled>
             {labels.servicePlaceholder}
           </option>
@@ -135,10 +140,10 @@ export default function AppointmentForm({
       </div>
 
       <div className="sm:col-span-1">
-        <label htmlFor="time" className={labelClass}>
+        <label htmlFor={fieldId("time")} className={labelClass}>
           {labels.time}
         </label>
-        <select id="time" name="time" required defaultValue="" className={fieldClass}>
+        <select id={fieldId("time")} name="time" required defaultValue="" className={fieldClass}>
           <option value="" disabled>
             {labels.timePlaceholder}
           </option>
@@ -151,10 +156,10 @@ export default function AppointmentForm({
       </div>
 
       <div className="sm:col-span-2">
-        <label htmlFor="description" className={labelClass}>
+        <label htmlFor={fieldId("description")} className={labelClass}>
           {labels.description}
         </label>
-        <textarea id="description" name="description" rows={3} className={fieldClass} />
+        <textarea id={fieldId("description")} name="description" rows={3} className={fieldClass} />
       </div>
 
       <div className="sm:col-span-2">
