@@ -9,6 +9,16 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      // Coveta Fumà dejó de ser zona propia: es un barrio de El Campello.
+      {
+        source: "/:locale(es|en)/zonas/coveta-fuma",
+        destination: "/:locale/zonas/el-campello",
+        permanent: true,
+      },
+    ];
+  },
   experimental: {
     optimizePackageImports: ["react-intersection-observer"],
   },

@@ -1,8 +1,6 @@
 import type { ZoneDetailContent, ZoneSlug } from "@/lib/types";
 
 export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
-  // TODO: contenido genérico — reemplazar con detalle local real
-  // (arquitectura, barrios, distancia real) antes de publicar.
   "san-vicente-del-raspeig": {
     name: "San Vicente del Raspeig",
     slug: "san-vicente-del-raspeig",
@@ -12,11 +10,11 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "San Vicente del Raspeig está pegado a Mutxamel, así que es una de las zonas donde llegamos más rápido. Atendemos tanto viviendas unifamiliares como pisos, con el mismo criterio que en el resto de nuestra zona habitual: revisamos antes de recomendar, y solo cambiamos lo que hace falta cambiar.\n\nSi necesitás reparación, instalación o mosquiteras a medida en San Vicente, contactanos y coordinamos una visita.",
+      "San Vicente del Raspeig es una de nuestras zonas de servicio habitual. Atendemos tanto viviendas unifamiliares como pisos, con el mismo criterio que en el resto de nuestra zona: revisamos antes de recomendar, y solo cambiamos lo que hace falta cambiar.\n\nSi necesitas reparación, instalación o mosquiteras a medida en San Vicente, contáctanos y coordinamos una visita.",
     localContext: {
       title: "Lo que sabemos de San Vicente del Raspeig",
       points: [
-        "Muy cerca de nuestra base en Mutxamel.",
+        "Zona de servicio habitual.",
         "Trabajamos tanto en viviendas unifamiliares como en pisos.",
         "Mismo criterio en toda la zona: revisar antes de recomendar cambiar.",
       ],
@@ -41,7 +39,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     faq: [
       {
         question: "¿Trabajan en San Vicente del Raspeig?",
-        answer: "Sí, es una de nuestras zonas habituales, muy cerca de nuestra base en Mutxamel.",
+        answer: "Sí, es una de nuestras zonas habituales.",
       },
       {
         question: "¿Atienden en inglés en San Vicente del Raspeig?",
@@ -49,13 +47,11 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
     ],
     cta: {
-      title: "¿Necesitás ayuda en San Vicente del Raspeig?",
-      subtitle: "Contanos qué necesitás y coordinamos una visita.",
+      title: "¿Necesitas ayuda en San Vicente del Raspeig?",
+      subtitle: "Cuéntanos qué necesitas y coordinamos una visita.",
     },
   },
 
-  // TODO: contenido genérico — reemplazar con detalle local real
-  // (arquitectura, barrios, distancia real) antes de publicar.
   "san-juan-de-alicante": {
     name: "San Juan de Alicante",
     slug: "san-juan-de-alicante",
@@ -65,12 +61,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "San Juan de Alicante es un municipio propio, junto a Playa San Juan y a minutos de nuestra base en Mutxamel — atendemos aquí de forma habitual, tanto viviendas como comunidades de vecinos.\n\nSi necesitás reparación, instalación o mosquiteras a medida en San Juan de Alicante, contactanos y coordinamos una visita.",
+      "San Juan de Alicante es un municipio propio, junto a Playa San Juan. Atendemos aquí de forma habitual, tanto viviendas como comunidades de vecinos.\n\nSi necesitas reparación, instalación o mosquiteras a medida en San Juan de Alicante, contáctanos y coordinamos una visita.",
     localContext: {
       title: "Lo que sabemos de San Juan de Alicante",
       points: [
         "Municipio propio, junto a Playa San Juan.",
-        "A minutos de nuestra base en Mutxamel.",
+        "Zona de servicio habitual.",
         "Atendemos tanto viviendas particulares como comunidades de vecinos.",
       ],
     },
@@ -94,7 +90,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     faq: [
       {
         question: "¿Trabajan en San Juan de Alicante?",
-        answer: "Sí, es una de nuestras zonas habituales, junto a Playa San Juan.",
+        answer: "Sí, es una de nuestras zonas habituales.",
       },
       {
         question: "¿Atienden en inglés en San Juan de Alicante?",
@@ -102,8 +98,8 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
     ],
     cta: {
-      title: "¿Necesitás ayuda en San Juan de Alicante?",
-      subtitle: "Contanos qué necesitás y coordinamos una visita.",
+      title: "¿Necesitas ayuda en San Juan de Alicante?",
+      subtitle: "Cuéntanos qué necesitas y coordinamos una visita.",
     },
   },
 
@@ -485,54 +481,6 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     cta: {
       title: "¿Necesitás ayuda en Benidorm?",
       subtitle: "Contanos tu caso, particular o comunidad, y coordinamos la visita.",
-    },
-  },
-
-  // TODO: contenido genérico — reemplazar con detalle local real
-  // (posición geográfica exacta, barrio, distancia real) antes de publicar.
-  "coveta-fuma": {
-    name: "Coveta Fumá",
-    slug: "coveta-fuma",
-    hero: {
-      title: "Persianista en Coveta Fumá",
-      subtitle: "Reparación, instalación y mosquiteras. Servicio habitual en la zona.",
-      badge: "Servicio habitual en la zona",
-    },
-    intro:
-      "Coveta Fumá es una de nuestras zonas de trabajo habitual — atendemos tanto viviendas particulares como comunidades, con el mismo criterio que en el resto de nuestra zona: revisamos antes de recomendar, y solo cambiamos lo que hace falta cambiar.\n\nSi necesitás reparación, instalación o mosquiteras a medida en Coveta Fumá, contactanos y coordinamos una visita.",
-    localContext: {
-      title: "Lo que sabemos de Coveta Fumá",
-      points: [
-        "Zona de trabajo habitual para nosotros.",
-        "Atendemos tanto viviendas particulares como comunidades de vecinos.",
-        "Mismo criterio en toda la zona: revisar antes de recomendar cambiar.",
-      ],
-    },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Reparación de persianas",
-        description: "Cambio de cintas, correas, ejes y motores.",
-      },
-      {
-        icon: "🦟",
-        title: "Mosquiteras a medida",
-        description: "Plisadas, enrollables y fijas.",
-      },
-    ],
-    faq: [
-      {
-        question: "¿Trabajan en Coveta Fumá?",
-        answer: "Sí, es una de nuestras zonas de trabajo habitual.",
-      },
-      {
-        question: "¿Atienden en inglés en Coveta Fumá?",
-        answer: "Sí, sin problema.",
-      },
-    ],
-    cta: {
-      title: "¿Necesitás ayuda en Coveta Fumá?",
-      subtitle: "Contanos qué necesitás y coordinamos una visita.",
     },
   },
 

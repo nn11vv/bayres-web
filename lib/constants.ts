@@ -13,8 +13,6 @@ export const DOMAIN = "https://persianasbayres.com";
 // Order = Mutxamel-centric coverage order (sede en Mutxamel), also drives
 // the home pills (components/home/Zones.tsx) and the "otras zonas
 // cercanas" picks on each zone page (app/[locale]/zonas/[zona]/page.tsx).
-// Coveta Fumá's position is provisional — placed last pending confirmation
-// of where it fits geographically.
 export const LOCATIONS: Location[] = [
   {
     slug: "alicante",
@@ -75,22 +73,14 @@ export const LOCATIONS: Location[] = [
     coordinates: { lat: 38.5411, lng: -0.1225 },
   },
   {
-    // TODO: coordinates are approximate — confirm before relying on them
-    // for anything beyond the zone page's generic areaServed schema.
-    slug: "coveta-fuma",
-    priority: 10,
-    extended: false,
-    coordinates: { lat: 38.413, lng: -0.3985 },
-  },
-  {
     slug: "javea",
-    priority: 11,
+    priority: 10,
     extended: true,
     coordinates: { lat: 38.7897, lng: 0.1611 },
   },
   {
     slug: "altea",
-    priority: 12,
+    priority: 11,
     extended: true,
     coordinates: { lat: 38.5989, lng: -0.0517 },
   },

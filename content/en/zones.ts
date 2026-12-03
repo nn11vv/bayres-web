@@ -36,11 +36,6 @@ const COPY: Record<string, { name: string; description: string }> = {
     name: "Benidorm",
     description: "We cover homes and communities in the area.",
   },
-  "coveta-fuma": {
-    // TODO: generic content — replace with real local detail before publishing.
-    name: "Coveta Fumá",
-    description: "Regular service in the area.",
-  },
   javea: {
     name: "Jávea",
     description: "Extended area: ask about availability, no obligation.",

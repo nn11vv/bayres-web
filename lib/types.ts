@@ -35,7 +35,6 @@ export type ZoneSlug =
   | "bussot"
   | "villajoyosa"
   | "benidorm"
-  | "coveta-fuma"
   | "javea"
   | "altea";
 

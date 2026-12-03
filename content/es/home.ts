@@ -67,7 +67,7 @@ export const home: HomeContent = {
         icon: "pin",
         title: "Alicante y Costa Blanca",
         description:
-          "Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El Campello, Mutxamel, Bussot, Villajoyosa, Benidorm y Coveta Fumá. Tu barrio, nuestra zona.",
+          "Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El Campello, Mutxamel, Bussot, Villajoyosa y Benidorm. Tu barrio, nuestra zona.",
       },
     ],
   },

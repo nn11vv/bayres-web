@@ -19,7 +19,6 @@ export default async function Zones({ locale }: { locale: Locale }) {
     "bussot",
     "villajoyosa",
     "benidorm",
-    "coveta-fuma",
   ];
   const core = CORE_ORDER.map((slug) => zones.find((zone) => zone.slug === slug)).filter(
     (zone): zone is (typeof zones)[number] => zone !== undefined,

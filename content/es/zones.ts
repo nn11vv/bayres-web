@@ -36,11 +36,6 @@ const COPY: Record<string, { name: string; description: string }> = {
     name: "Benidorm",
     description: "Atendemos viviendas y comunidades de la zona.",
   },
-  "coveta-fuma": {
-    // TODO: contenido genérico — reemplazar con detalle local real antes de publicar.
-    name: "Coveta Fumá",
-    description: "Servicio habitual en la zona.",
-  },
   javea: {
     name: "Jávea",
     description: "Zona ampliada: consulta disponibilidad sin compromiso.",

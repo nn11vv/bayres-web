@@ -1,8 +1,6 @@
 import type { ZoneDetailContent, ZoneSlug } from "@/lib/types";
 
 export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
-  // TODO: generic content — replace with real local detail (architecture,
-  // neighbourhoods, real distance) before publishing.
   "san-vicente-del-raspeig": {
     name: "San Vicente del Raspeig",
     slug: "san-vicente-del-raspeig",
@@ -12,11 +10,11 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Regular service in the area",
     },
     intro:
-      "San Vicente del Raspeig sits right next to Mutxamel, so it's one of the areas we can reach fastest. We work on detached homes and flats alike, with the same approach as the rest of our regular coverage area: we check first, and only replace what actually needs replacing.\n\nIf you need repairs, installation or made-to-measure fly screens in San Vicente, get in touch and we'll arrange a visit.",
+      "San Vicente del Raspeig is one of our regular service areas. We work on detached homes and flats alike, with the same approach as the rest of our area: we check first, and only replace what actually needs replacing.\n\nIf you need repairs, installation or made-to-measure fly screens in San Vicente, get in touch and we'll arrange a visit.",
     localContext: {
       title: "What we know about San Vicente del Raspeig",
       points: [
-        "Right next to our base in Mutxamel.",
+        "Regular service area.",
         "We work on detached homes and flats alike.",
         "Same approach across the area: check first before recommending a replacement.",
       ],
@@ -41,7 +39,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     faq: [
       {
         question: "Do you work in San Vicente del Raspeig?",
-        answer: "Yes, it's one of our regular areas, right next to our base in Mutxamel.",
+        answer: "Yes, it's one of our regular areas.",
       },
       {
         question: "Do you speak English in San Vicente del Raspeig?",
@@ -54,8 +52,6 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
   },
 
-  // TODO: generic content — replace with real local detail (architecture,
-  // neighbourhoods, real distance) before publishing.
   "san-juan-de-alicante": {
     name: "San Juan de Alicante",
     slug: "san-juan-de-alicante",
@@ -65,12 +61,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Regular service in the area",
     },
     intro:
-      "San Juan de Alicante is its own municipality, next to Playa San Juan and minutes from our base in Mutxamel — we cover it regularly, both homes and residents' communities.\n\nIf you need repairs, installation or made-to-measure fly screens in San Juan de Alicante, get in touch and we'll arrange a visit.",
+      "San Juan de Alicante is its own municipality, next to Playa San Juan. We cover it regularly, both private homes and residents' communities.\n\nIf you need repairs, installation or made-to-measure fly screens in San Juan de Alicante, get in touch and we'll arrange a visit.",
     localContext: {
       title: "What we know about San Juan de Alicante",
       points: [
         "Its own municipality, next to Playa San Juan.",
-        "Minutes from our base in Mutxamel.",
+        "Regular service area.",
         "We work on private homes and residents' communities alike.",
       ],
     },
@@ -94,7 +90,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     faq: [
       {
         question: "Do you work in San Juan de Alicante?",
-        answer: "Yes, it's one of our regular areas, next to Playa San Juan.",
+        answer: "Yes, it's one of our regular areas.",
       },
       {
         question: "Do you speak English in San Juan de Alicante?",
@@ -469,54 +465,6 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     cta: {
       title: "Need help in Benidorm?",
       subtitle: "Tell us about your flat or building and we'll coordinate the visit.",
-    },
-  },
-
-  // TODO: generic content — replace with real local detail (exact
-  // geographic position, neighbourhood, real distance) before publishing.
-  "coveta-fuma": {
-    name: "Coveta Fumá",
-    slug: "coveta-fuma",
-    hero: {
-      title: "Blind Repair in Coveta Fumá",
-      subtitle: "Repairs, installation and fly screens. Regular service in the area.",
-      badge: "Regular service in the area",
-    },
-    intro:
-      "Coveta Fumá is one of our regular working areas — we cover private homes and residents' communities alike, with the same approach as the rest of our area: we check first, and only replace what actually needs replacing.\n\nIf you need repairs, installation or made-to-measure fly screens in Coveta Fumá, get in touch and we'll arrange a visit.",
-    localContext: {
-      title: "What we know about Coveta Fumá",
-      points: [
-        "One of our regular working areas.",
-        "We work on private homes and residents' communities alike.",
-        "Same approach across the area: check first before recommending a replacement.",
-      ],
-    },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Blind repair",
-        description: "Straps, cords, spindles and motors replaced.",
-      },
-      {
-        icon: "🦟",
-        title: "Made-to-measure fly screens",
-        description: "Pleated, roller and fixed.",
-      },
-    ],
-    faq: [
-      {
-        question: "Do you work in Coveta Fumá?",
-        answer: "Yes, it's one of our regular working areas.",
-      },
-      {
-        question: "Do you speak English in Coveta Fumá?",
-        answer: "Yes, no problem.",
-      },
-    ],
-    cta: {
-      title: "Need help in Coveta Fumá?",
-      subtitle: "Tell us what you need and we'll arrange a visit.",
     },
   },
 
