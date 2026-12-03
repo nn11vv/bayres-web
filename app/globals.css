@@ -5,6 +5,8 @@
      gated behind prefers-color-scheme. */
   --background: #0a0a0f;
   --foreground: #ffffff;
+  /* Native UI (select popups, scrollbars, autofill) renders dark too. */
+  color-scheme: dark;
 }
 
 @theme inline {
@@ -37,6 +39,29 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Native <select> popups: Chrome on Windows draws them on a light
+   background regardless of color-scheme in some setups, and options
+   inherit the white text of the field — set both explicitly for every
+   select on the site. */
+select option {
+  background-color: #0f1117;
+  color: #fff;
+}
+
+select option:checked {
+  background-color: var(--color-primary-bright, #1450f5);
+  color: #fff;
+}
+
+/* Placeholder stays muted even while it is the selected (default) option. */
+select option:disabled,
+select option[value=""],
+select option:disabled:checked,
+select option[value=""]:checked {
+  background-color: #0f1117;
+  color: rgba(255, 255, 255, 0.5);
 }
 
 /* Service icon animations — components/ui/ServiceIcons.tsx */
