@@ -28,7 +28,7 @@ export const services: ServiceContent[] = [
       "Pleated fly screens",
       "Roller fly screens",
       "Fixed, made-to-measure screens",
-      "Fast installation in core areas",
+      "Fast installation in and around Alicante",
     ],
   },
   {

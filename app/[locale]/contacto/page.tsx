@@ -7,7 +7,7 @@ const META = {
   es: {
     title: "Contacto",
     description:
-      "Pedí presupuesto sin compromiso para persianas, mosquiteras, aire acondicionado o electricidad doméstica en Alicante. WhatsApp, teléfono o formulario — te respondemos rápido.",
+      "Pide presupuesto sin compromiso para persianas, mosquiteras, aire acondicionado o electricidad doméstica en Alicante. WhatsApp, teléfono o formulario — te respondemos rápido.",
   },
   en: {
     title: "Contact",

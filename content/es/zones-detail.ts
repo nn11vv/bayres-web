@@ -151,7 +151,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Cuánto tardan en llegar a Playa San Juan si es urgente?",
         answer:
-          "Playa San Juan está a 15-20 minutos de nuestra base en Mutxamel. Si llamás por la mañana, hacemos lo posible por llegar el mismo día o al siguiente.",
+          "Playa San Juan está a 15-20 minutos de nuestra base en Mutxamel. Si llamas por la mañana, hacemos lo posible por llegar el mismo día o al siguiente.",
       },
       {
         question: "¿Reparan persianas dañadas por la brisa marina?",
@@ -165,7 +165,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
     ],
     cta: {
-      title: "¿Necesitás ayuda en Playa San Juan?",
+      title: "¿Necesitas ayuda en Playa San Juan?",
       subtitle: "Consulta sin compromiso. Presupuesto claro antes de empezar.",
     },
   },
@@ -179,7 +179,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "El Campello mezcla vivienda de toda la vida con segundas residencias que se llenan sobre todo en temporada. Eso hace que en la zona nos encontremos de todo: desde chalets con persianas grandes hasta pisos junto al mar donde lo que más se pide son mosquiteras, por la cercanía a zonas verdes y la playa.\n\nEstamos a solo 10 minutos de El Campello desde nuestra base en Mutxamel, así que es una de las zonas donde más rápido podemos llegar cuando hay una urgencia. Muchas viviendas unifamiliares del municipio tienen persianas de gran tamaño, y ahí la motorización suele ser una mejora que se nota mucho —no es lo mismo subir a mano una persiana de dos metros que apretar un botón.\n\nTambién hay una comunidad importante de jubilados ingleses residentes en El Campello, y con ellos hablamos en inglés de forma habitual. Si tenés una vivienda de temporada y solo la usás parte del año, entendemos que a veces se descubre un problema justo cuando llegás de vacaciones: por eso intentamos priorizar esas visitas cuando nos explicás la situación.\n\nEn El Campello hacemos de todo un poco: reparación de persianas con años de uso, instalación de mosquiteras nuevas para las noches de verano, y motorización para quien ya no quiere pelear con cintas.",
+      "El Campello mezcla vivienda de toda la vida con segundas residencias que se llenan sobre todo en temporada. Eso hace que en la zona nos encontremos de todo: desde chalets con persianas grandes hasta pisos junto al mar donde lo que más se pide son mosquiteras, por la cercanía a zonas verdes y la playa.\n\nEstamos a solo 10 minutos de El Campello desde nuestra base en Mutxamel, así que es una de las zonas donde más rápido podemos llegar cuando hay una urgencia. Muchas viviendas unifamiliares del municipio tienen persianas de gran tamaño, y ahí la motorización suele ser una mejora que se nota mucho —no es lo mismo subir a mano una persiana de dos metros que apretar un botón.\n\nTambién hay una comunidad importante de jubilados ingleses residentes en El Campello, y con ellos hablamos en inglés de forma habitual. Si tienes una vivienda de temporada y solo la usas parte del año, entendemos que a veces se descubre un problema justo cuando llegas de vacaciones: por eso intentamos priorizar esas visitas cuando nos explicas la situación.\n\nEn El Campello hacemos de todo un poco: reparación de persianas con años de uso, instalación de mosquiteras nuevas para las noches de verano, y motorización para quien ya no quiere pelear con cintas.",
     localContext: {
       title: "Lo que sabemos de El Campello",
       points: [
@@ -218,7 +218,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Instalan mosquiteras en viviendas de temporada?",
         answer:
-          "Sí. Si solo usás la vivienda parte del año, contanos las fechas y hacemos lo posible por coordinar la visita cuando estés.",
+          "Sí. Si solo usas la vivienda parte del año, cuéntanos las fechas y hacemos lo posible por coordinar la visita cuando estés.",
       },
       {
         question: "¿Motorizan persianas grandes de chalet?",
@@ -232,7 +232,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
     ],
     cta: {
-      title: "¿Necesitás ayuda en El Campello?",
+      title: "¿Necesitas ayuda en El Campello?",
       subtitle: "Consulta sin compromiso, con o sin urgencia.",
     },
   },
@@ -246,7 +246,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Nuestra sede",
     },
     intro:
-      "Mutxamel no es una zona más para nosotros: es donde arrancó todo en Alicante. Julián trae más de 30 años de experiencia como persianista desde Buenos Aires — está en Alicante desde 2023, cuando se instaló en Mutxamel, y hoy Juan y Brisa trabajan junto a él en el mismo pueblo.\n\nEso hace que en Mutxamel la relación con muchos clientes sea distinta: nos conocemos, sabemos qué edificio es cada uno, y muchas veces ya sabemos qué tipo de persiana tiene tu casa antes de llegar. El municipio tiene una mezcla de vivienda antigua —con las clásicas persianas de PVC de toda la vida— y construcción más nueva, donde ya vemos más motorización de fábrica.\n\nAl ser nuestra base, en Mutxamel no hay tiempo de desplazamiento: si hay una urgencia, normalmente somos los primeros en poder pasar. Reparamos cintas, ejes y motores en las persianas de siempre, instalamos mosquiteras a medida, y motorizamos las que todavía se manejan a mano.\n\nSi sos de Mutxamel, probablemente ya conocés a alguien que hemos atendido antes. Y si sos nuevo en el pueblo, con gusto te explicamos cómo trabajamos antes de que decidas nada.",
+      "Mutxamel no es una zona más para nosotros: es donde arrancó todo en Alicante. Julián trae más de 30 años de experiencia como persianista desde Buenos Aires — está en Alicante desde 2023, cuando se instaló en Mutxamel, y hoy Juan y Brisa trabajan junto a él en el mismo pueblo.\n\nEso hace que en Mutxamel la relación con muchos clientes sea distinta: nos conocemos, sabemos qué edificio es cada uno, y muchas veces ya sabemos qué tipo de persiana tiene tu casa antes de llegar. El municipio tiene una mezcla de vivienda antigua —con las clásicas persianas de PVC de toda la vida— y construcción más nueva, donde ya vemos más motorización de fábrica.\n\nAl ser nuestra base, en Mutxamel no hay tiempo de desplazamiento: si hay una urgencia, normalmente somos los primeros en poder pasar. Reparamos cintas, ejes y motores en las persianas de siempre, instalamos mosquiteras a medida, y motorizamos las que todavía se manejan a mano.\n\nSi eres de Mutxamel, probablemente ya conoces a alguien que hemos atendido antes. Y si eres nuevo en el pueblo, con gusto te explicamos cómo trabajamos antes de que decidas nada.",
     localContext: {
       title: "Lo que sabemos de Mutxamel",
       points: [
@@ -297,8 +297,8 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
     ],
     cta: {
-      title: "¿Sos de Mutxamel?",
-      subtitle: "Somos tus vecinos. Escribinos sin compromiso.",
+      title: "¿Eres de Mutxamel?",
+      subtitle: "Somos tus vecinos. Escríbenos sin compromiso.",
     },
   },
 
@@ -361,7 +361,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
     ],
     cta: {
-      title: "¿Necesitás ayuda en Alicante?",
+      title: "¿Necesitas ayuda en Alicante?",
       subtitle: "Consulta sin compromiso, particular o comunidad de vecinos.",
     },
   },
@@ -434,7 +434,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Zona límite habitual",
     },
     intro:
-      "Benidorm es la zona más alejada de nuestro radio habitual —unos 40-45 minutos desde Mutxamel— pero seguimos yendo de forma regular, sobre todo a zonas concretas como Rincón de Loix y Cala Finestrat, donde hay bastantes residentes extranjeros permanentes.\n\nLa ciudad tiene un tipo de vivienda particular: muchos apartamentos vacacionales y comunidades de propietarios con alta rotación de inquilinos, lo que hace que las persianas se desgasten más rápido de lo normal. Es habitual que nos llamen para revisar varios apartamentos del mismo edificio a la vez, sobre todo antes de temporada alta.\n\nComo Benidorm queda al límite de nuestra zona habitual, para trabajos puntuales pequeños a veces coordinamos varias visitas del mismo día en la ciudad para que tenga sentido el desplazamiento. Para instalaciones grandes o proyectos de varios apartamentos, no hay problema en ir de forma dedicada.\n\nSi administrás una comunidad de propietarios o varios apartamentos en Benidorm, contanos cuántas unidades necesitan revisión y coordinamos la visita de la forma más eficiente para todos.",
+      "Benidorm es la zona más alejada de nuestro radio habitual —unos 40-45 minutos desde Mutxamel— pero seguimos yendo de forma regular, sobre todo a zonas concretas como Rincón de Loix y Cala Finestrat, donde hay bastantes residentes extranjeros permanentes.\n\nLa ciudad tiene un tipo de vivienda particular: muchos apartamentos vacacionales y comunidades de propietarios con alta rotación de inquilinos, lo que hace que las persianas se desgasten más rápido de lo normal. Es habitual que nos llamen para revisar varios apartamentos del mismo edificio a la vez, sobre todo antes de temporada alta.\n\nComo Benidorm queda al límite de nuestra zona habitual, para trabajos puntuales pequeños a veces coordinamos varias visitas del mismo día en la ciudad para que tenga sentido el desplazamiento. Para instalaciones grandes o proyectos de varios apartamentos, no hay problema en ir de forma dedicada.\n\nSi administras una comunidad de propietarios o varios apartamentos en Benidorm, cuéntanos cuántas unidades necesitan revisión y coordinamos la visita de la forma más eficiente para todos.",
     localContext: {
       title: "Lo que sabemos de Benidorm",
       points: [
@@ -463,14 +463,14 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "¿Van a Benidorm aunque esté lejos de vuestra base?",
+        question: "¿Vais a Benidorm aunque esté lejos de vuestra base?",
         answer:
           "Sí, vamos de forma habitual, sobre todo a zonas como Rincón de Loix y Cala Finestrat. Para trabajos puntuales pequeños, a veces coordinamos varias visitas el mismo día.",
       },
       {
         question: "¿Atienden comunidades de propietarios con varios apartamentos?",
         answer:
-          "Sí, es un trabajo habitual en Benidorm. Contanos cuántas unidades necesitan revisión y coordinamos la visita de forma eficiente.",
+          "Sí, es un trabajo habitual en Benidorm. Cuéntanos cuántas unidades necesitan revisión y coordinamos la visita de forma eficiente.",
       },
       {
         question: "¿Hablan inglés en Benidorm?",
@@ -479,8 +479,8 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
     ],
     cta: {
-      title: "¿Necesitás ayuda en Benidorm?",
-      subtitle: "Contanos tu caso, particular o comunidad, y coordinamos la visita.",
+      title: "¿Necesitas ayuda en Benidorm?",
+      subtitle: "Cuéntanos tu caso, particular o comunidad, y coordinamos la visita.",
     },
   },
 
@@ -493,7 +493,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Zona ampliada · bajo consulta",
     },
     intro:
-      "Jávea queda fuera de nuestra zona de trabajo habitual, en la costa norte de la provincia, pero atendemos consultas para trabajos de cierto tamaño. Es una zona con mucho residente británico y un mercado bastante premium, donde suelen buscar persianas y mosquiteras de gama alta.\n\nNo vamos a Jávea para una reparación puntual pequeña —el desplazamiento no lo justifica— pero sí para instalaciones completas o proyectos de varias viviendas. Si tu consulta es de ese tipo, escribinos contando qué necesitás y evaluamos si podemos coordinar una visita.",
+      "Jávea queda fuera de nuestra zona de trabajo habitual, en la costa norte de la provincia, pero atendemos consultas para trabajos de cierto tamaño. Es una zona con mucho residente británico y un mercado bastante premium, donde suelen buscar persianas y mosquiteras de gama alta.\n\nNo vamos a Jávea para una reparación puntual pequeña —el desplazamiento no lo justifica— pero sí para instalaciones completas o proyectos de varias viviendas. Si tu consulta es de ese tipo, escríbenos contando qué necesitas y evaluamos si podemos coordinar una visita.",
     localContext: {
       title: "Lo que sabemos de Jávea",
       points: [
@@ -526,8 +526,8 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
     ],
     cta: {
-      title: "¿Tenés un proyecto en Jávea?",
-      subtitle: "Contanos qué necesitás y evaluamos si podemos ir.",
+      title: "¿Tienes un proyecto en Jávea?",
+      subtitle: "Cuéntanos qué necesitas y evaluamos si podemos ir.",
     },
   },
 
@@ -540,7 +540,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Zona ampliada · bajo consulta",
     },
     intro:
-      "Altea es una zona con mucho residente internacional y arquitectura tradicional muy particular: casas con persianas de madera combinadas con instalaciones más modernas de aluminio. Es una combinación que requiere conocer bien ambos materiales.\n\nComo con otras zonas ampliadas, en Altea atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tenés una vivienda de arquitectura tradicional y necesitás reemplazar o reparar persianas de madera, contanos el caso con detalle.",
+      "Altea es una zona con mucho residente internacional y arquitectura tradicional muy particular: casas con persianas de madera combinadas con instalaciones más modernas de aluminio. Es una combinación que requiere conocer bien ambos materiales.\n\nComo con otras zonas ampliadas, en Altea atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional y necesitas reemplazar o reparar persianas de madera, cuéntanos el caso con detalle.",
     localContext: {
       title: "Lo que sabemos de Altea",
       points: [
@@ -565,17 +565,17 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Trabajan con persianas de madera en Altea?",
         answer:
-          "Sí, es habitual en la arquitectura tradicional de la zona. Contanos el estado de la persiana y evaluamos la mejor solución.",
+          "Sí, es habitual en la arquitectura tradicional de la zona. Cuéntanos el estado de la persiana y evaluamos la mejor solución.",
       },
       {
         question: "¿Van a Altea para trabajos pequeños?",
         answer:
-          "Priorizamos proyectos de instalación completa o reforma. Para casos puntuales, contanos el detalle y vemos si podemos coordinar.",
+          "Priorizamos proyectos de instalación completa o reforma. Para casos puntuales, cuéntanos el detalle y vemos si podemos coordinar.",
       },
     ],
     cta: {
-      title: "¿Tenés una vivienda tradicional en Altea?",
-      subtitle: "Contanos el estado de tus persianas.",
+      title: "¿Tienes una vivienda tradicional en Altea?",
+      subtitle: "Cuéntanos el estado de tus persianas.",
     },
   },
 
@@ -588,7 +588,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "Villajoyosa es un municipio pesquero con mucho encanto y bastante vivienda histórica en el casco antiguo, con necesidades bastante particulares: aberturas más pequeñas, persianas antiguas y edificios con protección o características especiales.\n\nAtendemos Villajoyosa de forma habitual, tanto viviendas del casco antiguo como construcciones más nuevas cerca de la costa. Las viviendas históricas suelen requerir soluciones a medida más que instalación estándar — si tenés una vivienda con persianas que no encajan en las medidas habituales, contanos los detalles y vemos qué opciones tenés.",
+      "Villajoyosa es un municipio pesquero con mucho encanto y bastante vivienda histórica en el casco antiguo, con necesidades bastante particulares: aberturas más pequeñas, persianas antiguas y edificios con protección o características especiales.\n\nAtendemos Villajoyosa de forma habitual, tanto viviendas del casco antiguo como construcciones más nuevas cerca de la costa. Las viviendas históricas suelen requerir soluciones a medida más que instalación estándar — si tienes una vivienda con persianas que no encajan en las medidas habituales, cuéntanos los detalles y vemos qué opciones tienes.",
     localContext: {
       title: "Lo que sabemos de Villajoyosa",
       points: [
@@ -622,8 +622,8 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
     ],
     cta: {
-      title: "¿Tenés una vivienda en Villajoyosa?",
-      subtitle: "Contanos qué necesitás y coordinamos una visita.",
+      title: "¿Tienes una vivienda en Villajoyosa?",
+      subtitle: "Cuéntanos qué necesitas y coordinamos una visita.",
     },
   },
 };

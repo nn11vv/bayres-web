@@ -19,7 +19,7 @@ const LABELS: Record<Locale, Record<string, string>> = {
     submit: "Enviar solicitud",
     submitting: "Enviando…",
     success: "Recibido. Te contactamos por WhatsApp para confirmar la visita.",
-    error: "No se pudo enviar. Probá de nuevo o escribinos por WhatsApp.",
+    error: "No se pudo enviar. Prueba de nuevo o escríbenos por WhatsApp.",
   },
   en: {
     name: "Name",

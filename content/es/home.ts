@@ -13,7 +13,7 @@ export const home: HomeContent = {
       "Priorizamos urgencias",
       "Presupuesto sin compromiso",
       "English spoken",
-      "Alicante y Costa Blanca",
+      "Alicante y alrededores",
     ],
   },
   stats: [
@@ -55,7 +55,7 @@ export const home: HomeContent = {
         icon: "languages",
         title: "Hablamos inglés",
         description:
-          "Sabemos que muchos vecinos de la Costa Blanca no hablan español. Atendemos en inglés, mismo número: +34 695 266 981.",
+          "Sabemos que muchos vecinos de Alicante y alrededores no hablan español. Atendemos en inglés, mismo número: +34 695 266 981.",
       },
       {
         icon: "wrench",
@@ -65,7 +65,7 @@ export const home: HomeContent = {
       },
       {
         icon: "pin",
-        title: "Alicante y Costa Blanca",
+        title: "Alicante y alrededores",
         description:
           "Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El Campello, Mutxamel, Bussot, Villajoyosa y Benidorm. Tu barrio, nuestra zona.",
       },
@@ -79,7 +79,7 @@ export const home: HomeContent = {
   },
   zones: {
     label: "Dónde trabajamos",
-    title: "Cobertura en Alicante y Costa Blanca",
+    title: "Cobertura en Alicante y alrededores",
     subtitle: "Zonas donde vamos habitualmente. Fuera de estas, consulta sin compromiso.",
     extendedNote: "También atendemos, bajo consulta: Jávea y Altea.",
   },

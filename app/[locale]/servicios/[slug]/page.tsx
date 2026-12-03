@@ -109,9 +109,9 @@ const LABELS = {
     breadcrumbServices: "Servicios",
     howWeWork: "Cómo trabajamos",
     steps: [
-      { title: "Nos contás qué pasa", description: "Por WhatsApp, teléfono o el formulario. Nos cuentas el problema o lo que necesitás instalar." },
+      { title: "Cuéntanos tu problema", description: "Por WhatsApp, teléfono o formulario. Nos explicas qué ocurre o qué necesitas instalar." },
       { title: "Visita y diagnóstico", description: "Vamos, vemos la persiana, ventana o instalación en cuestión, y te explicamos qué hace falta." },
-      { title: "Presupuesto claro", description: "Antes de tocar nada, sabés qué se va a hacer y cuánto cuesta. Sin sorpresas al final." },
+      { title: "Presupuesto claro", description: "Antes de tocar nada, sabes qué se va a hacer y cuánto cuesta. Sin sorpresas al final." },
       { title: "Trabajo", description: "Hacemos el trabajo acordado, con el cuidado de quien lleva 30 años haciendo esto." },
     ],
     zonesTitle: "En qué zonas ofrecemos este servicio",
@@ -123,7 +123,7 @@ const LABELS = {
     breadcrumbServices: "Services",
     howWeWork: "How we work",
     steps: [
-      { title: "Tell us what's going on", description: "By WhatsApp, phone or the form. Describe the problem or what you need installed." },
+      { title: "Tell us about the problem", description: "By WhatsApp, phone or form. Explain what's happening or what you need installed." },
       { title: "Visit & diagnosis", description: "We come out, look at the blind, window or installation in question, and explain what's needed." },
       { title: "Clear quote", description: "Before touching anything, you know what will be done and what it costs. No surprises at the end." },
       { title: "The work", description: "We carry out the agreed job, with the care of someone who's been doing this for 30 years." },
