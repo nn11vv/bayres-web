@@ -5,6 +5,7 @@ import Hero from "@/components/home/Hero";
 import StatsBand from "@/components/home/StatsBand";
 import Services from "@/components/home/Services";
 import WhyUs from "@/components/home/WhyUs";
+import Gallery from "@/components/home/Gallery";
 import Reviews from "@/components/home/Reviews";
 import Zones from "@/components/home/Zones";
 import Contact from "@/components/home/Contact";
@@ -12,15 +13,14 @@ import SchemaLocalBusiness from "@/components/seo/SchemaLocalBusiness";
 
 const META = {
   es: {
-    title:
-      "Persianista en Alicante · Reparación e instalación de persianas y mosquiteras",
+    title: "Reparación de persianas en Alicante | Persianas Bayres",
     description:
-      "Más de 30 años de oficio desde Buenos Aires, en Alicante desde 2023. Reparación, instalación y motorización de persianas y mosquiteras. +200 reseñas 5⭐. Presupuesto sin compromiso.",
+      "Reparación de persianas en Alicante, San Vicente del Raspeig, San Juan, El Campello y Mutxamel. También instalación, motorización y mosquiteras a medida. +200 reseñas 5⭐.",
   },
   en: {
-    title: "Blind & Fly Screen Repair Alicante · English-speaking service",
+    title: "Blind Repair in Alicante | Persianas Bayres",
     description:
-      "Over 30 years of craft from Buenos Aires, in Alicante since 2023. Blind repair, installation and motorisation, plus fly screens. +200 five-star reviews. English speaking team.",
+      "Blind repair in and around Alicante, on the Costa Blanca: San Vicente del Raspeig, San Juan, El Campello and Mutxamel. Fly screens too. +200 five-star reviews. English spoken.",
   },
 } as const;
 
@@ -34,7 +34,7 @@ export async function generateMetadata({
   const current = META[locale];
 
   return {
-    title: current.title,
+    title: { absolute: current.title },
     description: current.description,
     alternates: {
       canonical: `${SITE.domain}/${locale}`,
@@ -68,6 +68,7 @@ export default async function HomePage({
       <StatsBand locale={locale} />
       <Services locale={locale} />
       <WhyUs locale={locale} />
+      <Gallery locale={locale} />
       <Reviews locale={locale} />
       <Zones locale={locale} />
       <Contact locale={locale} />

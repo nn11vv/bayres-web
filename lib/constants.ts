@@ -1,4 +1,4 @@
-import type { BusinessInfo, Locale, Location, Service, ServiceSlug } from "./types";
+import type { BusinessInfo, Locale, Location, Service, ServiceSlug, ZoneSlug } from "./types";
 
 // Single number for calls and WhatsApp, in both locales — there is no
 // separate English line anymore.
@@ -10,11 +10,10 @@ export const WHATSAPP_EN = "https://wa.me/34695266981";
 
 export const DOMAIN = "https://persianasbayres.com";
 
-// Order = Mutxamel-centric coverage order (sede en Mutxamel), also drives
-// the home pills (components/home/Zones.tsx) and the "otras zonas
-// cercanas" picks on each zone page (app/[locale]/zonas/[zona]/page.tsx).
-// Coveta Fumá's position is provisional — placed last pending confirmation
-// of where it fits geographically.
+// Order drives the home pills and /zonas cards (components/home/Zones.tsx,
+// app/[locale]/zonas/page.tsx) and the "otras zonas cercanas" picks on
+// each zone page. extended: false = group 1 "zona de servicio habitual";
+// extended: true = group 2 "bajo consulta".
 export const LOCATIONS: Location[] = [
   {
     slug: "alicante",
@@ -57,7 +56,7 @@ export const LOCATIONS: Location[] = [
     coordinates: { lat: 38.4089, lng: -0.4744 },
   },
   {
-    slug: "bussot",
+    slug: "busot",
     priority: 7,
     extended: false,
     coordinates: { lat: 38.4344, lng: -0.4394 },
@@ -68,19 +67,19 @@ export const LOCATIONS: Location[] = [
     extended: false,
     coordinates: { lat: 38.5077, lng: -0.2337 },
   },
+  // Group 2 — "bajo consulta" / "on request". Benidorm keeps its page
+  // and URL but is no longer part of the regular service area.
   {
     slug: "benidorm",
     priority: 9,
-    extended: false,
+    extended: true,
     coordinates: { lat: 38.5411, lng: -0.1225 },
   },
   {
-    // TODO: coordinates are approximate — confirm before relying on them
-    // for anything beyond the zone page's generic areaServed schema.
-    slug: "coveta-fuma",
+    slug: "altea",
     priority: 10,
-    extended: false,
-    coordinates: { lat: 38.413, lng: -0.3985 },
+    extended: true,
+    coordinates: { lat: 38.5989, lng: -0.0517 },
   },
   {
     slug: "javea",
@@ -88,13 +87,40 @@ export const LOCATIONS: Location[] = [
     extended: true,
     coordinates: { lat: 38.7897, lng: 0.1611 },
   },
-  {
-    slug: "altea",
-    priority: 12,
-    extended: true,
-    coordinates: { lat: 38.5989, lng: -0.0517 },
-  },
 ];
+
+// Neighbourhoods named inside their parent municipality's page/card (no
+// pages or pills of their own). Proper nouns, same in both locales.
+export const NEIGHBOURHOODS: Partial<Record<ZoneSlug, string[]>> = {
+  alicante: ["Villafranqueza", "La Albufereta", "Cabo de las Huertas"],
+  mutxamel: ["Bonalba"],
+  "el-campello": ["Coveta Fumà", "Fabraquer"],
+};
+
+// Municipality display names for schema.org areaServed (group 1 only).
+export const REGULAR_AREA_NAMES: Record<Exclude<ZoneSlug, "benidorm" | "altea" | "javea">, string> = {
+  alicante: "Alicante",
+  "san-vicente-del-raspeig": "San Vicente del Raspeig",
+  "san-juan-de-alicante": "San Juan de Alicante",
+  "playa-san-juan": "Playa de San Juan",
+  "el-campello": "El Campello",
+  mutxamel: "Mutxamel",
+  busot: "Busot",
+  villajoyosa: "Villajoyosa",
+};
+
+// "Atendemos todos los barrios, incluidos X, Y y Z." — locale-aware list.
+export function neighbourhoodsSentence(slug: ZoneSlug, locale: Locale): string | null {
+  const list = NEIGHBOURHOODS[slug];
+  if (!list || list.length === 0) return null;
+  const joiner = locale === "es" ? " y " : " and ";
+  const joined =
+    list.length === 1 ? list[0] : `${list.slice(0, -1).join(", ")}${joiner}${list[list.length - 1]}`;
+  if (locale === "es") {
+    return `Atendemos todos los barrios, ${list.length === 1 ? "incluido" : "incluidos"} ${joined}.`;
+  }
+  return `We cover every neighbourhood, including ${joined}.`;
+}
 
 // Service URL slugs are per-locale so /en/servicios/* can carry its own
 // English paths (e.g. for Ads landing pages) independent of the Spanish
@@ -104,12 +130,14 @@ export const SERVICES: Service[] = [
   {
     id: "persianas",
     slug: { es: "persianas", en: "blinds" },
+    path: { es: "persianas-alicante", en: "blinds-alicante" },
     category: "core",
     available: true,
   },
   {
     id: "mosquiteras",
     slug: { es: "mosquiteras", en: "fly-screens" },
+    path: { es: "mosquiteras-alicante", en: "fly-screens-alicante" },
     category: "core",
     available: true,
   },
@@ -141,6 +169,45 @@ export function isServiceAvailable(id: ServiceSlug): boolean {
 export function serviceSlugFor(id: ServiceSlug, locale: Locale): string {
   const service = SERVICES.find((entry) => entry.id === id);
   return service ? service.slug[locale] : id;
+}
+
+// Public, locale-prefixed path of a service page — the ONLY way URLs to
+// service pages should be built (links, canonical, hreflang, sitemap,
+// schema). Services with a descriptive `path` live at /{locale}/{path};
+// the rest stay under /{locale}/servicios/{slug}.
+export function servicePath(id: ServiceSlug, locale: Locale): string {
+  const service = SERVICES.find((entry) => entry.id === id);
+  if (!service) return `/${locale}/servicios/${id}`;
+  return service.path
+    ? `/${locale}/${service.path[locale]}`
+    : `/${locale}/servicios/${service.slug[locale]}`;
+}
+
+// Equivalent page in another locale for the language switcher: service
+// pages have per-locale paths, everything else only swaps the prefix.
+export function localizedPathFor(pathname: string, target: Locale): string {
+  const locales: Locale[] = ["es", "en"];
+  for (const service of SERVICES) {
+    if (locales.some((locale) => servicePath(service.id, locale) === pathname)) {
+      return servicePath(service.id, target);
+    }
+  }
+  const rest = pathname.split("/").slice(2).join("/");
+  return `/${target}${rest ? `/${rest}` : ""}`;
+}
+
+// Internal route (app/[locale]/servicios/[slug]) behind each descriptive
+// path — consumed by next.config.ts to build rewrites + 301 redirects.
+export function serviceRouteAliases(): { publicPath: string; internalPath: string }[] {
+  const locales: Locale[] = ["es", "en"];
+  return SERVICES.flatMap((service) =>
+    service.path
+      ? locales.map((locale) => ({
+          publicPath: `/${locale}/${service.path![locale]}`,
+          internalPath: `/${locale}/servicios/${service.slug[locale]}`,
+        }))
+      : [],
+  );
 }
 
 // Resolves a service definition from a locale-specific URL slug — the
@@ -176,7 +243,9 @@ export const SITE = {
   },
   email: "persianasbayres@gmail.com",
   social: {
-    google: "https://www.google.com/maps/place/Persianas+Bayres",
+    // Google Business Profile "Persianas Bayres | Persianista en Alicante"
+    // (verified). Used for reviews CTA, footer, contact and schema.org.
+    google: "https://maps.app.goo.gl/bun9MMmWdyqDrgrt7",
   },
   reviews: {
     count: 200,

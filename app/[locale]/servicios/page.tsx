@@ -15,12 +15,12 @@ const META = {
       "Persianas, mosquiteras, aire acondicionado y electricidad doméstica en Alicante. Más de 30 años de oficio, en Alicante desde 2023. +200 reseñas 5⭐.",
     intro: [
       "Julián trae más de 30 años de experiencia reparando persianas desde Buenos Aires, y está en Alicante desde 2023. Eso sigue siendo el corazón del negocio: persianas y mosquiteras, hecho bien, sin atajos. Con los años sumamos instalación de aire acondicionado y pequeños trabajos de electricidad doméstica, siempre con el mismo criterio: si podemos hacerlo bien, lo hacemos; si no, te lo decimos y te recomendamos a quien corresponda.",
-      "No trabajamos con un catálogo cerrado de precios fijos, porque cada persiana, cada ventana y cada instalación es distinta. Lo que sí mantenemos siempre es el mismo proceso: escuchamos qué necesitás, vamos a verlo, y te damos un presupuesto claro antes de tocar nada.",
+      "No trabajamos con un catálogo cerrado de precios fijos, porque cada persiana, cada ventana y cada instalación es distinta. Lo que sí mantenemos siempre es el mismo proceso: escuchamos qué necesitas, vamos a verlo, y te damos un presupuesto claro antes de tocar nada.",
     ],
     zonesCta: "Ver zonas donde trabajamos",
     reviewsLabel: "Lo que dicen nuestros clientes",
-    ctaTitle: "¿No sabés qué servicio necesitás?",
-    ctaSubtitle: "Contanos qué está pasando y te orientamos, sin compromiso.",
+    ctaTitle: "¿No sabes qué servicio necesitas?",
+    ctaSubtitle: "Cuéntanos qué está pasando y te orientamos, sin compromiso.",
   },
   en: {
     label: "What we do",

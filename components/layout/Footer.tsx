@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { LogoLockup } from "@/components/ui/Logo";
 import type { Locale } from "@/lib/types";
+import { SITE } from "@/lib/constants";
 
 // Policy/social links are placeholders — real copy lands with the
 // content pass.
@@ -25,6 +26,14 @@ export default function Footer({ locale }: { locale: Locale }) {
           <Link href="#" className="transition-colors duration-200 hover:text-white">
             Términos y condiciones
           </Link>
+          <a
+            href={SITE.social.google}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors duration-200 hover:text-white"
+          >
+            {locale === "es" ? "Ver en Google Maps" : "View on Google Maps"}
+          </a>
           <Link href="#" className="transition-colors duration-200 hover:text-white">
             Facebook
           </Link>
@@ -34,7 +43,9 @@ export default function Footer({ locale }: { locale: Locale }) {
         </div>
       </div>
 
-      <div className="border-t border-white/[0.06] px-4 py-4 text-center text-xs sm:px-6">
+      {/* Extra bottom room on mobile so the floating WhatsApp button
+          (fixed bottom-4 right-4, 48px) never covers the last line. */}
+      <div className="border-t border-white/[0.06] px-4 pb-20 pt-4 text-center text-xs sm:px-6 sm:pb-4">
         © {year} Persianas Bayres. Todos los derechos reservados.
       </div>
     </footer>

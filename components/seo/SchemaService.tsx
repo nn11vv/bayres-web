@@ -1,31 +1,29 @@
-import { SITE } from "@/lib/constants";
-import type { Locale } from "@/lib/types";
+import { SITE, REGULAR_AREA_NAMES } from "@/lib/constants";
 
 type Props = {
-  locale: Locale;
   serviceName: string;
   description: string;
-  slug: string;
+  /** Absolute URL of the service page (from servicePath). */
+  url: string;
 };
 
 export default function SchemaService({
-  locale,
   serviceName,
   description,
-  slug,
+  url,
 }: Props) {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": `${SITE.domain}/${locale}/servicios/${slug}#service`,
+    "@id": `${url}#service`,
     name: serviceName,
     description,
     serviceType: serviceName,
-    url: `${SITE.domain}/${locale}/servicios/${slug}`,
-    areaServed: {
-      "@type": "State",
-      name: "Alicante",
-    },
+    url,
+    areaServed: Object.values(REGULAR_AREA_NAMES).map((name) => ({
+      "@type": "City",
+      name,
+    })),
     provider: {
       "@id": `${SITE.domain}/#business`,
     },

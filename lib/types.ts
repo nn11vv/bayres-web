@@ -16,6 +16,12 @@ export interface LocalizedSlug {
 export interface Service {
   id: ServiceSlug;
   slug: LocalizedSlug;
+  /**
+   * Descriptive top-level path per locale (e.g. "persianas-alicante").
+   * When set, it is the public URL: next.config rewrites it onto
+   * /{locale}/servicios/{slug} and 301-redirects the old path to it.
+   */
+  path?: LocalizedSlug;
   category: ServiceCategory;
   available: boolean;
 }
@@ -32,10 +38,9 @@ export type ZoneSlug =
   | "playa-san-juan"
   | "el-campello"
   | "mutxamel"
-  | "bussot"
+  | "busot"
   | "villajoyosa"
   | "benidorm"
-  | "coveta-fuma"
   | "javea"
   | "altea";
 
@@ -89,7 +94,10 @@ export interface HomeContent {
     label: string;
     title: string;
     subtitle: string;
-    extendedNote: string;
+    regular: { badge: string; title: string };
+    onRequest: { badge: string; title: string };
+    /** Secondary line under the regular-area pills (neighbourhoods). */
+    neighbourhoodsNote: string;
   };
   contact: {
     label: string;
@@ -207,4 +215,25 @@ export interface BusinessInfo {
     rating: number;
     source: string;
   };
+}
+
+export interface GalleryPhoto {
+  /** Public path under /fotos (optimised WebP, no metadata). */
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  /** CSS object-position for the cropped 4:3 tile (default: center). */
+  objectPosition?: string;
+  /** Service pages that also show this photo. */
+  services?: ServiceSlug[];
+}
+
+export interface GalleryContent {
+  label: string;
+  title: string;
+  subtitle: string;
+  /** Heading for the photo strip on service pages. */
+  serviceTitle: string;
+  photos: GalleryPhoto[];
 }

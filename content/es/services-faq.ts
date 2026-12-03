@@ -22,7 +22,7 @@ export const servicesFaq: ServiceFaqContent[] = [
       {
         question: "¿Cuánto cuesta reparar una persiana?",
         answer:
-          "Depende del problema: una cinta rota no cuesta lo mismo que un motor. Te damos un precio orientativo por teléfono si nos contás qué pasa, y lo confirmamos al verla en persona, sin sorpresas.",
+          "Depende del problema: una cinta rota no cuesta lo mismo que un motor. Te damos un precio orientativo por teléfono si nos cuentas qué pasa, y lo confirmamos al verla en persona, sin sorpresas.",
       },
     ],
   },

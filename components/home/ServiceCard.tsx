@@ -3,7 +3,7 @@
 import Link from "next/link";
 import type { Ref } from "react";
 import ServiceIcon from "@/components/ui/ServiceIcons";
-import { isServiceAvailable, serviceSlugFor } from "@/lib/constants";
+import { isServiceAvailable, servicePath } from "@/lib/constants";
 import { useSpotlightCard } from "@/lib/useSpotlightCard";
 import { cn } from "@/lib/utils";
 import type { Locale, ServiceContent } from "@/lib/types";
@@ -83,7 +83,7 @@ export default function ServiceCard({
       {available ? (
         <Link
           ref={cardRef as Ref<HTMLAnchorElement>}
-          href={`/${locale}/servicios/${serviceSlugFor(service.slug, locale)}`}
+          href={servicePath(service.slug, locale)}
           onMouseMove={handleMouseMove}
           className={cardClassName}
         >

@@ -1,21 +1,21 @@
-import { SITE } from "@/lib/constants";
+import { SITE, NEIGHBOURHOODS, REGULAR_AREA_NAMES } from "@/lib/constants";
 import type { Locale } from "@/lib/types";
 
 type Props = {
   locale: Locale;
   areaServed?: string[];
+  /** Neighbourhoods inside the areaServed municipality (zone pages). */
+  neighbourhoods?: string[];
 };
 
-const DEFAULT_AREA = [
-  "Alicante",
-  "Playa San Juan",
-  "El Campello",
-  "Mutxamel",
-  "Bussot",
-  "Benidorm",
-];
+// Regular service area only (group 1) — "bajo consulta" towns are not
+// advertised as served areas.
+const DEFAULT_AREA = Object.values(REGULAR_AREA_NAMES);
+const DEFAULT_NEIGHBOURHOODS = Object.values(NEIGHBOURHOODS).flat();
 
-export default function SchemaLocalBusiness({ locale, areaServed }: Props) {
+export default function SchemaLocalBusiness({ locale, areaServed, neighbourhoods }: Props) {
+  const places = areaServed ?? DEFAULT_AREA;
+  const subPlaces = areaServed ? (neighbourhoods ?? []) : DEFAULT_NEIGHBOURHOODS;
   const schema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
@@ -43,10 +43,10 @@ export default function SchemaLocalBusiness({ locale, areaServed }: Props) {
       latitude: SITE.location.lat,
       longitude: SITE.location.lng,
     },
-    areaServed: (areaServed ?? DEFAULT_AREA).map((name) => ({
-      "@type": "City",
-      name,
-    })),
+    areaServed: [
+      ...places.map((name) => ({ "@type": "City", name })),
+      ...subPlaces.map((name) => ({ "@type": "Place", name })),
+    ],
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: SITE.reviews.average,
@@ -63,6 +63,7 @@ export default function SchemaLocalBusiness({ locale, areaServed }: Props) {
       },
     ],
     sameAs: [SITE.social.google],
+    hasMap: SITE.social.google,
   };
 
   return (

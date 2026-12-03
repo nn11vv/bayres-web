@@ -3,18 +3,18 @@ import Link from "next/link";
 import { getContent } from "@/lib/i18n";
 import { isLocale, DEFAULT_LOCALE } from "@/lib/i18n";
 import { SITE, LOCATIONS } from "@/lib/constants";
-import type { Locale, ZoneDetailContent, ZoneSlug } from "@/lib/types";
+import type { HomeContent, Locale, ZoneDetailContent, ZoneSlug } from "@/lib/types";
 
 const META = {
   es: {
-    title: "Zonas donde trabajamos",
+    title: "Zonas de servicio en Alicante y alrededores",
     description:
-      "Persianas Bayres presta servicio en Alicante y la Costa Blanca: Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El Campello, Mutxamel, Bussot, Villajoyosa y Benidorm. Zonas ampliadas bajo consulta.",
+      "Zonas de servicio de Persianas Bayres en Alicante y alrededores: Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa de San Juan, El Campello, Mutxamel, Busot y Villajoyosa. Benidorm, Altea y Jávea, bajo consulta.",
   },
   en: {
-    title: "Areas we cover",
+    title: "Service areas in and around Alicante",
     description:
-      "Persianas Bayres serves Alicante and the Costa Blanca: Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El Campello, Mutxamel, Bussot, Villajoyosa and Benidorm. Extended areas on request.",
+      "Persianas Bayres service areas in and around Alicante, on the Costa Blanca: Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa de San Juan, El Campello, Mutxamel, Busot and Villajoyosa. Benidorm, Altea and Jávea on request.",
   },
 } as const;
 
@@ -47,10 +47,6 @@ export async function generateMetadata({
   };
 }
 
-const SECTION_LABEL = {
-  es: { core: "Zonas habituales", extended: "Zonas ampliadas · bajo consulta" },
-  en: { core: "Regular areas", extended: "Extended areas · on request" },
-} as const;
 
 export default async function ZonasPage({
   params,
@@ -59,15 +55,28 @@ export default async function ZonasPage({
 }) {
   const { locale: rawLocale } = await params;
   const locale: Locale = isLocale(rawLocale) ? rawLocale : DEFAULT_LOCALE;
-  const zonesDetail = await getContent<Record<ZoneSlug, ZoneDetailContent>>(
-    locale,
-    "zones-detail",
-  );
+  const [zonesDetail, home] = await Promise.all([
+    getContent<Record<ZoneSlug, ZoneDetailContent>>(locale, "zones-detail"),
+    getContent<HomeContent>(locale, "home"),
+  ]);
   const current = META[locale];
-  const sectionLabel = SECTION_LABEL[locale];
 
-  const core = LOCATIONS.filter((location) => !location.extended);
-  const extended = LOCATIONS.filter((location) => location.extended);
+  const groups = [
+    {
+      key: "regular",
+      copy: home.zones.regular,
+      locations: LOCATIONS.filter((location) => !location.extended),
+      badgeClass: "border-emerald-400/30 bg-emerald-400/10 text-emerald-300",
+      note: home.zones.neighbourhoodsNote,
+    },
+    {
+      key: "on-request",
+      copy: home.zones.onRequest,
+      locations: LOCATIONS.filter((location) => location.extended),
+      badgeClass: "border-orange-400/30 bg-orange-400/10 text-orange-300",
+      note: undefined,
+    },
+  ];
 
   return (
     <main className="px-4 py-24 sm:px-6 sm:py-28">
@@ -79,43 +88,32 @@ export default async function ZonasPage({
           <p className="mx-auto mt-3 max-w-xl text-white/70">{current.description}</p>
         </div>
 
-        <h2 className="mt-12 text-sm font-medium uppercase tracking-wide text-primary-bright">
-          {sectionLabel.core}
-        </h2>
-        <div className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {core.map((location) => {
-            const zone = zonesDetail[location.slug];
-            return (
-              <Link
-                key={location.slug}
-                href={`/${locale}/zonas/${location.slug}`}
-                className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-6 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-primary/30"
-              >
-                <h3 className="font-heading text-xl text-white">{zone.name}</h3>
-                <p className="mt-2 text-sm text-white/70">{zone.hero.subtitle}</p>
-              </Link>
-            );
-          })}
-        </div>
-
-        <h2 className="mt-12 text-sm font-medium uppercase tracking-wide text-white/50">
-          {sectionLabel.extended}
-        </h2>
-        <div className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {extended.map((location) => {
-            const zone = zonesDetail[location.slug];
-            return (
-              <Link
-                key={location.slug}
-                href={`/${locale}/zonas/${location.slug}`}
-                className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-6 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-primary/30"
-              >
-                <h3 className="font-heading text-xl text-white">{zone.name}</h3>
-                <p className="mt-2 text-sm text-white/70">{zone.hero.subtitle}</p>
-              </Link>
-            );
-          })}
-        </div>
+        {groups.map((group) => (
+          <section key={group.key} className="mt-14">
+            <span
+              className={`inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium ${group.badgeClass}`}
+            >
+              {group.copy.badge}
+            </span>
+            <h2 className="mt-3 font-heading text-2xl text-white">{group.copy.title}</h2>
+            {group.note && <p className="mt-2 text-sm text-white/50">{group.note}</p>}
+            <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {group.locations.map((location) => {
+                const zone = zonesDetail[location.slug];
+                return (
+                  <Link
+                    key={location.slug}
+                    href={`/${locale}/zonas/${location.slug}`}
+                    className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-6 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-primary/30"
+                  >
+                    <h3 className="font-heading text-xl text-white">{zone.name}</h3>
+                    <p className="mt-2 text-sm text-white/70">{zone.hero.subtitle}</p>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        ))}
       </div>
     </main>
   );

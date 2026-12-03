@@ -9,7 +9,7 @@ const META = {
     description:
       "Consejos sobre persianas, mosquiteras y mantenimiento del hogar en Alicante. Próximamente.",
     heading: "Próximamente",
-    body: "Estamos preparando artículos con consejos prácticos sobre persianas, mosquiteras y mantenimiento del hogar. Mientras tanto, si tenés una consulta, escribinos por WhatsApp.",
+    body: "Estamos preparando artículos con consejos prácticos sobre persianas, mosquiteras y mantenimiento del hogar. Mientras tanto, si tienes una consulta, escríbenos por WhatsApp.",
   },
   en: {
     title: "Blog",

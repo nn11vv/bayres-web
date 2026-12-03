@@ -13,7 +13,7 @@ export const home: HomeContent = {
       "Urgent jobs prioritised",
       "Free quote, no obligation",
       "English-speaking team",
-      "Alicante & Costa Blanca",
+      "Alicante & surrounding areas",
     ],
   },
   stats: [
@@ -55,7 +55,7 @@ export const home: HomeContent = {
         icon: "languages",
         title: "English spoken",
         description:
-          "We know many Costa Blanca residents don't speak Spanish. We speak English too, same number: +34 695 266 981.",
+          "We know many residents in and around Alicante don't speak Spanish. We speak English too, same number: +34 695 266 981.",
       },
       {
         icon: "wrench",
@@ -65,9 +65,9 @@ export const home: HomeContent = {
       },
       {
         icon: "pin",
-        title: "Alicante & Costa Blanca",
+        title: "Alicante & surrounding areas",
         description:
-          "Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El Campello, Mutxamel, Bussot, Villajoyosa, Benidorm and Coveta Fumá. Your neighbourhood, our patch.",
+          "Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa de San Juan, El Campello, Mutxamel, Busot and Villajoyosa. Your neighbourhood, our patch.",
       },
     ],
   },
@@ -79,9 +79,12 @@ export const home: HomeContent = {
   },
   zones: {
     label: "Where we work",
-    title: "Coverage across Alicante & Costa Blanca",
+    title: "Service areas in and around Alicante",
     subtitle: "Areas we cover regularly. Outside these, ask us — no obligation.",
-    extendedNote: "We also cover, on request: Jávea and Altea.",
+    regular: { badge: "Regular service area", title: "Alicante and metropolitan area" },
+    onRequest: { badge: "On request", title: "Other towns" },
+    neighbourhoodsNote:
+      "We cover every neighbourhood, including Villafranqueza, La Albufereta and Cabo de las Huertas (Alicante), Bonalba (Mutxamel) and Coveta Fumà and Fabraquer (El Campello).",
   },
   contact: {
     label: "Contact",

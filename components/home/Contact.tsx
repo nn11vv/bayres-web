@@ -1,6 +1,6 @@
 import AppointmentForm from "@/components/ui/AppointmentForm";
 import RevealSection from "@/components/ui/RevealSection";
-import { TELEFONO_ES, WHATSAPP_ES } from "@/lib/constants";
+import { SITE, TELEFONO_ES, WHATSAPP_ES } from "@/lib/constants";
 import { getContent } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import type { HomeContent, Locale, ServiceContent } from "@/lib/types";
@@ -18,6 +18,11 @@ const CONTACT_OPTIONS = (locale: Locale) => [
     label: locale === "es" ? "Teléfono" : "Phone",
     value: TELEFONO_ES,
     href: `tel:${TELEFONO_ES.replace(/\s/g, "")}`,
+  },
+  {
+    label: locale === "es" ? "Cómo llegar" : "Directions",
+    value: locale === "es" ? "Ver en Google Maps" : "View on Google Maps",
+    href: SITE.social.google,
   },
 ];
 
@@ -41,7 +46,7 @@ export default async function Contact({ locale }: { locale: Locale }) {
           <p className="mx-auto mt-3 max-w-xl text-white/70">{contact.subtitle}</p>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
           {CONTACT_OPTIONS(locale).map((option) => (
             <a
               key={option.label}

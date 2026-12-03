@@ -8,7 +8,7 @@ import SchemaFAQ from "@/components/seo/SchemaFAQ";
 import SchemaBreadcrumb from "@/components/seo/SchemaBreadcrumb";
 import { getContent } from "@/lib/i18n";
 import { isLocale, DEFAULT_LOCALE } from "@/lib/i18n";
-import { SITE, LOCATIONS } from "@/lib/constants";
+import { SITE, LOCATIONS, NEIGHBOURHOODS, neighbourhoodsSentence } from "@/lib/constants";
 import type { Locale, ReviewContent, ZoneDetailContent, ZoneSlug } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -100,12 +100,25 @@ export default async function ZonaPage({
   const labels = LABELS[locale];
 
   const currentLocation = LOCATIONS.find((location) => location.slug === zona);
-  const nearby = LOCATIONS.filter((location) => location.slug !== zona).slice(0, 3);
+  // "Bajo consulta" pages only suggest the other on-request towns: listing
+  // regular-area zones there (subtitle "Servicio habitual en la zona")
+  // contradicted the page's own framing.
+  const nearby = LOCATIONS.filter(
+    (location) =>
+      location.slug !== zona && location.extended === (currentLocation?.extended ?? false),
+  ).slice(0, 3);
   const review = reviews[(currentLocation?.priority ?? 0) % reviews.length];
+  const neighbourhoods = neighbourhoodsSentence(zona as ZoneSlug, locale);
 
   return (
     <main>
-      <SchemaLocalBusiness locale={locale} areaServed={[zone.name]} />
+      <SchemaLocalBusiness
+        locale={locale}
+        // "Bajo consulta" towns fall back to the regular-area default
+        // instead of being advertised as a served area.
+        areaServed={currentLocation?.extended ? undefined : [zone.name]}
+        neighbourhoods={NEIGHBOURHOODS[zona as ZoneSlug]}
+      />
       <SchemaFAQ items={zone.faq} />
       <SchemaBreadcrumb
         items={[
@@ -134,6 +147,7 @@ export default async function ZonaPage({
           {zone.intro.split("\n\n").map((paragraph, index) => (
             <p key={index}>{paragraph}</p>
           ))}
+          {neighbourhoods && <p>{neighbourhoods}</p>}
         </div>
       </section>
 
