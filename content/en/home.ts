@@ -79,7 +79,7 @@ export const home: HomeContent = {
   },
   zones: {
     label: "Where we work",
-    title: "Coverage in and around Alicante",
+    title: "Service areas in and around Alicante",
     subtitle: "Areas we cover regularly. Outside these, ask us — no obligation.",
     extendedNote: "We also cover, on request: Jávea and Altea.",
   },

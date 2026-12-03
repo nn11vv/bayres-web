@@ -2,6 +2,7 @@
 
 import { usePathname, useRouter } from "next/navigation";
 import { LOCALES } from "@/lib/i18n";
+import { localizedPathFor } from "@/lib/constants";
 import type { Locale } from "@/lib/types";
 import { cn, setCookie } from "@/lib/utils";
 
@@ -12,8 +13,7 @@ export default function LangSwitcher({ locale }: { locale: Locale }) {
   function switchTo(target: Locale) {
     if (target === locale) return;
 
-    const rest = pathname.split("/").slice(2).join("/");
-    const nextPath = `/${target}${rest ? `/${rest}` : ""}`;
+    const nextPath = localizedPathFor(pathname, target);
 
     setCookie("NEXT_LOCALE", target, 31536000);
     router.push(nextPath);

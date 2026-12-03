@@ -1,10 +1,10 @@
 import type { MetadataRoute } from "next";
-import { SITE, LOCATIONS, SERVICES, serviceSlugFor } from "@/lib/constants";
+import { SITE, LOCATIONS, SERVICES, servicePath } from "@/lib/constants";
 import { LOCALES } from "@/lib/i18n";
 
 // Builds the alternates.languages block for a path that's identical across
 // locales (e.g. /zonas, /contacto) — pass a function of locale -> path for
-// routes whose path differs per locale (e.g. /servicios/{slug}).
+// routes whose path differs per locale (e.g. service pages).
 function alternatesFor(pathFor: (locale: "es" | "en") => string) {
   return {
     languages: {
@@ -39,13 +39,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
     for (const service of SERVICES) {
       routes.push({
-        url: `${SITE.domain}/${locale}/servicios/${service.slug[locale]}`,
+        url: `${SITE.domain}${servicePath(service.id, locale)}`,
         lastModified: now,
         changeFrequency: "monthly",
         priority: 0.8,
-        alternates: alternatesFor(
-          (l) => `/${l}/servicios/${serviceSlugFor(service.id, l)}`,
-        ),
+        alternates: alternatesFor((l) => servicePath(service.id, l)),
       });
     }
   }

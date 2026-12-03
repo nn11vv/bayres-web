@@ -16,6 +16,12 @@ export interface LocalizedSlug {
 export interface Service {
   id: ServiceSlug;
   slug: LocalizedSlug;
+  /**
+   * Descriptive top-level path per locale (e.g. "persianas-alicante").
+   * When set, it is the public URL: next.config rewrites it onto
+   * /{locale}/servicios/{slug} and 301-redirects the old path to it.
+   */
+  path?: LocalizedSlug;
   category: ServiceCategory;
   available: boolean;
 }

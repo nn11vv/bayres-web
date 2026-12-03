@@ -94,12 +94,14 @@ export const SERVICES: Service[] = [
   {
     id: "persianas",
     slug: { es: "persianas", en: "blinds" },
+    path: { es: "persianas-alicante", en: "blinds-alicante" },
     category: "core",
     available: true,
   },
   {
     id: "mosquiteras",
     slug: { es: "mosquiteras", en: "fly-screens" },
+    path: { es: "mosquiteras-alicante", en: "fly-screens-alicante" },
     category: "core",
     available: true,
   },
@@ -131,6 +133,45 @@ export function isServiceAvailable(id: ServiceSlug): boolean {
 export function serviceSlugFor(id: ServiceSlug, locale: Locale): string {
   const service = SERVICES.find((entry) => entry.id === id);
   return service ? service.slug[locale] : id;
+}
+
+// Public, locale-prefixed path of a service page — the ONLY way URLs to
+// service pages should be built (links, canonical, hreflang, sitemap,
+// schema). Services with a descriptive `path` live at /{locale}/{path};
+// the rest stay under /{locale}/servicios/{slug}.
+export function servicePath(id: ServiceSlug, locale: Locale): string {
+  const service = SERVICES.find((entry) => entry.id === id);
+  if (!service) return `/${locale}/servicios/${id}`;
+  return service.path
+    ? `/${locale}/${service.path[locale]}`
+    : `/${locale}/servicios/${service.slug[locale]}`;
+}
+
+// Equivalent page in another locale for the language switcher: service
+// pages have per-locale paths, everything else only swaps the prefix.
+export function localizedPathFor(pathname: string, target: Locale): string {
+  const locales: Locale[] = ["es", "en"];
+  for (const service of SERVICES) {
+    if (locales.some((locale) => servicePath(service.id, locale) === pathname)) {
+      return servicePath(service.id, target);
+    }
+  }
+  const rest = pathname.split("/").slice(2).join("/");
+  return `/${target}${rest ? `/${rest}` : ""}`;
+}
+
+// Internal route (app/[locale]/servicios/[slug]) behind each descriptive
+// path — consumed by next.config.ts to build rewrites + 301 redirects.
+export function serviceRouteAliases(): { publicPath: string; internalPath: string }[] {
+  const locales: Locale[] = ["es", "en"];
+  return SERVICES.flatMap((service) =>
+    service.path
+      ? locales.map((locale) => ({
+          publicPath: `/${locale}/${service.path![locale]}`,
+          internalPath: `/${locale}/servicios/${service.slug[locale]}`,
+        }))
+      : [],
+  );
 }
 
 // Resolves a service definition from a locale-specific URL slug — the

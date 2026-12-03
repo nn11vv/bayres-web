@@ -79,7 +79,7 @@ export const home: HomeContent = {
   },
   zones: {
     label: "Dónde trabajamos",
-    title: "Cobertura en Alicante y alrededores",
+    title: "Zonas de servicio en Alicante y alrededores",
     subtitle: "Zonas donde vamos habitualmente. Fuera de estas, consulta sin compromiso.",
     extendedNote: "También atendemos, bajo consulta: Jávea y Altea.",
   },

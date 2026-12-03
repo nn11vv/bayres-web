@@ -1,4 +1,7 @@
 import type { NextConfig } from "next";
+import { serviceRouteAliases } from "./lib/constants";
+
+const serviceAliases = serviceRouteAliases();
 
 const nextConfig: NextConfig = {
   images: {
@@ -9,13 +12,32 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async rewrites() {
+    return {
+      // Descriptive service URLs (/es/persianas-alicante…) are served by the
+      // existing app/[locale]/servicios/[slug] route.
+      beforeFiles: serviceAliases.map(({ publicPath, internalPath }) => ({
+        source: publicPath,
+        destination: internalPath,
+      })),
+      afterFiles: [],
+      fallback: [],
+    };
+  },
   async redirects() {
     return [
+      // Old service URLs -> descriptive ones. Redirects match the incoming
+      // URL only, so the rewrite above can't loop back into them.
+      ...serviceAliases.map(({ publicPath, internalPath }) => ({
+        source: internalPath,
+        destination: publicPath,
+        statusCode: 301,
+      })),
       // Coveta Fumà dejó de ser zona propia: es un barrio de El Campello.
       {
         source: "/:locale(es|en)/zonas/coveta-fuma",
         destination: "/:locale/zonas/el-campello",
-        permanent: true,
+        statusCode: 301,
       },
     ];
   },

@@ -7,14 +7,14 @@ import type { Locale, ZoneDetailContent, ZoneSlug } from "@/lib/types";
 
 const META = {
   es: {
-    title: "Zonas donde trabajamos",
+    title: "Zonas de servicio en Alicante y alrededores",
     description:
-      "Persianas Bayres presta servicio en Alicante y alrededores: Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El Campello, Mutxamel, Bussot, Villajoyosa y Benidorm. Zonas ampliadas bajo consulta.",
+      "Zonas de servicio de Persianas Bayres en Alicante y alrededores: Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa de San Juan, El Campello, Mutxamel, Busot y Villajoyosa. Benidorm, Altea y Jávea, bajo consulta.",
   },
   en: {
-    title: "Areas we cover",
+    title: "Service areas in and around Alicante",
     description:
-      "Persianas Bayres serves homes in and around Alicante, on the Costa Blanca: Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa San Juan, El Campello, Mutxamel, Bussot, Villajoyosa and Benidorm. Extended areas on request.",
+      "Persianas Bayres service areas in and around Alicante, on the Costa Blanca: Alicante, San Vicente del Raspeig, San Juan de Alicante, Playa de San Juan, El Campello, Mutxamel, Busot and Villajoyosa. Benidorm, Altea and Jávea on request.",
   },
 } as const;
 
