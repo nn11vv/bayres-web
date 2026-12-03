@@ -26,6 +26,8 @@ const contentLoaders: Record<string, (locale: Locale) => Promise<unknown>> = {
   "services-faq": (locale) =>
     import(`../content/${locale}/services-faq`).then((m) => m.servicesFaq),
   nav: (locale) => import(`../content/${locale}/nav`).then((m) => m.nav),
+  gallery: (locale) =>
+    import(`../content/${locale}/gallery`).then((m) => m.gallery),
 };
 
 export async function getContent<T = unknown>(

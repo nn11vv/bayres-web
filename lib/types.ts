@@ -216,3 +216,22 @@ export interface BusinessInfo {
     source: string;
   };
 }
+
+export interface GalleryPhoto {
+  /** Public path under /fotos (optimised WebP, no metadata). */
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  /** Service pages that also show this photo. */
+  services?: ServiceSlug[];
+}
+
+export interface GalleryContent {
+  label: string;
+  title: string;
+  subtitle: string;
+  /** Heading for the photo strip on service pages. */
+  serviceTitle: string;
+  photos: GalleryPhoto[];
+}

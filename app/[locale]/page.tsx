@@ -5,6 +5,7 @@ import Hero from "@/components/home/Hero";
 import StatsBand from "@/components/home/StatsBand";
 import Services from "@/components/home/Services";
 import WhyUs from "@/components/home/WhyUs";
+import Gallery from "@/components/home/Gallery";
 import Reviews from "@/components/home/Reviews";
 import Zones from "@/components/home/Zones";
 import Contact from "@/components/home/Contact";
@@ -67,6 +68,7 @@ export default async function HomePage({
       <StatsBand locale={locale} />
       <Services locale={locale} />
       <WhyUs locale={locale} />
+      <Gallery locale={locale} />
       <Reviews locale={locale} />
       <Zones locale={locale} />
       <Contact locale={locale} />

@@ -63,6 +63,7 @@ export default function SchemaLocalBusiness({ locale, areaServed, neighbourhoods
       },
     ],
     sameAs: [SITE.social.google],
+    hasMap: SITE.social.google,
   };
 
   return (

@@ -4,6 +4,8 @@ import Link from "next/link";
 import ServiceIcon from "@/components/ui/ServiceIcons";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import FAQAccordion from "@/components/ui/FAQAccordion";
+import PhotoGrid from "@/components/ui/PhotoGrid";
+import RevealSection from "@/components/ui/RevealSection";
 import SchemaService from "@/components/seo/SchemaService";
 import SchemaFAQ from "@/components/seo/SchemaFAQ";
 import SchemaBreadcrumb from "@/components/seo/SchemaBreadcrumb";
@@ -17,7 +19,13 @@ import {
   serviceByLocaleSlug,
   servicePath,
 } from "@/lib/constants";
-import type { Locale, ServiceContent, ServiceFaqContent, ServiceSlug } from "@/lib/types";
+import type {
+  GalleryContent,
+  Locale,
+  ServiceContent,
+  ServiceFaqContent,
+  ServiceSlug,
+} from "@/lib/types";
 
 // Parent [locale] layout already generates one call of this per locale
 // (es, en) and passes it in via params — each service then contributes
@@ -177,10 +185,14 @@ export default async function ServiceDetailPage({
     notFound();
   }
 
-  const [service, faq] = await Promise.all([
+  const [service, faq, gallery] = await Promise.all([
     getService(locale, definition.id),
     getServiceFaq(locale, definition.id),
+    getContent<GalleryContent>(locale, "gallery"),
   ]);
+  const servicePhotos = gallery.photos.filter((photo) =>
+    photo.services?.includes(definition.id),
+  );
 
   if (!service) {
     notFound();
@@ -210,7 +222,7 @@ export default async function ServiceDetailPage({
         ]}
       />
 
-      <section className="bg-gradient-to-b from-primary/10 to-transparent px-4 py-24 sm:px-6 sm:py-28">
+      <section className="bg-gradient-to-b from-primary/10 to-transparent px-4 pb-12 pt-24 sm:px-6 sm:py-28">
         <div className="mx-auto max-w-3xl text-center">
           <ServiceIcon slug={service.slug} className="mx-auto h-16 w-16" />
           <h1 className="mt-5 font-heading text-4xl text-white sm:text-5xl">
@@ -239,7 +251,9 @@ export default async function ServiceDetailPage({
         </div>
       </section>
 
-      <section className="px-4 py-24 sm:px-6 sm:py-28">
+      {/* Continues the hero: no top padding, otherwise hero pb + section pt
+          stack into a ~190px gap on mobile. */}
+      <section className="px-4 pb-24 sm:px-6 sm:pb-28">
         <div className="mx-auto max-w-3xl">
           <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {service.features.map((feature) => (
@@ -253,6 +267,17 @@ export default async function ServiceDetailPage({
           </ul>
         </div>
       </section>
+
+      {servicePhotos.length > 0 && (
+        <section className="px-4 pb-24 sm:px-6 sm:pb-28">
+          <RevealSection className="mx-auto max-w-5xl">
+            <h2 className="text-center font-heading text-2xl text-white sm:text-3xl">
+              {gallery.serviceTitle}
+            </h2>
+            <PhotoGrid photos={servicePhotos} className="mt-8" />
+          </RevealSection>
+        </section>
+      )}
 
       <section className="px-4 py-24 sm:px-6 sm:py-28">
         <div className="mx-auto max-w-4xl">

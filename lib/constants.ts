@@ -243,7 +243,9 @@ export const SITE = {
   },
   email: "persianasbayres@gmail.com",
   social: {
-    google: "https://www.google.com/maps/place/Persianas+Bayres",
+    // Google Business Profile "Persianas Bayres | Persianista en Alicante"
+    // (verified). Used for reviews CTA, footer, contact and schema.org.
+    google: "https://maps.app.goo.gl/bun9MMmWdyqDrgrt7",
   },
   reviews: {
     count: 200,

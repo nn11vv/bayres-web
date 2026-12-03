@@ -1,8 +1,9 @@
 import { getContent } from "@/lib/i18n";
+import { SITE } from "@/lib/constants";
 import type { HomeContent, Locale, ReviewContent } from "@/lib/types";
 
-const GOOGLE_REVIEWS_URL =
-  "https://www.google.com/search?q=Persianas+Bayres+Mutxamel+reviews";
+// Same Google Business Profile as the footer/contact/schema links.
+const GOOGLE_REVIEWS_URL = SITE.social.google;
 
 function Stars({ count }: { count: number }) {
   return (
