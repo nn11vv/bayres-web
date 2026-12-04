@@ -16,16 +16,17 @@ export default async function Navbar({ locale }: { locale: Locale }) {
           variant="white"
           height={44}
           priority
-          wrapperClassName="[--logo-h:36px] sm:[--logo-h:44px]"
+          wrapperClassName="[--logo-h:30px] min-[414px]:[--logo-h:36px] sm:[--logo-h:44px]"
         />
       </Link>
 
-      <div className="flex items-center gap-3 sm:gap-4">
+      <div className="flex items-center gap-2 min-[390px]:gap-3 sm:gap-4">
         <LangSwitcher locale={locale} />
         <WhatsAppButton
           locale={locale}
           label={nav.ctaWhatsApp}
-          className="px-5 py-2.5"
+          shortLabel="WhatsApp"
+          className="gap-1.5 whitespace-nowrap px-3 py-2 sm:gap-2 sm:px-5 sm:py-2.5 max-[389px]:[&_span]:sr-only"
         />
       </div>
     </NavbarShell>

@@ -22,11 +22,14 @@ const VARIANT_STYLES: Record<WhatsAppVariant, string> = {
 export default function WhatsAppButton({
   locale,
   label = "WhatsApp",
+  shortLabel,
   variant = "whatsapp",
   className,
 }: {
   locale: Locale;
   label?: string;
+  /** Shown instead of `label` below the sm breakpoint (tight navbar). */
+  shortLabel?: string;
   variant?: WhatsAppVariant;
   className?: string;
 }) {
@@ -43,9 +46,16 @@ export default function WhatsAppButton({
     >
       <WhatsAppIcon className="h-4 w-4 shrink-0" />
       {/* The navbar is tight on phones, so only that variant drops its label. */}
-      <span className={cn(variant === "onPrimary" && "hidden sm:inline")}>
-        {label}
-      </span>
+      {shortLabel ? (
+        <>
+          <span className="sm:hidden">{shortLabel}</span>
+          <span className="hidden sm:inline">{label}</span>
+        </>
+      ) : (
+        <span className={cn(variant === "onPrimary" && "hidden sm:inline")}>
+          {label}
+        </span>
+      )}
     </a>
   );
 }

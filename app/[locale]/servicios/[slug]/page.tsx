@@ -5,6 +5,7 @@ import ServiceIcon from "@/components/ui/ServiceIcons";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import FAQAccordion from "@/components/ui/FAQAccordion";
 import PhotoGrid from "@/components/ui/PhotoGrid";
+import VideoCard from "@/components/ui/VideoCard";
 import RevealSection from "@/components/ui/RevealSection";
 import SchemaService from "@/components/seo/SchemaService";
 import SchemaFAQ from "@/components/seo/SchemaFAQ";
@@ -195,6 +196,9 @@ export default async function ServiceDetailPage({
   const servicePhotos = gallery.photos.filter((photo) =>
     photo.services?.includes(definition.id),
   );
+  const serviceVideos = gallery.videos.filter((video) =>
+    video.services?.includes(definition.id),
+  );
 
   if (!service) {
     notFound();
@@ -270,13 +274,27 @@ export default async function ServiceDetailPage({
         </div>
       </section>
 
-      {servicePhotos.length > 0 && (
+      {(servicePhotos.length > 0 || serviceVideos.length > 0) && (
         <section className="px-4 pb-24 sm:px-6 sm:pb-28">
           <RevealSection className="mx-auto max-w-5xl">
             <h2 className="text-center font-heading text-2xl text-white sm:text-3xl">
               {gallery.serviceTitle}
             </h2>
-            <PhotoGrid photos={servicePhotos} className="mt-8" />
+            {servicePhotos.length > 0 && (
+              <PhotoGrid photos={servicePhotos} className="mt-8" />
+            )}
+            {serviceVideos.length > 0 && (
+              <div className="mt-8 flex flex-wrap justify-center gap-5">
+                {serviceVideos.map((video) => (
+                  <VideoCard
+                    key={video.src}
+                    video={video}
+                    locale={locale}
+                    className="aspect-[9/16] w-full max-w-xs"
+                  />
+                ))}
+              </div>
+            )}
           </RevealSection>
         </section>
       )}

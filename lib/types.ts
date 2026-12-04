@@ -227,6 +227,21 @@ export interface GalleryPhoto {
   objectPosition?: string;
   /** Service pages that also show this photo. */
   services?: ServiceSlug[];
+  /** Shown in the home gallery (default true). */
+  home?: boolean;
+}
+
+export interface GalleryVideo {
+  /** Public path under /videos (H.264 MP4, no audio, no metadata). */
+  src: string;
+  /** WebP poster, same frame size as the video. */
+  poster: string;
+  width: number;
+  height: number;
+  /** Accessible description of what the clip shows. */
+  label: string;
+  /** Service pages that also show this video. */
+  services?: ServiceSlug[];
 }
 
 export interface GalleryContent {
@@ -236,4 +251,6 @@ export interface GalleryContent {
   /** Heading for the photo strip on service pages. */
   serviceTitle: string;
   photos: GalleryPhoto[];
+  /** Home gallery: shown after the photos (see components/home/Gallery). */
+  videos: GalleryVideo[];
 }
