@@ -3,8 +3,8 @@ import type { HomeContent } from "@/lib/types";
 export const home: HomeContent = {
   hero: {
     badge: "+200 five-star reviews on Google",
-    headline: "Blinds, fly screens, and more.",
-    headlineAccent: "Three generations of craftsmanship.",
+    headline: "Blind repair in Alicante",
+    headlineAccent: "Persianas Bayres",
     subheadline:
       "Over 30 years of experience repairing, installing and motorising blinds. Reliable, trustworthy work. We take care of your home.",
     ctaWhatsApp: "Chat on WhatsApp",
@@ -73,8 +73,9 @@ export const home: HomeContent = {
   },
   reviews: {
     label: "Real reviews",
-    title: "+200 reviews. Five stars on average.",
-    subtitle: "Real testimonials from real customers on Google.",
+    title: "More than 200 reviews. 5-star rating.",
+    subtitle:
+      "Our customers' trust is our best endorsement. Discover their experiences and opinions on Google.",
     ctaViewAll: "See all reviews on Google",
   },
   zones: {
