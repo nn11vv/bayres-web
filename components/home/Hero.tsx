@@ -39,8 +39,12 @@ export default async function Hero({ locale }: { locale: Locale }) {
           </span>
 
           <h1 className="mt-6 text-4xl font-medium leading-[1.1] tracking-[-0.03em] text-white sm:text-5xl md:text-6xl">
-            {hero.headline}{" "}
-            <span className="font-accent bg-gradient-to-r from-soft to-bright bg-clip-text italic text-transparent">
+            {hero.headline}
+            {/* bg-clip-text only paints inside the span's box: the extra bottom
+                padding keeps the "y" descender inside it (negative margin
+                cancels it in the layout), the right padding keeps the italic
+                overhang of the last letter. */}
+            <span className="-mb-[0.15em] block w-fit bg-gradient-to-r from-soft to-bright bg-clip-text pb-[0.15em] pr-[0.08em] font-accent italic leading-[1.15] text-transparent">
               {hero.headlineAccent}
             </span>
           </h1>

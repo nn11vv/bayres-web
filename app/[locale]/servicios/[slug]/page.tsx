@@ -5,6 +5,7 @@ import ServiceIcon from "@/components/ui/ServiceIcons";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import FAQAccordion from "@/components/ui/FAQAccordion";
 import PhotoGrid from "@/components/ui/PhotoGrid";
+import VideoCard from "@/components/ui/VideoCard";
 import RevealSection from "@/components/ui/RevealSection";
 import SchemaService from "@/components/seo/SchemaService";
 import SchemaFAQ from "@/components/seo/SchemaFAQ";
@@ -13,7 +14,7 @@ import { getContent } from "@/lib/i18n";
 import { isLocale, DEFAULT_LOCALE } from "@/lib/i18n";
 import {
   SITE,
-  SERVICES,
+  AVAILABLE_SERVICES,
   LOCATIONS,
   REGULAR_AREA_NAMES,
   serviceByLocaleSlug,
@@ -36,7 +37,7 @@ export function generateStaticParams({
   params: { locale: string };
 }) {
   const locale = isLocale(params.locale) ? params.locale : DEFAULT_LOCALE;
-  return SERVICES.map((service) => ({ slug: service.slug[locale] }));
+  return AVAILABLE_SERVICES.map((service) => ({ slug: service.slug[locale] }));
 }
 
 const SEO_TITLE: Record<Locale, Record<ServiceSlug, string>> = {
@@ -181,7 +182,9 @@ export default async function ServiceDetailPage({
   const locale = isLocale(rawLocale) ? rawLocale : DEFAULT_LOCALE;
   const definition = serviceByLocaleSlug(locale, slug);
 
-  if (!definition) {
+  // Hidden services are 301'd to the hub in next.config.ts; this guard only
+  // covers anything that slips past the redirect.
+  if (!definition || !definition.available) {
     notFound();
   }
 
@@ -192,6 +195,9 @@ export default async function ServiceDetailPage({
   ]);
   const servicePhotos = gallery.photos.filter((photo) =>
     photo.services?.includes(definition.id),
+  );
+  const serviceVideos = gallery.videos.filter((video) =>
+    video.services?.includes(definition.id),
   );
 
   if (!service) {
@@ -268,13 +274,27 @@ export default async function ServiceDetailPage({
         </div>
       </section>
 
-      {servicePhotos.length > 0 && (
+      {(servicePhotos.length > 0 || serviceVideos.length > 0) && (
         <section className="px-4 pb-24 sm:px-6 sm:pb-28">
           <RevealSection className="mx-auto max-w-5xl">
             <h2 className="text-center font-heading text-2xl text-white sm:text-3xl">
               {gallery.serviceTitle}
             </h2>
-            <PhotoGrid photos={servicePhotos} className="mt-8" />
+            {servicePhotos.length > 0 && (
+              <PhotoGrid photos={servicePhotos} className="mt-8" />
+            )}
+            {serviceVideos.length > 0 && (
+              <div className="mt-8 flex flex-wrap justify-center gap-5">
+                {serviceVideos.map((video) => (
+                  <VideoCard
+                    key={video.src}
+                    video={video}
+                    locale={locale}
+                    className="aspect-[9/16] w-full max-w-xs"
+                  />
+                ))}
+              </div>
+            )}
           </RevealSection>
         </section>
       )}

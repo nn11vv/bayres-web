@@ -4,7 +4,7 @@ import ServiceCard from "@/components/home/ServiceCard";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import { getContent } from "@/lib/i18n";
 import { isLocale, DEFAULT_LOCALE } from "@/lib/i18n";
-import { SITE, LOCATIONS } from "@/lib/constants";
+import { SITE, LOCATIONS, onlyAvailable } from "@/lib/constants";
 import type { ReviewContent, ServiceContent } from "@/lib/types";
 
 const META = {
@@ -12,9 +12,9 @@ const META = {
     label: "Lo que hacemos",
     title: "Nuestros servicios",
     description:
-      "Persianas, mosquiteras, aire acondicionado y electricidad doméstica en Alicante. Más de 30 años de oficio, en Alicante desde 2023. +200 reseñas 5⭐.",
+      "Reparación, instalación y motorización de persianas, y mosquiteras a medida, en Alicante. Más de 30 años de oficio. Más de 200 reseñas de 5 estrellas.",
     intro: [
-      "Julián trae más de 30 años de experiencia reparando persianas desde Buenos Aires, y está en Alicante desde 2023. Eso sigue siendo el corazón del negocio: persianas y mosquiteras, hecho bien, sin atajos. Con los años sumamos instalación de aire acondicionado y pequeños trabajos de electricidad doméstica, siempre con el mismo criterio: si podemos hacerlo bien, lo hacemos; si no, te lo decimos y te recomendamos a quien corresponda.",
+      "Julián trae más de 30 años de experiencia reparando persianas desde Buenos Aires, y está en Alicante desde 2023. Eso sigue siendo el corazón del negocio: persianas y mosquiteras, hecho bien, sin atajos. Y siempre con el mismo criterio: si podemos hacerlo bien, lo hacemos; si no, te lo decimos y te recomendamos a quien corresponda.",
       "No trabajamos con un catálogo cerrado de precios fijos, porque cada persiana, cada ventana y cada instalación es distinta. Lo que sí mantenemos siempre es el mismo proceso: escuchamos qué necesitas, vamos a verlo, y te damos un presupuesto claro antes de tocar nada.",
     ],
     zonesCta: "Ver zonas donde trabajamos",
@@ -26,9 +26,9 @@ const META = {
     label: "What we do",
     title: "Our services",
     description:
-      "Blinds, fly screens, air conditioning and small home electrics in Alicante. 30+ years of craft, in Alicante since 2023. +200 five-star reviews.",
+      "Blind repair, installation and motorisation, plus made-to-measure fly screens, in Alicante. 30+ years of craft, in Alicante since 2023. 200+ five-star reviews.",
     intro: [
-      "Julián brings over 30 years of experience repairing blinds from Buenos Aires, and he's been in Alicante since 2023. That's still the heart of the business: blinds and fly screens, done properly, no shortcuts. Over the years we added air conditioning installation and small home electrics, always with the same approach — if we can do it well, we do it; if not, we tell you and point you to someone who can.",
+      "Julián brings over 30 years of experience repairing blinds from Buenos Aires, and he's been in Alicante since 2023. That's still the heart of the business: blinds and fly screens, done properly, no shortcuts. Always with the same approach: if we can do it well, we do it; if not, we tell you and point you to someone who can.",
       "We don't work off a fixed price list, because every blind, window and installation is different. What stays the same is the process: we listen to what you need, we come and see it, and we give you a clear quote before touching anything.",
     ],
     zonesCta: "See areas we cover",
@@ -100,7 +100,7 @@ export default async function ServiciosPage({
         </div>
 
         <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2">
-          {services.map((service, index) => (
+          {onlyAvailable(services).map((service, index) => (
             <ServiceCard key={service.slug} service={service} locale={locale} index={index} />
           ))}
         </div>

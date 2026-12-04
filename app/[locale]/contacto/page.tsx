@@ -7,12 +7,12 @@ const META = {
   es: {
     title: "Contacto",
     description:
-      "Pide presupuesto sin compromiso para persianas, mosquiteras, aire acondicionado o electricidad doméstica en Alicante. WhatsApp, teléfono o formulario — te respondemos rápido.",
+      "Pide presupuesto sin compromiso para persianas y mosquiteras en Alicante. WhatsApp, teléfono o formulario: te respondemos rápido.",
   },
   en: {
     title: "Contact",
     description:
-      "Request a no-obligation quote for blinds, fly screens, air conditioning or home electrics in Alicante. WhatsApp, phone or form — we reply quickly.",
+      "Request a no-obligation quote for blinds and fly screens in Alicante. WhatsApp, phone or form — we reply quickly.",
   },
 } as const;
 

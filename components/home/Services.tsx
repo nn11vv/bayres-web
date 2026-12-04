@@ -1,4 +1,5 @@
 import ServiceCard from "@/components/home/ServiceCard";
+import { onlyAvailable } from "@/lib/constants";
 import { getContent } from "@/lib/i18n";
 import type { HomeContent, Locale, ServiceContent } from "@/lib/types";
 
@@ -23,8 +24,8 @@ export default async function Services({ locale }: { locale: Locale }) {
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {services.map((service, index) => (
+        <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 gap-6 sm:grid-cols-2">
+          {onlyAvailable(services).map((service, index) => (
             <ServiceCard
               key={service.slug}
               service={service}

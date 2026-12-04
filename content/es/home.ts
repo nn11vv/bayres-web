@@ -3,8 +3,8 @@ import type { HomeContent } from "@/lib/types";
 export const home: HomeContent = {
   hero: {
     badge: "+200 reseñas · 5 estrellas en Google",
-    headline: "Persianas, mosquiteras y más.",
-    headlineAccent: "Con la confianza de 3 generaciones.",
+    headline: "Reparación de persianas en Alicante",
+    headlineAccent: "Persianas Bayres",
     subheadline:
       "Más de 30 años de experiencia en reparación, instalación y motorización de persianas. Trabajo confiable y seguro. Cuidamos tu hogar.",
     ctaWhatsApp: "Consulta por WhatsApp",
@@ -25,7 +25,8 @@ export const home: HomeContent = {
   services: {
     label: "Lo que hacemos",
     title: "Servicios que ofrecemos",
-    subtitle: "Todo lo que tu hogar necesita, con un solo equipo de confianza.",
+    subtitle:
+      "Persianas y mosquiteras: reparamos, instalamos y motorizamos, con el oficio de tres generaciones.",
     secondaryLabel: "También hacemos",
   },
   whyUs: {
@@ -73,8 +74,9 @@ export const home: HomeContent = {
   },
   reviews: {
     label: "Reseñas reales",
-    title: "+200 opiniones. 5 estrellas de promedio.",
-    subtitle: "Testimonios reales de clientes reales en Google.",
+    title: "Más de 200 reseñas. Valoración de 5 estrellas.",
+    subtitle:
+      "La confianza de nuestros clientes es nuestro mejor aval. Descubre sus experiencias y opiniones en Google.",
     ctaViewAll: "Ver todas las reseñas en Google",
   },
   zones: {
