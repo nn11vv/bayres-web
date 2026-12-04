@@ -18,6 +18,11 @@ const TIME_EMAIL_LABEL: Record<string, string> = {
   cualquiera: "Cualquiera",
 };
 
+// Sender of the notification email. onboarding@resend.dev only delivers to
+// the Resend account owner, so production sets RESEND_FROM to an address
+// on the verified domain, e.g. "Persianas Bayres <avisos@persianasbayres.com>".
+const RESEND_FROM_FALLBACK = "Persianas Bayres <onboarding@resend.dev>";
+
 const VALID_SERVICE_IDS = SERVICES.filter((service) => service.available).map(
   (service) => service.id,
 );
@@ -108,11 +113,10 @@ export async function POST(request: Request) {
   if (resendApiKey && notificationEmail) {
     try {
       const resend = new Resend(resendApiKey);
-      await resend.emails.send({
-        // resend.dev works without a verified domain for testing; swap
-        // for a persianasbayres.com address once that domain is
-        // verified in Resend.
-        from: "Persianas Bayres <onboarding@resend.dev>",
+      // The SDK doesn't throw on API errors (403 unverified domain, 422…):
+      // it returns them in `error`, so that has to be checked explicitly.
+      const { error: sendError } = await resend.emails.send({
+        from: process.env.RESEND_FROM?.trim() || RESEND_FROM_FALLBACK,
         to: notificationEmail,
         subject: `Nueva cita (${locale}) — ${name}`,
         text: [
@@ -126,6 +130,12 @@ export async function POST(request: Request) {
           .filter(Boolean)
           .join("\n"),
       });
+      if (sendError) {
+        console.error(
+          "[api/citas] Resend rejected the notification:",
+          JSON.stringify(sendError),
+        );
+      }
     } catch (emailError) {
       console.error("[api/citas] Resend notification failed:", emailError);
     }
