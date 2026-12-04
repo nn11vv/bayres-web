@@ -28,3 +28,6 @@ create table if not exists public.citas (
 );
 
 alter table public.citas enable row level security;
+
+-- Proyectos nuevos de Supabase no dan permisos por defecto al rol del servidor; sin este grant /api/citas falla con 42501
+grant select, insert, update, delete on table public.citas to service_role;
