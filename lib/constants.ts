@@ -155,12 +155,34 @@ export const SERVICES: Service[] = [
   },
 ];
 
-// Whether a service can currently be booked — false for services pending
-// certification/licensing to advertise under that trade. Drives the
-// "coming soon" badge on home cards, the AppointmentForm selector, and the
-// /api/citas server-side validator, all from this one flag.
+// `available: false` hides a service from the whole public site: home
+// cards, /servicios hub, its own page (301 to the hub, see
+// unavailableServiceRedirects), sitemap, AppointmentForm selector and the
+// /api/citas validator. Its content (content/{locale}/services.ts, FAQ,
+// SEO titles) and animated icons stay in place so it can be switched back
+// on by flipping the flag.
 export function isServiceAvailable(id: ServiceSlug): boolean {
   return SERVICES.find((entry) => entry.id === id)?.available ?? false;
+}
+
+export const AVAILABLE_SERVICES: Service[] = SERVICES.filter((service) => service.available);
+
+// Filters a content list (keyed by `slug` = stable service id) down to
+// the services currently offered.
+export function onlyAvailable<T extends { slug: ServiceSlug }>(list: T[]): T[] {
+  return list.filter((entry) => isServiceAvailable(entry.slug));
+}
+
+// 301s from every public URL of a hidden service to the /servicios hub —
+// consumed by next.config.ts.
+export function unavailableServiceRedirects(): { source: string; destination: string }[] {
+  const locales: Locale[] = ["es", "en"];
+  return SERVICES.filter((service) => !service.available).flatMap((service) =>
+    locales.map((locale) => ({
+      source: servicePath(service.id, locale),
+      destination: `/${locale}/servicios`,
+    })),
+  );
 }
 
 // Resolves the URL slug for a service, in a given locale, from its

@@ -25,7 +25,8 @@ export const home: HomeContent = {
   services: {
     label: "Lo que hacemos",
     title: "Servicios que ofrecemos",
-    subtitle: "Todo lo que tu hogar necesita, con un solo equipo de confianza.",
+    subtitle:
+      "Persianas y mosquiteras: reparamos, instalamos y motorizamos, con el oficio de tres generaciones.",
     secondaryLabel: "También hacemos",
   },
   whyUs: {

@@ -78,9 +78,8 @@ export default async function NosotrosPage({
             </p>
             <p>
               Empezamos reparando persianas de PVC y aluminio, y con los
-              años sumamos instalación de mosquiteras a medida, motorización
-              de persianas, instalación de aire acondicionado y pequeños
-              trabajos de electricidad doméstica. Pero el núcleo del negocio
+              años sumamos instalación de mosquiteras a medida y motorización
+              de persianas. Pero el núcleo del negocio
               sigue siendo el mismo: persianas y mosquiteras, hecho bien, sin
               atajos.
             </p>
@@ -127,9 +126,8 @@ export default async function NosotrosPage({
             </p>
             <p>
               We started out repairing PVC and aluminium blinds, and over
-              the years added made-to-measure fly screen installation,
-              blind motorisation, air conditioning installation and small
-              home electrics jobs. But the core of the business is still
+              the years added made-to-measure fly screen installation and
+              blind motorisation. But the core of the business is still
               the same: blinds and fly screens, done properly, no shortcuts.
             </p>
             <p>

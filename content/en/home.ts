@@ -25,7 +25,8 @@ export const home: HomeContent = {
   services: {
     label: "What we do",
     title: "Our services",
-    subtitle: "Everything your home needs, with one team you can trust.",
+    subtitle:
+      "Blinds and fly screens: we repair, install and motorise, with three generations of craft.",
     secondaryLabel: "We also do",
   },
   whyUs: {

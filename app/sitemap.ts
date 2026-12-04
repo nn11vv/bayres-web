@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE, LOCATIONS, SERVICES, servicePath } from "@/lib/constants";
+import { SITE, LOCATIONS, AVAILABLE_SERVICES, servicePath } from "@/lib/constants";
 import { LOCALES } from "@/lib/i18n";
 
 // Builds the alternates.languages block for a path that's identical across
@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       alternates: alternatesFor((l) => `/${l}/servicios`),
     });
-    for (const service of SERVICES) {
+    for (const service of AVAILABLE_SERVICES) {
       routes.push({
         url: `${SITE.domain}${servicePath(service.id, locale)}`,
         lastModified: now,

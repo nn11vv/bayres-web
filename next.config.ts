@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { serviceRouteAliases } from "./lib/constants";
+import { serviceRouteAliases, unavailableServiceRedirects } from "./lib/constants";
 
 const serviceAliases = serviceRouteAliases();
 
@@ -31,6 +31,12 @@ const nextConfig: NextConfig = {
       ...serviceAliases.map(({ publicPath, internalPath }) => ({
         source: internalPath,
         destination: publicPath,
+        statusCode: 301,
+      })),
+      // Hidden services (available: false) -> /servicios hub.
+      ...unavailableServiceRedirects().map(({ source, destination }) => ({
+        source,
+        destination,
         statusCode: 301,
       })),
       // Coveta Fumà dejó de ser zona propia: es un barrio de El Campello.

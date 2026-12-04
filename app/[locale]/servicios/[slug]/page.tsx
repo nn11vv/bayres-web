@@ -13,7 +13,7 @@ import { getContent } from "@/lib/i18n";
 import { isLocale, DEFAULT_LOCALE } from "@/lib/i18n";
 import {
   SITE,
-  SERVICES,
+  AVAILABLE_SERVICES,
   LOCATIONS,
   REGULAR_AREA_NAMES,
   serviceByLocaleSlug,
@@ -36,7 +36,7 @@ export function generateStaticParams({
   params: { locale: string };
 }) {
   const locale = isLocale(params.locale) ? params.locale : DEFAULT_LOCALE;
-  return SERVICES.map((service) => ({ slug: service.slug[locale] }));
+  return AVAILABLE_SERVICES.map((service) => ({ slug: service.slug[locale] }));
 }
 
 const SEO_TITLE: Record<Locale, Record<ServiceSlug, string>> = {
@@ -181,7 +181,9 @@ export default async function ServiceDetailPage({
   const locale = isLocale(rawLocale) ? rawLocale : DEFAULT_LOCALE;
   const definition = serviceByLocaleSlug(locale, slug);
 
-  if (!definition) {
+  // Hidden services are 301'd to the hub in next.config.ts; this guard only
+  // covers anything that slips past the redirect.
+  if (!definition || !definition.available) {
     notFound();
   }
 
