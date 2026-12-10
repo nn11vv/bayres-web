@@ -245,6 +245,7 @@ export default async function ServiceDetailPage({
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <WhatsAppButton
               locale={locale}
+              ubicacion="hero"
               className="justify-center px-6 py-3 text-base"
             />
             <Link
@@ -362,6 +363,7 @@ export default async function ServiceDetailPage({
           <div className="mt-8 flex justify-center">
             <WhatsAppButton
               locale={locale}
+              ubicacion="cta"
               className="justify-center px-6 py-3 text-base"
             />
           </div>

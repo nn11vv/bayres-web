@@ -2,6 +2,7 @@ import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
 import { WHATSAPP_ES, WHATSAPP_EN } from "@/lib/constants";
 import type { Locale } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import type { WhatsAppLocation } from "@/lib/analytics";
 
 const WHATSAPP_URL: Record<Locale, string> = {
   es: WHATSAPP_ES,
@@ -25,6 +26,7 @@ export default function WhatsAppButton({
   shortLabel,
   variant = "whatsapp",
   className,
+  ubicacion,
 }: {
   locale: Locale;
   label?: string;
@@ -32,12 +34,16 @@ export default function WhatsAppButton({
   shortLabel?: string;
   variant?: WhatsAppVariant;
   className?: string;
+  /** GA4 click_whatsapp `ubicacion` (tracked by components/analytics/CookieConsent). */
+  ubicacion: WhatsAppLocation;
 }) {
   return (
     <a
       href={WHATSAPP_URL[locale]}
       target="_blank"
       rel="noopener noreferrer"
+      data-wa-ubicacion={ubicacion}
+      data-wa-numero={locale}
       className={cn(
         "inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm transition-all",
         VARIANT_STYLES[variant],

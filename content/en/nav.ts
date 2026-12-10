@@ -8,8 +8,9 @@ export const nav: NavContent = {
   ],
   ctaWhatsApp: "Chat with me",
   footer: {
-    privacyPolicy: "Privacy policy",
-    terms: "Terms and conditions",
+    legalNotice: "Legal notice",
+    privacy: "Privacy",
+    cookies: "Cookies",
   },
   social: {
     facebook: "Facebook",

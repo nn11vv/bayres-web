@@ -146,6 +146,7 @@ export default async function ServiciosPage({
           <div className="mt-6 flex justify-center">
             <WhatsAppButton
               locale={locale}
+              ubicacion="cta"
               className="justify-center px-6 py-3 text-base"
             />
           </div>

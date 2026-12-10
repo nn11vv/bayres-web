@@ -24,6 +24,7 @@ export default async function Navbar({ locale }: { locale: Locale }) {
         <LangSwitcher locale={locale} />
         <WhatsAppButton
           locale={locale}
+          ubicacion="header"
           label={nav.ctaWhatsApp}
           shortLabel="WhatsApp"
           className="gap-1.5 whitespace-nowrap px-3 py-2 sm:gap-2 sm:px-5 sm:py-2.5 max-[389px]:[&_span]:sr-only"

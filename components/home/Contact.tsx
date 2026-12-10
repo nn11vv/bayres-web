@@ -53,6 +53,9 @@ export default async function Contact({ locale }: { locale: Locale }) {
               href={option.href}
               target={option.href.startsWith("http") ? "_blank" : undefined}
               rel={option.href.startsWith("http") ? "noopener noreferrer" : undefined}
+              // WhatsApp card sits with the appointment form; always the ES number.
+              data-wa-ubicacion={option.whatsapp ? "form" : undefined}
+              data-wa-numero={option.whatsapp ? "es" : undefined}
               className={cn(
                 "rounded-2xl border border-white/[0.06] bg-white/[0.02] p-4 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-white/5",
                 option.whatsapp ? "hover:border-whatsapp/50" : "hover:border-primary/30",

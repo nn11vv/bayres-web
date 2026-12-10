@@ -66,7 +66,7 @@ export default async function BlogPage({
         </h1>
         <p className="mt-4 text-white/70">{current.body}</p>
         <div className="mt-8 flex justify-center">
-          <WhatsAppButton locale={locale} className="px-6 py-3 text-base" />
+          <WhatsAppButton locale={locale} ubicacion="cta" className="px-6 py-3 text-base" />
         </div>
       </div>
     </main>

@@ -157,7 +157,7 @@ export default async function NosotrosPage({
         )}
 
         <div className="mt-10">
-          <WhatsAppButton locale={locale} className="px-6 py-3 text-base" />
+          <WhatsAppButton locale={locale} ubicacion="cta" className="px-6 py-3 text-base" />
         </div>
       </div>
     </main>

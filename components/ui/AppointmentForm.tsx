@@ -1,9 +1,25 @@
 "use client";
 
 import { useId, useState, type FormEvent } from "react";
+import Link from "next/link";
 import type { Locale, ServiceContent } from "@/lib/types";
 import { isServiceAvailable } from "@/lib/constants";
 import { cn } from "@/lib/utils";
+import { getGaClientId, hasAnalyticsConsent } from "@/lib/analytics";
+import { LEGAL } from "@/lib/legal";
+
+// First-layer GDPR notice shown under the submit button (art. 13 RGPD /
+// art. 11 LOPDGDD). Full details live on /{locale}/privacidad.
+const PRIVACY_NOTICE: Record<Locale, { before: string; link: string }> = {
+  es: {
+    before: `Responsable: ${LEGAL.titular}. Finalidad: gestionar tu solicitud de cita. Base jurídica: tu solicitud. Más información en la`,
+    link: "Política de privacidad",
+  },
+  en: {
+    before: `Controller: ${LEGAL.titular}. Purpose: handling your appointment request. Legal basis: your request. More information in our`,
+    link: "Privacy policy",
+  },
+};
 
 type FormStatus = "idle" | "loading" | "success" | "error";
 
@@ -83,6 +99,10 @@ export default function AppointmentForm({
       service: form.get("service"),
       time: form.get("time"),
       description: form.get("description"),
+      // The server sends cita_completada to GA only when consent is
+      // "granted"; ga_client_id ties it to this visitor's GA session.
+      consent: hasAnalyticsConsent() ? "granted" : "denied",
+      ga_client_id: getGaClientId(),
     };
 
     try {
@@ -175,6 +195,16 @@ export default function AppointmentForm({
         {status === "error" && (
           <p className="mt-2 text-sm text-red-400">{labels.error}</p>
         )}
+        <p className="mt-3 text-xs leading-relaxed text-white/50">
+          {PRIVACY_NOTICE[locale].before}{" "}
+          <Link
+            href={`/${locale}/privacidad`}
+            className="underline underline-offset-2 transition-colors hover:text-white"
+          >
+            {PRIVACY_NOTICE[locale].link}
+          </Link>
+          .
+        </p>
       </div>
     </form>
   );

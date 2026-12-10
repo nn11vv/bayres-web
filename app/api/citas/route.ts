@@ -1,7 +1,8 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
 import { Resend } from "resend";
 import { getSupabaseServer } from "@/lib/supabase-server";
 import { SERVICES } from "@/lib/constants";
+import { resolveClientId, sendCitaCompletada } from "@/lib/analytics-server";
 
 interface CitaPayload {
   locale?: string;
@@ -10,6 +11,10 @@ interface CitaPayload {
   service?: string;
   time?: string;
   description?: string;
+  /** Cookie choice from the banner: GA is only contacted when "granted". */
+  consent?: string;
+  /** GA client id from the _ga cookie; only sent when cookies were accepted. */
+  ga_client_id?: string;
 }
 
 const TIME_EMAIL_LABEL: Record<string, string> = {
@@ -100,6 +105,22 @@ export async function POST(request: Request) {
     return NextResponse.json(
       { ok: false, error: "internal_error" },
       { status: 500 },
+    );
+  }
+
+  // GA4 conversion via Measurement Protocol, only for visitors who
+  // accepted cookies (no consent → nothing is sent to Google). after() runs
+  // it once the response is sent, so GA can neither delay nor fail the form
+  // or the email below. Only non-personal fields go to GA.
+  if (body.consent === "granted") {
+    const clientId = resolveClientId(body.ga_client_id);
+    after(() =>
+      sendCitaCompletada({
+        clientId,
+        idioma: locale,
+        servicio: service,
+        franja: time || "sin_dato",
+      }),
     );
   }
 

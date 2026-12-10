@@ -179,8 +179,9 @@ export interface NavContent {
   menu: NavItem[];
   ctaWhatsApp: string;
   footer: {
-    privacyPolicy: string;
-    terms: string;
+    legalNotice: string;
+    privacy: string;
+    cookies: string;
   };
   social: {
     facebook: string;

@@ -235,6 +235,7 @@ export default async function ZonaPage({
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <WhatsAppButton
               locale={locale}
+              ubicacion="cta"
               className="justify-center px-6 py-3 text-base"
             />
             <Link

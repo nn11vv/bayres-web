@@ -56,6 +56,7 @@ export default async function Hero({ locale }: { locale: Locale }) {
           <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
             <WhatsAppButton
               locale={locale}
+              ubicacion="hero"
               label={hero.ctaWhatsApp}
               className="justify-center px-6 py-3 text-base"
             />
