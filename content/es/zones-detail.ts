@@ -533,7 +533,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Bajo consulta",
     },
     intro:
-      "Altea tiene una arquitectura tradicional muy particular: casas con persianas de madera junto a instalaciones más modernas de aluminio. En las de madera hacemos reparaciones como el cambio de cuerdas, recogedores y ejes; no instalamos persianas de madera nuevas, y si hay que renovarlas recomendamos sustituirlas por aluminio.\n\nComo con otras zonas ampliadas, en Altea atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional, cuéntanos el caso con detalle.",
+      "Altea tiene una arquitectura tradicional muy particular: casas con persianas de madera junto a instalaciones más modernas de aluminio. En las de madera hacemos reparaciones como el cambio de cuerdas, recogedores y ejes; no instalamos persianas de madera nuevas, y si hay que renovarlas recomendamos sustituirlas por aluminio.\n\nAltea queda fuera de nuestra zona habitual, así que atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional, cuéntanos el caso con detalle.",
     localContext: {
       title: "Lo que sabemos de Altea",
       points: [

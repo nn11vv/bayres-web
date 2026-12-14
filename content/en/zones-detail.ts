@@ -520,7 +520,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "On request",
     },
     intro:
-      "Altea has a very particular traditional architecture: houses with wooden blinds alongside more modern aluminium installations. On wooden blinds we carry out repairs such as replacing cords, strap winders and spindles; we don't install new wooden blinds, and if they need replacing we recommend swapping them for aluminium.\n\nAs with other extended areas, in Altea we take on enquiries on request, prioritising full installations or renovation projects over small one-off repairs. If you've got a traditionally built property, send us the details.",
+      "Altea has a very particular traditional architecture: houses with wooden blinds alongside more modern aluminium installations. On wooden blinds we carry out repairs such as replacing cords, strap winders and spindles; we don't install new wooden blinds, and if they need replacing we recommend swapping them for aluminium.\n\nAltea is outside our usual working area, so we take on enquiries on request, prioritising full installations or renovation projects over small one-off repairs. If you've got a traditionally built property, send us the details.",
     localContext: {
       title: "What we know about Altea",
       points: [
