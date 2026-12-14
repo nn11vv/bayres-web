@@ -136,18 +136,29 @@ export interface ZoneContent {
 export interface ZoneDetailContent {
   name: string;
   slug: ZoneSlug;
+  /**
+   * Page <title> (the root layout appends " | Persianas Bayres") and meta
+   * description; also used for Open Graph and Twitter. Optional: on-request
+   * zones fall back to the generic copy built in the page.
+   */
+  seo?: {
+    title: string;
+    description: string;
+  };
   hero: {
     title: string;
-    subtitle: string;
     badge: string;
   };
+  /** Short line under the zone name on cards (/zonas and "nearby"). */
+  summary: string;
   intro: string;
   localContext: {
     title: string;
     points: string[];
   };
   servicesOffered: {
-    icon: string;
+    /** Rendered with the site's ServiceIcon (static). */
+    icon: ServiceSlug;
     title: string;
     description: string;
   }[];

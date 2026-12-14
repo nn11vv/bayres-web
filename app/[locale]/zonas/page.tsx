@@ -107,7 +107,7 @@ export default async function ZonasPage({
                     className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-6 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-primary/30"
                   >
                     <h3 className="font-heading text-xl text-white">{zone.name}</h3>
-                    <p className="mt-2 text-sm text-white/70">{zone.hero.subtitle}</p>
+                    <p className="mt-2 text-sm text-white/70">{zone.summary}</p>
                   </Link>
                 );
               })}

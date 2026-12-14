@@ -1,424 +1,383 @@
 import type { ZoneDetailContent, ZoneSlug } from "@/lib/types";
 
+// Mismas cuatro tarjetas en las ocho zonas habituales (textos SEO 2026).
+// Regla de madera: se reparan (cuerda o cinta, recogedor y eje), no se
+// instalan nuevas; se puede valorar su sustitución por aluminio.
+const SERVICES: ZoneDetailContent["servicesOffered"] = [
+  {
+    icon: "persianas",
+    title: "Reparación de persianas",
+    description:
+      "Reparamos persianas de distintos tipos. En las de madera realizamos trabajos como el cambio de cuerda o cinta, recogedor y eje. No instalamos persianas nuevas de madera.",
+  },
+  {
+    icon: "persianas",
+    title: "Instalación y cambio a aluminio",
+    description:
+      "Instalamos persianas de aluminio. Si tienes una persiana de madera y quieres renovarla, podemos revisar la instalación y valorar su sustitución por una de aluminio.",
+  },
+  {
+    icon: "mosquiteras",
+    title: "Mosquiteras a medida",
+    description:
+      "Instalamos mosquiteras enrollables, plisadas y fijas, adaptadas a las medidas de ventanas y puertas.",
+  },
+  {
+    icon: "electricidad",
+    title: "Motorización",
+    description:
+      "Motorizamos persianas existentes. Revisamos el sistema para valorar si se puede adaptar y qué solución necesita.",
+  },
+];
+
 export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
   "san-vicente-del-raspeig": {
     name: "San Vicente del Raspeig",
     slug: "san-vicente-del-raspeig",
+    seo: {
+      title: "Persianista en San Vicente del Raspeig",
+      description:
+        "Persianista en San Vicente del Raspeig. Reparación, persianas de aluminio, mosquiteras a medida y motorización.",
+    },
     hero: {
       title: "Persianista en San Vicente del Raspeig",
-      subtitle: "Reparación, instalación y mosquiteras. Servicio habitual en la zona.",
-      badge: "Servicio habitual en la zona",
+      badge: "Servicio habitual en San Vicente del Raspeig",
     },
+    summary: "Reparación, aluminio, mosquiteras y motorización en pisos y viviendas unifamiliares.",
     intro:
-      "San Vicente del Raspeig es una de nuestras zonas de servicio habitual. Atendemos tanto viviendas unifamiliares como pisos, con el mismo criterio que en el resto de nuestra zona: revisamos antes de recomendar, y solo cambiamos lo que hace falta cambiar.\n\nSi necesitas reparación, instalación o mosquiteras a medida en San Vicente, contáctanos y coordinamos una visita.",
+      "San Vicente del Raspeig es una de nuestras zonas habituales. Atendemos pisos y viviendas unifamiliares, revisando cada persiana antes de recomendar una reparación o una sustitución.\n\nReparamos persianas, instalamos persianas de aluminio, colocamos mosquiteras a medida y motorizamos persianas existentes. La visita se coordina según la dirección y la disponibilidad del equipo.",
     localContext: {
-      title: "Lo que sabemos de San Vicente del Raspeig",
+      title: "Lo que debes saber de San Vicente del Raspeig",
       points: [
-        "Zona de servicio habitual.",
-        "Trabajamos tanto en viviendas unifamiliares como en pisos.",
-        "Mismo criterio en toda la zona: revisar antes de recomendar cambiar.",
+        "Trabajamos en pisos y viviendas unifamiliares.",
+        "Antes de proponer un cambio, comprobamos el estado de la persiana y las características de la instalación.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Reparación de persianas",
-        description: "Cambio de cintas, correas, ejes y motores.",
-      },
-      {
-        icon: "🦟",
-        title: "Mosquiteras a medida",
-        description: "Plisadas, enrollables y fijas.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorización",
-        description: "Automatizamos persianas existentes.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "¿Trabajáis en San Vicente del Raspeig?",
-        answer: "Sí, es una de nuestras zonas habituales.",
+        question: "¿Qué trabajos realizáis en San Vicente del Raspeig?",
+        answer:
+          "Reparamos persianas, instalamos modelos de aluminio, colocamos mosquiteras a medida y motorizamos persianas existentes. La solución depende de cada instalación.",
       },
       {
-        question: "¿Atendéis en inglés en San Vicente del Raspeig?",
-        answer: "Sí, sin problema.",
+        question: "¿Reparáis persianas de madera?",
+        answer:
+          "Sí. Hacemos cambios de cuerda o cinta, recogedor y eje. No instalamos persianas nuevas de madera; podemos valorar cambiar una existente por una persiana de aluminio.",
+      },
+      {
+        question: "¿Atendéis pisos y viviendas unifamiliares?",
+        answer: "Sí. Trabajamos en ambos tipos de vivienda en San Vicente del Raspeig.",
+      },
+      {
+        question: "¿Cuándo podéis venir?",
+        answer:
+          "Depende de la dirección y de la disponibilidad. Cuéntanos qué trabajo necesitas para que podamos confirmar cuándo atenderte.",
       },
     ],
     cta: {
-      title: "¿Necesitas ayuda en San Vicente del Raspeig?",
-      subtitle: "Cuéntanos qué necesitas y coordinamos una visita.",
+      title: "¿Necesitas ayuda con una persiana en San Vicente?",
+      subtitle:
+        "Cuéntanos qué tipo de vivienda es y qué necesitas reparar o instalar. Te responderemos para valorar el trabajo y coordinar una visita.",
     },
   },
 
   "san-juan-de-alicante": {
     name: "San Juan de Alicante",
     slug: "san-juan-de-alicante",
+    seo: {
+      title: "Persianista en San Juan de Alicante",
+      description:
+        "Persianista en San Juan de Alicante. Reparamos persianas, instalamos persianas de aluminio y mosquiteras a medida. También motorizamos.",
+    },
     hero: {
       title: "Persianista en San Juan de Alicante",
-      subtitle: "Reparación, instalación y mosquiteras. Servicio habitual en la zona.",
-      badge: "Servicio habitual en la zona",
+      badge: "Servicio habitual en San Juan de Alicante",
     },
+    summary: "Reparación, aluminio, mosquiteras y motorización para viviendas y comunidades.",
     intro:
-      "Trabajamos en San Juan de Alicante de forma habitual, tanto en viviendas particulares como en comunidades de vecinos. Estamos a pocos minutos desde nuestra base en Mutxamel, así que solemos poder organizar la visita con rapidez.\n\nReparamos persianas atascadas, cintas rotas y mecanismos; instalamos persianas nuevas y mosquiteras a medida, y motorizamos las que ya no quieres subir y bajar a mano.\n\nCuéntanos qué necesitas y coordinamos una visita.",
+      "En Persianas Bayres trabajamos habitualmente en San Juan de Alicante (Sant Joan d’Alacant), tanto en viviendas particulares como en comunidades de vecinos. Reparamos persianas, instalamos persianas de aluminio, colocamos mosquiteras a medida y motorizamos persianas existentes.\n\nAntes de recomendar una reparación o un cambio, revisamos el estado de la persiana y explicamos las opciones. Si hay varias viviendas con una necesidad similar, podemos valorar los trabajos de la comunidad en conjunto.",
     localContext: {
-      title: "Lo que sabemos de San Juan de Alicante",
+      title: "Lo que debes saber de San Juan de Alicante",
       points: [
-        "Zona de servicio habitual.",
-        "Atendemos tanto viviendas particulares como comunidades de vecinos.",
+        "Atendemos viviendas particulares y comunidades.",
+        "La visita se coordina según la dirección y la disponibilidad del equipo.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Reparación de persianas",
-        description: "Cambio de cintas, correas, ejes y motores.",
-      },
-      {
-        icon: "🦟",
-        title: "Mosquiteras a medida",
-        description: "Plisadas, enrollables y fijas.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorización",
-        description: "Automatizamos persianas existentes.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "¿Trabajáis en San Juan de Alicante?",
-        answer: "Sí, es una de nuestras zonas habituales.",
+        question: "¿Qué servicios ofrecéis en San Juan de Alicante?",
+        answer:
+          "Reparamos persianas, instalamos persianas de aluminio, colocamos mosquiteras a medida y motorizamos persianas existentes.",
       },
       {
-        question: "¿Atendéis en inglés en San Juan de Alicante?",
-        answer: "Sí, sin problema.",
+        question: "¿Reparáis persianas de madera?",
+        answer:
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
+      },
+      {
+        question: "¿Cuánto tardáis en llegar?",
+        answer:
+          "Depende de la dirección, el tráfico y la disponibilidad. Indícanos la zona y qué trabajo necesitas para confirmar cuándo podemos atenderte.",
+      },
+      {
+        question: "¿Trabajáis con comunidades de vecinos?",
+        answer:
+          "Sí. Podemos revisar varias persianas del mismo edificio y valorar el trabajo de forma conjunta.",
       },
     ],
     cta: {
-      title: "¿Necesitas ayuda en San Juan de Alicante?",
-      subtitle: "Cuéntanos qué necesitas y coordinamos una visita.",
+      title: "¿Necesitas reparar una persiana en San Juan de Alicante?",
+      subtitle:
+        "Cuéntanos qué ocurre y si se trata de una vivienda particular o de una comunidad. Revisaremos la consulta y te indicaremos los siguientes pasos.",
     },
   },
 
   "playa-san-juan": {
-    name: "Playa San Juan",
+    name: "Playa de San Juan",
     slug: "playa-san-juan",
-    hero: {
-      title: "Persianista en Playa San Juan",
-      subtitle: "Reparación, instalación y mosquiteras. Servicio habitual en el barrio.",
-      badge: "Servicio habitual en la zona",
+    seo: {
+      title: "Persianista en Playa de San Juan",
+      description:
+        "Reparación de persianas en Playa de San Juan. Instalación de persianas de aluminio, mosquiteras a medida y motorización.",
     },
+    hero: {
+      title: "Persianista en Playa de San Juan",
+      badge: "Servicio en Playa de San Juan",
+    },
+    summary: "Reparación y revisión de mecanismos en pisos y comunidades junto al mar.",
     intro:
-      "Playa San Juan es una de las zonas donde más trabajamos: bloques de pisos altos, mucha vista al mar y una brisa marina que no perdona a las persianas. Es habitual que la sal del aire termine gripando el mecanismo o desgastando la cinta antes de tiempo, y ese es justamente el problema que más nos encontramos aquí.\n\nTrabajamos en viviendas particulares y en comunidades de vecinos de los edificios altos que caracterizan la zona. La mayoría son persianas de aluminio, pensadas para aguantar el clima costero, pero incluso el aluminio sufre con los años si el mecanismo no se cuida.\n\nDesde nuestra base en Mutxamel llegamos en 15-20 minutos, así que cuando algo urge normalmente podemos organizarnos rápido.\n\nAdemás de reparación, instalamos bastantes mosquiteras nuevas, porque los pisos con vistas al mar suelen querer tener las ventanas abiertas sin bichos, y motorizamos persianas para vecinos que ya no quieren subir y bajar a mano varias veces al día.",
+      "En Playa de San Juan atendemos pisos y comunidades de vecinos, incluidos edificios de varias plantas. Reparamos persianas, instalamos persianas de aluminio, colocamos mosquiteras a medida y motorizamos persianas existentes.\n\nLa exposición al ambiente marítimo puede influir en el estado de los mecanismos con el paso del tiempo. Revisamos cada persiana antes de recomendar una reparación o una sustitución y coordinamos la visita según la dirección y la disponibilidad.",
     localContext: {
-      title: "Lo que sabemos de Playa San Juan",
+      title: "Lo que debes saber de Playa de San Juan",
       points: [
-        "La brisa marina desgasta antes las cintas y mecanismos: es el problema que más vemos en la zona.",
-        "Muchos bloques altos con persianas de aluminio: tenemos experiencia trabajando con comunidades de vecinos.",
-        "Llegamos en 15-20 minutos desde nuestra base en Mutxamel.",
+        "Trabajamos en viviendas particulares y comunidades de vecinos.",
+        "En persianas expuestas al ambiente costero, revisamos el estado de cintas y mecanismos antes de proponer una solución.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Reparación de persianas",
-        description:
-          "Cambio de cintas, correas, ejes y motores. Conocemos bien el desgaste típico de la costa en Playa San Juan.",
-      },
-      {
-        icon: "🦟",
-        title: "Mosquiteras a medida",
-        description:
-          "Plisadas, enrollables y fijas. Muy pedidas en los pisos con vistas al mar de la zona.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorización",
-        description:
-          "Automatizamos persianas existentes. Ideal para pisos altos donde subir y bajar a mano cansa.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "¿Trabajáis en comunidades de vecinos de Playa San Juan?",
+        question: "¿La exposición al ambiente marítimo afecta a las persianas?",
         answer:
-          "Sí. Atendemos tanto viviendas particulares como comunidades de los bloques altos de la zona. Cuando varios vecinos necesitan lo mismo, presupuestamos por bloque y ajustamos el precio.",
+          "Puede influir en el desgaste de algunos componentes. Revisamos la persiana y sus mecanismos para determinar qué reparación necesita; la solución depende de cada instalación.",
       },
       {
-        question: "¿Cuánto tardáis en llegar a Playa San Juan si es urgente?",
+        question: "¿Reparáis persianas de madera?",
         answer:
-          "Playa San Juan está a 15-20 minutos de nuestra base en Mutxamel. Si llamas por la mañana, hacemos lo posible por llegar el mismo día o al siguiente.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
       },
       {
-        question: "¿Reparáis persianas dañadas por la brisa marina?",
+        question: "¿Cuándo podéis atenderme en Playa de San Juan?",
         answer:
-          "Es el trabajo que más hacemos en la zona. Cambiamos cintas oxidadas, mecanismos gripados por la sal y lamas dobladas. Trabajamos con PVC y aluminio, todas las medidas.",
-      },
-      {
-        question: "¿Atendéis en inglés en Playa San Juan?",
-        answer:
-          "Sí, atendemos en español e inglés.",
+          "La disponibilidad depende de la dirección y de la agenda. Cuéntanos qué necesitas para que podamos confirmarte cuándo atenderte.",
       },
     ],
     cta: {
-      title: "¿Necesitas ayuda en Playa San Juan?",
-      subtitle: "Consulta sin compromiso. Presupuesto claro antes de empezar.",
+      title: "¿Tienes una persiana que revisar en Playa de San Juan?",
+      subtitle:
+        "Cuéntanos si necesitas una reparación, una mosquitera o motorización, y en qué edificio o zona está la vivienda.",
     },
   },
 
   "el-campello": {
     name: "El Campello",
     slug: "el-campello",
+    seo: {
+      title: "Persianista en El Campello",
+      description:
+        "Reparación de persianas en El Campello. Instalación de persianas de aluminio, mosquiteras y motorización para viviendas particulares.",
+    },
     hero: {
       title: "Persianista en El Campello",
-      subtitle: "Persianas, mosquiteras e instalación completa en el municipio.",
-      badge: "Servicio habitual en la zona",
+      badge: "Servicio habitual en El Campello",
     },
+    summary: "Reparación, aluminio, mosquiteras y motorización, también en Coveta Fumà y Fabraquer.",
     intro:
-      "El Campello mezcla vivienda de toda la vida con segundas residencias que se llenan sobre todo en temporada. Eso hace que en la zona nos encontremos de todo: desde chalets con persianas grandes hasta pisos junto al mar donde lo que más se pide son mosquiteras, por la cercanía a zonas verdes y la playa.\n\nEstamos a solo 10 minutos de El Campello desde nuestra base en Mutxamel, así que es una de las zonas donde más rápido podemos llegar cuando hay una urgencia. Muchas viviendas unifamiliares del municipio tienen persianas de gran tamaño, y ahí la motorización suele ser una mejora que se nota mucho —no es lo mismo subir a mano una persiana de dos metros que apretar un botón.\n\nSi tienes una vivienda de temporada y solo la usas parte del año, entendemos que a veces se descubre un problema justo cuando llegas de vacaciones: por eso intentamos priorizar esas visitas cuando nos explicas la situación.\n\nEn El Campello hacemos de todo un poco: reparación de persianas con años de uso, instalación de mosquiteras nuevas para las noches de verano, y motorización para quien ya no quiere pelear con cintas.",
+      "En El Campello trabajamos en pisos y viviendas unifamiliares, tanto de residencia habitual como de temporada. Reparamos persianas, instalamos modelos de aluminio, colocamos mosquiteras a medida y motorizamos persianas existentes.\n\nEn viviendas con persianas grandes, la motorización puede facilitar su uso. Primero revisamos las medidas y el mecanismo para confirmar qué opciones encajan con la instalación.",
     localContext: {
-      title: "Lo que sabemos de El Campello",
+      title: "Lo que debes saber de El Campello",
       points: [
-        "Mucha demanda de mosquiteras por la cercanía al mar y las zonas verdes del municipio.",
-        "Viviendas unifamiliares con persianas grandes: la motorización se nota especialmente aquí.",
-        "Llegamos en 10 minutos desde Mutxamel, una de las zonas más rápidas para nosotros.",
+        "Atendemos distintos tipos de vivienda en el municipio.",
+        "También ofrecemos servicio en Coveta Fumà y Fabraquer.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Reparación de persianas",
-        description:
-          "Cintas, correas, ejes y motores, incluida la persiana grande típica de las viviendas unifamiliares de la zona.",
-      },
-      {
-        icon: "🦟",
-        title: "Mosquiteras a medida",
-        description:
-          "El servicio más pedido en El Campello: plisadas, enrollables y fijas para disfrutar el verano sin bichos.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorización",
-        description:
-          "Automatizamos persianas grandes. Un cambio que se nota mucho en chalets con persianas de gran tamaño.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "¿Cuánto tardáis en llegar a El Campello?",
+        question: "¿Reparáis persianas de madera?",
         answer:
-          "El Campello está a solo 10 minutos de nuestra base en Mutxamel, así que suele ser una de las zonas donde respondemos más rápido.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
       },
       {
-        question: "¿Instaláis mosquiteras en viviendas de temporada?",
+        question: "¿Atendéis Coveta Fumà y Fabraquer?",
         answer:
-          "Sí. Si solo usas la vivienda parte del año, cuéntanos las fechas y hacemos lo posible por coordinar la visita cuando estés.",
+          "Sí. También trabajamos en estas zonas de El Campello. La visita se coordina según la dirección y la disponibilidad.",
       },
       {
-        question: "¿Motorizáis persianas grandes de chalet?",
+        question: "¿Se pueden motorizar persianas grandes?",
         answer:
-          "Sí, es uno de los trabajos que más hacemos en El Campello. Las persianas de gran tamaño se notan mucho al motorizarlas.",
-      },
-      {
-        question: "¿Habláis inglés en El Campello?",
-        answer:
-          "Sí, atendemos en español e inglés.",
+          "En muchos casos se puede valorar la motorización. Revisamos el tamaño, el estado y el mecanismo antes de confirmar la solución.",
       },
     ],
     cta: {
-      title: "¿Necesitas ayuda en El Campello?",
-      subtitle: "Consulta sin compromiso, con o sin urgencia.",
+      title: "¿Necesitas ayuda con una persiana en El Campello?",
+      subtitle:
+        "Indícanos en qué zona está la vivienda y qué necesitas revisar. Te responderemos para valorar el trabajo.",
     },
   },
 
   mutxamel: {
     name: "Mutxamel",
     slug: "mutxamel",
+    seo: {
+      title: "Persianista en Mutxamel",
+      description:
+        "Persianista en Mutxamel, donde tenemos nuestra base. Reparación, instalación de aluminio, mosquiteras a medida y motorización.",
+    },
     hero: {
       title: "Persianista en Mutxamel",
-      subtitle: "Nuestra base. Los vecinos que nos conocen desde el primer día.",
-      badge: "Nuestra sede",
+      badge: "Nuestra base está en Mutxamel",
     },
+    summary: "Nuestra base: reparación, aluminio, mosquiteras y motorización.",
     intro:
-      "Mutxamel no es una zona más para nosotros: es donde arrancó todo en Alicante. Julián trae más de 30 años de experiencia como persianista desde Buenos Aires — está en Alicante desde 2023, cuando se instaló en Mutxamel, y hoy Juan y Brisa trabajan junto a él en el mismo pueblo.\n\nEso hace que en Mutxamel la relación con muchos clientes sea distinta: nos conocemos, sabemos qué edificio es cada uno, y muchas veces ya sabemos qué tipo de persiana tiene tu casa antes de llegar. El municipio tiene una mezcla de vivienda antigua —con las clásicas persianas de PVC de toda la vida— y construcción más nueva, donde ya vemos más motorización de fábrica.\n\nAl ser nuestra base, en Mutxamel no hay tiempo de desplazamiento: si hay una urgencia, normalmente somos los primeros en poder pasar. Reparamos cintas, ejes y motores en las persianas de siempre, instalamos mosquiteras a medida, y motorizamos las que todavía se manejan a mano.\n\nSi eres de Mutxamel, probablemente ya conoces a alguien que hemos atendido antes. Y si eres nuevo en el pueblo, con gusto te explicamos cómo trabajamos antes de que decidas nada.",
+      "Mutxamel es la base de Persianas Bayres en Alicante. Julián cuenta con más de 30 años de experiencia en el oficio y trabaja en la zona desde 2023, junto con el equipo de Persianas Bayres.\n\nAtendemos viviendas de distintas épocas y características. Reparamos persianas, instalamos persianas de aluminio, colocamos mosquiteras a medida y motorizamos sistemas existentes. Revisamos la instalación antes de recomendar un cambio.",
     localContext: {
-      title: "Lo que sabemos de Mutxamel",
+      title: "Lo que debes saber de Mutxamel",
       points: [
-        "Es nuestra base: sin tiempo de desplazamiento, somos de los primeros en poder pasar.",
-        "Conocemos personalmente a buena parte de los vecinos que atendemos en el pueblo.",
-        "Mezcla de vivienda antigua con persianas de PVC clásicas y construcción nueva con motorización de fábrica.",
-        "Más de 30 años de oficio, en el mismo municipio donde vivimos desde 2023.",
+        "Nuestra base está en Mutxamel.",
+        "Atendemos viviendas de distintas épocas y sistemas de persiana.",
+        "También trabajamos en Bonalba.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Reparación de persianas",
-        description:
-          "Cintas, correas, ejes y motores. Conocemos bien las persianas de PVC clásicas de las viviendas más antiguas del pueblo.",
-      },
-      {
-        icon: "🦟",
-        title: "Mosquiteras a medida",
-        description:
-          "Plisadas, enrollables y fijas, medidas y colocadas sin vueltas al ser nuestra propia zona.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorización",
-        description: "Automatizamos persianas de toda la vida. Muchos vecinos de Mutxamel ya dieron el salto.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "¿Persianas Bayres es de Mutxamel?",
+        question: "¿Qué servicios realizáis en Mutxamel?",
         answer:
-          "Sí, es donde tenemos nuestra base desde 2023, cuando Julián se instaló en Alicante con más de 30 años de oficio desde Buenos Aires.",
+          "Reparamos persianas, instalamos modelos de aluminio, colocamos mosquiteras a medida y motorizamos persianas existentes.",
       },
       {
-        question: "¿Atendéis urgencias el mismo día en Mutxamel?",
+        question: "¿Reparáis persianas de madera?",
         answer:
-          "Al no tener desplazamiento, en Mutxamel suele ser donde más rápido podemos organizarnos cuando algo urge.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
       },
       {
-        question: "¿Reparáis persianas de PVC antiguas?",
+        question: "¿Cuándo podéis atender una avería?",
         answer:
-          "Sí, es uno de los trabajos más habituales en el pueblo: cintas, ejes y mecanismos de las persianas clásicas de PVC.",
+          "Depende del tipo de trabajo y de la disponibilidad. Cuéntanos qué ha ocurrido y te confirmaremos las opciones de agenda.",
       },
       {
-        question: "¿Hacéis presupuesto sin compromiso en Mutxamel?",
-        answer: "Sí, siempre. Te explicamos qué hace falta y cuánto cuesta antes de empezar nada.",
+        question: "¿Trabajáis en Bonalba?",
+        answer:
+          "Sí. Atendemos solicitudes en Bonalba; la visita se coordina según la dirección y la disponibilidad.",
       },
     ],
     cta: {
-      title: "¿Eres de Mutxamel?",
-      subtitle: "Somos tus vecinos. Escríbenos sin compromiso.",
+      title: "¿Vives en Mutxamel?",
+      subtitle:
+        "Cuéntanos qué problema tiene la persiana o qué instalación necesitas. Revisaremos el caso y te orientaremos sobre las opciones.",
     },
   },
 
   alicante: {
     name: "Alicante",
     slug: "alicante",
+    seo: {
+      title: "Persianista en Alicante",
+      description:
+        "Reparación de persianas en Alicante. Instalación de aluminio, mosquiteras a medida y motorización en viviendas y comunidades.",
+    },
     hero: {
       title: "Persianista en Alicante",
-      subtitle: "Reparación e instalación en toda la ciudad.",
-      badge: "Servicio habitual en la zona",
+      badge: "Servicio en Alicante ciudad",
     },
+    summary: "Reparación, aluminio, mosquiteras y motorización en pisos y comunidades.",
     intro:
-      "Alicante ciudad es, junto con Playa San Juan, una de las zonas donde más variedad de persianas nos encontramos: según la antigüedad del edificio, vemos desde persianas antiguas hasta instalaciones de aluminio recientes. Trabajamos en pisos particulares, pero también con comunidades de vecinos que deciden renovar varias persianas del edificio a la vez.\n\nLa densidad de bloques de pisos en Alicante hace que la reparación urgente en plantas altas sea de lo que más nos piden: una persiana atascada en un tercero o un cuarto piso, sin ascensor de servicio, es un problema real para quien vive ahí, y lo entendemos.\n\nAtendemos Alicante desde nuestra base en Mutxamel. Además de persianas, en Alicante instalamos bastantes mosquiteras en pisos que buscan ventilar sin dejar entrar mosquitos, y hacemos motorización para vecinos que prefieren no depender de subir y bajar a mano varias veces al día.\n\nSi tu comunidad de vecinos está pensando en renovar las persianas del edificio, también trabajamos por bloques, ajustando el presupuesto cuando hay varias viviendas con la misma necesidad.",
+      "En Alicante ciudad trabajamos en pisos particulares y comunidades de vecinos. La variedad de edificios hace que encontremos distintos tipos de persiana; revisamos cada instalación para proponer una reparación o un cambio adecuado.\n\nReparamos persianas, instalamos persianas de aluminio, colocamos mosquiteras a medida y motorizamos persianas existentes. Atendemos la ciudad desde nuestra base en Mutxamel, incluidos barrios como Villafranqueza, La Albufereta y Cabo de las Huertas. La visita se coordina según la dirección y la disponibilidad.",
     localContext: {
-      title: "Lo que sabemos de Alicante",
+      title: "Lo que debes saber de Alicante",
       points: [
-        "Mucha variedad de persianas según la antigüedad del edificio: desde persianas antiguas hasta aluminio reciente.",
-        "Alta demanda de reparación urgente en pisos altos sin ascensor de servicio.",
-        "Trabajamos con comunidades de vecinos que renuevan varias persianas del edificio a la vez.",
-        "Atendemos la ciudad desde nuestra base en Mutxamel.",
+        "Atendemos viviendas particulares y comunidades de vecinos.",
+        "Para comunidades, podemos revisar varias persianas del edificio y valorar el trabajo en conjunto.",
+        "La atención en pisos altos se organiza según las condiciones de acceso y seguridad.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Reparación de persianas",
-        description: "De persianas antiguas a aluminio reciente: nos adaptamos a la persiana que tenga tu edificio.",
-      },
-      {
-        icon: "🦟",
-        title: "Mosquiteras a medida",
-        description: "Para pisos que buscan ventilar sin dejar entrar mosquitos, muy pedidas en la ciudad.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorización",
-        description: "Automatizamos persianas existentes, ideal para plantas altas sin ascensor de servicio.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
         question: "¿Reparáis persianas en pisos altos de Alicante?",
         answer:
-          "Sí. Revisamos la avería y las condiciones del trabajo para valorar cómo realizar la reparación. Cuéntanos la altura y el tipo de persiana al hacer la consulta.",
-      },
-      {
-        question: "¿Trabajáis con comunidades de vecinos?",
-        answer:
-          "Sí. Podemos valorar reparaciones o renovaciones en varias viviendas del mismo edificio y preparar un presupuesto conjunto.",
-      },
-      {
-        question: "¿Cuánto tardáis en llegar a Alicante?",
-        answer:
-          "El tiempo depende de la dirección, el tráfico y la disponibilidad. Consúltanos por WhatsApp y te confirmaremos cuándo podemos atenderte.",
+          "Sí. Valoramos la avería, la altura y las condiciones de acceso antes de confirmar cómo realizar el trabajo.",
       },
       {
         question: "¿Reparáis persianas de madera antiguas?",
         answer:
-          "Sí. Realizamos reparaciones como el cambio de cuerdas, recogedores y ejes. No realizamos instalaciones nuevas de estas persianas. Si la persiana necesita renovarse, recomendamos sustituirla por una de aluminio.",
+          "Sí. Hacemos reparaciones como cambios de cuerda o cinta, recogedor y eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
+      },
+      {
+        question: "¿Trabajáis con comunidades de vecinos?",
+        answer:
+          "Sí. Podemos revisar varias persianas del mismo edificio y valorar los trabajos de forma conjunta.",
+      },
+      {
+        question: "¿Cuándo podéis atenderme en Alicante?",
+        answer:
+          "La disponibilidad depende de la dirección y de la agenda. Cuéntanos qué ocurre y en qué barrio está la vivienda para confirmarte las opciones.",
       },
     ],
     cta: {
-      title: "¿Necesitas ayuda en Alicante?",
-      subtitle: "Consulta sin compromiso, particular o comunidad de vecinos.",
+      title: "¿Necesitas revisar una persiana en Alicante?",
+      subtitle:
+        "Indícanos el barrio, el tipo de persiana y qué problema presenta. Revisaremos la consulta y te orientaremos sobre los siguientes pasos.",
     },
   },
 
   busot: {
     name: "Busot",
     slug: "busot",
+    seo: {
+      title: "Persianista en Busot",
+      description:
+        "Persianista en Busot: reparamos e instalamos persianas de aluminio, mosquiteras a medida y motorización para viviendas.",
+    },
     hero: {
       title: "Persianista en Busot",
-      subtitle: "Instalación y reparación en el interior de Alicante.",
-      badge: "Servicio habitual en la zona",
+      badge: "Servicio en Busot y el interior de Alicante",
     },
+    summary: "Viviendas y chalets: reparación, aluminio, mosquiteras y motorización.",
     intro:
-      "Busot es un pueblo pequeño del interior, y ahí el tipo de trabajo cambia bastante respecto a la costa: en lugar de reparaciones puntuales, en Busot nos piden más instalaciones completas, sobre todo en chalets con persianas grandes que a veces se dejaron sin resolver durante la construcción de la vivienda.\n\nAl ser una zona rural con casas más grandes que la media, las persianas también suelen ser más grandes de lo habitual, lo que hace que la motorización sea especialmente útil aquí: no es lo mismo subir a mano una persiana estándar que una de chalet.\n\nLlegamos a Busot en unos 15 minutos desde Mutxamel. No es una zona donde hagamos visitas todos los días, pero la conocemos bien y trabajamos ahí de forma habitual desde hace años.\n\nSi estás construyendo o reformando una vivienda en Busot y todavía no decidiste qué persianas instalar, con gusto te explicamos las opciones de PVC y aluminio antes de que compres nada.",
+      "En Busot atendemos viviendas y chalets, incluidos trabajos de reparación, instalación de persianas de aluminio, mosquiteras a medida y motorización.\n\nEn viviendas con persianas de grandes dimensiones, revisamos el tamaño y el estado del mecanismo antes de valorar una reparación o motorización. Si estás reformando, podemos orientarte sobre una instalación de aluminio adecuada a cada hueco.",
     localContext: {
-      title: "Lo que sabemos de Busot",
+      title: "Lo que debes saber de Busot",
       points: [
-        "Más demanda de instalación completa que de reparación: muchos chalets en construcción o reforma.",
-        "Persianas de mayor tamaño de lo habitual, típicas de las viviendas rurales del pueblo.",
-        "La motorización se nota especialmente en persianas grandes de chalet.",
-        "Llegamos en unos 15 minutos desde nuestra base en Mutxamel.",
+        "Trabajamos en viviendas del municipio y sus alrededores.",
+        "Para persianas grandes, comprobamos medidas y mecanismos antes de presupuestar.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Instalación de persianas",
-        description: "Persianas nuevas de PVC y aluminio para chalets y viviendas en construcción o reforma.",
-      },
-      {
-        icon: "🦟",
-        title: "Mosquiteras a medida",
-        description:
-          "Fijas, enrollables o plisadas, adaptadas a las ventanas más grandes típicas de las casas del pueblo.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorización",
-        description: "Especialmente útil en las persianas grandes que se ven en Busot.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "¿Instaláis persianas nuevas en viviendas en construcción en Busot?",
+        question: "¿Instaláis persianas para viviendas en reforma?",
         answer:
-          "Sí, es uno de los trabajos que más hacemos en la zona. Te explicamos las opciones de PVC y aluminio antes de decidir.",
+          "Sí. Instalamos persianas de aluminio. Revisamos las medidas y las características de cada hueco antes de proponer una solución.",
       },
       {
-        question: "¿Trabajáis con persianas de gran tamaño?",
+        question: "¿Reparáis persianas de madera?",
         answer:
-          "Sí, es habitual en los chalets de Busot. Ahí la motorización suele notarse mucho más que en una persiana estándar.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
       },
       {
-        question: "¿Cuánto tardáis en llegar a Busot?",
-        answer: "Unos 15 minutos desde nuestra base en Mutxamel.",
+        question: "¿Cuándo podéis atenderme en Busot?",
+        answer:
+          "La fecha depende de la dirección y de la disponibilidad del equipo. Consúltanos para confirmarte las opciones.",
       },
     ],
     cta: {
-      title: "¿Estás construyendo o reformando en Busot?",
-      subtitle: "Te explicamos las opciones antes de que decidas nada.",
+      title: "¿Estás reformando o necesitas reparar una persiana en Busot?",
+      subtitle:
+        "Cuéntanos si se trata de una reparación, una sustitución o una instalación nueva. Revisaremos las características de la vivienda y te orientaremos.",
     },
   },
 
@@ -427,9 +386,9 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     slug: "benidorm",
     hero: {
       title: "Persianista en Benidorm",
-      subtitle: "Servicio bajo consulta, sobre todo para comunidades y varios apartamentos.",
       badge: "Bajo consulta",
     },
+    summary: "Servicio bajo consulta, sobre todo para comunidades y varios apartamentos.",
     intro:
       "Benidorm queda fuera de nuestra zona habitual, pero atendemos consultas, sobre todo de comunidades de propietarios o de varios apartamentos a la vez.\n\nPara una reparación pequeña puntual, cuéntanos el caso y vemos si podemos coordinarla con otras visitas.",
     localContext: {
@@ -442,17 +401,17 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
     servicesOffered: [
       {
-        icon: "🪟",
+        icon: "persianas",
         title: "Reparación de persianas",
         description: "Cambio de cintas, correas, ejes y motores, bajo consulta.",
       },
       {
-        icon: "🦟",
+        icon: "mosquiteras",
         title: "Mosquiteras a medida",
         description: "Plisadas, enrollables y fijas, bajo consulta.",
       },
       {
-        icon: "⚡",
+        icon: "electricidad",
         title: "Motorización",
         description: "Automatizamos persianas existentes, bajo consulta.",
       },
@@ -482,9 +441,9 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     slug: "javea",
     hero: {
       title: "Persianista en Jávea",
-      subtitle: "Servicio bajo consulta para trabajos grandes.",
       badge: "Bajo consulta",
     },
+    summary: "Servicio bajo consulta para trabajos grandes.",
     intro:
       "Jávea queda fuera de nuestra zona de trabajo habitual, en la costa norte de la provincia, pero atendemos consultas para trabajos de cierto tamaño: instalaciones completas de persianas y mosquiteras o proyectos de varias viviendas.\n\nSi tu consulta es de ese tipo, escríbenos contándonos qué necesitas (cuántas ventanas, qué tipo de persiana, si es vivienda o comunidad) y evaluamos cómo coordinar una visita. Para reparaciones puntuales pequeñas, el desplazamiento no suele compensar.",
     localContext: {
@@ -497,12 +456,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
     servicesOffered: [
       {
-        icon: "🪟",
+        icon: "persianas",
         title: "Instalación de persianas",
         description: "Proyectos completos, bajo consulta previa.",
       },
       {
-        icon: "🦟",
+        icon: "mosquiteras",
         title: "Mosquiteras a medida",
         description: "Para viviendas de la zona, bajo consulta.",
       },
@@ -529,9 +488,9 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     slug: "altea",
     hero: {
       title: "Persianista en Altea",
-      subtitle: "Servicio bajo consulta para trabajos grandes.",
       badge: "Bajo consulta",
     },
+    summary: "Servicio bajo consulta para trabajos grandes.",
     intro:
       "Altea tiene una arquitectura tradicional muy particular: casas con persianas de madera junto a instalaciones más modernas de aluminio. En las de madera hacemos reparaciones como el cambio de cuerdas, recogedores y ejes; no instalamos persianas de madera nuevas, y si hay que renovarlas recomendamos sustituirlas por aluminio.\n\nAltea queda fuera de nuestra zona habitual, así que atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional, cuéntanos el caso con detalle.",
     localContext: {
@@ -543,12 +502,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
     servicesOffered: [
       {
-        icon: "🪟",
+        icon: "persianas",
         title: "Reparación de persianas",
         description: "Reparación de persianas de madera y aluminio. Para renovar, instalamos aluminio.",
       },
       {
-        icon: "🦟",
+        icon: "mosquiteras",
         title: "Mosquiteras a medida",
         description: "Bajo consulta previa.",
       },
@@ -574,48 +533,52 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
   villajoyosa: {
     name: "Villajoyosa",
     slug: "villajoyosa",
+    seo: {
+      title: "Persianista en Villajoyosa",
+      description:
+        "Persianista en Villajoyosa: reparamos persianas, valoramos medidas especiales e instalamos persianas de aluminio y mosquiteras.",
+    },
     hero: {
       title: "Persianista en Villajoyosa",
-      subtitle: "Reparación, instalación y mosquiteras. Servicio habitual en la zona.",
-      badge: "Servicio habitual en la zona",
+      badge: "Servicio habitual en Villajoyosa",
     },
+    summary: "Casco antiguo y obra reciente: reparación, aluminio, mosquiteras y motorización.",
     intro:
-      "Villajoyosa es un municipio pesquero con mucho encanto y bastante vivienda histórica en el casco antiguo, con necesidades bastante particulares: aberturas más pequeñas, persianas antiguas y edificios con protección o características especiales.\n\nAtendemos Villajoyosa de forma habitual, tanto viviendas del casco antiguo como construcciones más nuevas cerca de la costa. Las viviendas históricas suelen requerir soluciones a medida más que instalación estándar — si tienes una vivienda con persianas que no encajan en las medidas habituales, cuéntanos los detalles y vemos qué opciones tienes.",
+      "En Villajoyosa atendemos viviendas del casco antiguo y zonas de construcción más reciente. Reparamos persianas, instalamos persianas de aluminio, colocamos mosquiteras a medida y motorizamos persianas existentes.\n\nEn viviendas con huecos o medidas fuera de lo habitual, revisamos la instalación antes de proponer una solución. Así podemos confirmar qué reparación o sustitución es viable en cada caso.",
     localContext: {
-      title: "Lo que sabemos de Villajoyosa",
+      title: "Lo que debes saber de Villajoyosa",
       points: [
-        "Vivienda histórica en el casco antiguo con necesidades específicas.",
-        "Aberturas y persianas antiguas que no siempre encajan en medidas estándar.",
-        "Entre El Campello y Benidorm — dentro de nuestra zona habitual de trabajo.",
+        "Atendemos viviendas de distintas épocas y características.",
+        "Las medidas y la compatibilidad se revisan antes de recomendar una instalación o sustitución.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Persianas a medida",
-        description: "Para viviendas históricas con aberturas fuera de lo estándar.",
-      },
-      {
-        icon: "🦟",
-        title: "Mosquiteras a medida",
-        description: "Plisadas, enrollables y fijas, para todo tipo de vivienda.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "¿Trabajáis en viviendas históricas de Villajoyosa?",
+        question: "¿Podéis trabajar con persianas de distintas épocas?",
         answer:
-          "Sí. Las viviendas del casco antiguo suelen necesitar medidas a medida más que instalación estándar, y es algo que hacemos habitualmente.",
+          "Sí. Revisamos el sistema y el estado de cada persiana antes de indicar qué reparación o sustitución es viable.",
       },
       {
-        question: "¿Atendéis Villajoyosa de forma habitual?",
+        question: "¿Reparáis persianas de madera?",
         answer:
-          "Sí, es una de nuestras zonas de trabajo regular, no solo bajo consulta puntual.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
+      },
+      {
+        question: "¿Cuándo podéis atenderme en Villajoyosa?",
+        answer:
+          "La disponibilidad depende de la dirección y de la agenda. Indícanos dónde está la vivienda y qué necesitas para confirmarte las opciones.",
+      },
+      {
+        question: "¿Podéis trabajar con medidas no estándar?",
+        answer:
+          "Primero revisamos el hueco y la instalación. Después te indicamos las opciones que pueden encajar; la viabilidad depende de cada caso.",
       },
     ],
     cta: {
-      title: "¿Tienes una vivienda en Villajoyosa?",
-      subtitle: "Cuéntanos qué necesitas y coordinamos una visita.",
+      title: "¿Necesitas revisar una persiana en Villajoyosa?",
+      subtitle:
+        "Cuéntanos dónde está la vivienda y si las medidas o el mecanismo tienen alguna particularidad. Te orientaremos sobre los siguientes pasos.",
     },
   },
 };

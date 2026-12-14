@@ -10,7 +10,7 @@ const COPY: Record<string, { name: string; description: string }> = {
   "san-juan-de-alicante": {
     // TODO: contenido genérico — reemplazar con detalle local real antes de publicar.
     name: "San Juan de Alicante (Sant Joan d'Alacant)",
-    description: "Servicio habitual en el municipio, junto a Playa San Juan.",
+    description: "Servicio habitual en el municipio, junto a Playa de San Juan.",
   },
   "playa-san-juan": {
     name: "Playa de San Juan",

@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
+import ServiceIcon from "@/components/ui/ServiceIcons";
 import FAQAccordion from "@/components/ui/FAQAccordion";
 import SchemaLocalBusiness from "@/components/seo/SchemaLocalBusiness";
 import SchemaFAQ from "@/components/seo/SchemaFAQ";
 import SchemaBreadcrumb from "@/components/seo/SchemaBreadcrumb";
 import { getContent } from "@/lib/i18n";
 import { isLocale, DEFAULT_LOCALE } from "@/lib/i18n";
-import { SITE, LOCATIONS, NEIGHBOURHOODS, neighbourhoodsSentence } from "@/lib/constants";
+import { SITE, LOCATIONS, NEIGHBOURHOODS, NEARBY_ZONES } from "@/lib/constants";
 import type { Locale, ReviewContent, ZoneDetailContent, ZoneSlug } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -34,12 +35,20 @@ export async function generateMetadata({
   }
 
   const title =
-    locale === "es" ? `Persianista en ${zone.name}` : `Blind Repair in ${zone.name}`;
+    zone.seo?.title ??
+    (locale === "es" ? `Persianista en ${zone.name}` : `Blind Repair in ${zone.name}`);
 
   const description =
-    locale === "es"
+    zone.seo?.description ??
+    (locale === "es"
       ? `Reparación e instalación de persianas y mosquiteras en ${zone.name}. Más de 30 años de oficio, en Alicante desde 2023. +200 reseñas ⭐. Consulta sin compromiso.`
-      : `Blind repair, installation and fly screens in ${zone.name}. 30+ years of craft, in Alicante since 2023. +200 five-star reviews. English-speaking team.`;
+      : `Blind repair, installation and fly screens in ${zone.name}. 30+ years of craft, in Alicante since 2023. +200 five-star reviews. English-speaking team.`);
+
+  // The layout's title template doesn't reach og:title / twitter:title,
+  // and a page-level openGraph/twitter replaces the layout's whole object,
+  // so the share image is repeated here.
+  const shareTitle = `${title} | ${SITE.name}`;
+  const shareImage = "/og-images/og-default.png";
 
   return {
     title,
@@ -53,17 +62,26 @@ export async function generateMetadata({
       },
     },
     openGraph: {
-      title: locale === "es" ? `Persianista en ${zone.name} — Persianas Bayres` : `Blind Repair in ${zone.name} — Persianas Bayres`,
-      description: zone.intro.replace(/\n+/g, " ").slice(0, 160),
+      type: "website",
+      siteName: SITE.name,
+      title: shareTitle,
+      description,
       url: `${SITE.domain}/${locale}/zonas/${zona}`,
       locale: locale === "en" ? "en_GB" : "es_ES",
+      images: [{ url: shareImage, width: 1200, height: 630, alt: shareTitle }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: shareTitle,
+      description,
+      images: [shareImage],
     },
   };
 }
 
 const LABELS = {
   es: {
-    servicesTitle: "Servicios que ofrecemos en la zona",
+    servicesTitle: "Servicios en",
     faqTitle: "Preguntas frecuentes",
     reviewsLabel: "Lo que dicen nuestros clientes",
     nearbyTitle: "Otras zonas cercanas",
@@ -72,7 +90,7 @@ const LABELS = {
     formCta: "Pedir presupuesto",
   },
   en: {
-    servicesTitle: "Services we offer in the area",
+    servicesTitle: "Services in",
     faqTitle: "Frequently asked questions",
     reviewsLabel: "What our customers say",
     nearbyTitle: "Other nearby areas",
@@ -100,15 +118,18 @@ export default async function ZonaPage({
   const labels = LABELS[locale];
 
   const currentLocation = LOCATIONS.find((location) => location.slug === zona);
-  // "Bajo consulta" pages only suggest the other on-request towns: listing
-  // regular-area zones there (subtitle "Servicio habitual en la zona")
-  // contradicted the page's own framing.
-  const nearby = LOCATIONS.filter(
-    (location) =>
-      location.slug !== zona && location.extended === (currentLocation?.extended ?? false),
-  ).slice(0, 3);
+  // Regular-area pages use the curated NEARBY_ZONES list. "Bajo consulta"
+  // pages only suggest the other on-request towns: listing regular-area
+  // zones there contradicted the page's own framing.
+  const nearby: ZoneSlug[] =
+    NEARBY_ZONES[zona as ZoneSlug] ??
+    LOCATIONS.filter(
+      (location) =>
+        location.slug !== zona && location.extended === (currentLocation?.extended ?? false),
+    )
+      .slice(0, 3)
+      .map((location) => location.slug);
   const review = reviews[(currentLocation?.priority ?? 0) % reviews.length];
-  const neighbourhoods = neighbourhoodsSentence(zona as ZoneSlug, locale);
 
   return (
     <main>
@@ -136,9 +157,6 @@ export default async function ZonaPage({
           <h1 className="mt-6 font-heading text-4xl text-white sm:text-5xl">
             {zone.hero.title}
           </h1>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-white/70">
-            {zone.hero.subtitle}
-          </p>
         </div>
       </section>
 
@@ -147,7 +165,6 @@ export default async function ZonaPage({
           {zone.intro.split("\n\n").map((paragraph, index) => (
             <p key={index}>{paragraph}</p>
           ))}
-          {neighbourhoods && <p>{neighbourhoods}</p>}
         </div>
       </section>
 
@@ -175,15 +192,19 @@ export default async function ZonaPage({
       <section className="px-4 py-24 sm:px-6 sm:py-28">
         <div className="mx-auto max-w-5xl">
           <h2 className="text-center font-heading text-2xl text-white sm:text-3xl">
-            {labels.servicesTitle}
+            {labels.servicesTitle} {zone.name}
           </h2>
-          <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-3">
+          <div
+            className={`mt-8 grid grid-cols-1 gap-5 ${
+              zone.servicesOffered.length % 2 === 0 ? "sm:grid-cols-2" : "sm:grid-cols-3"
+            }`}
+          >
             {zone.servicesOffered.map((service) => (
               <div
                 key={service.title}
                 className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-6 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-primary/30"
               >
-                <span className="text-3xl">{service.icon}</span>
+                <ServiceIcon slug={service.icon} className="h-12 w-12" animate={false} />
                 <h3 className="mt-4 font-heading text-lg text-white">
                   {service.title}
                 </h3>
@@ -254,16 +275,16 @@ export default async function ZonaPage({
             {labels.nearbyTitle}
           </h2>
           <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-3">
-            {nearby.map((location) => {
-              const nearbyZone = zonesDetail[location.slug];
+            {nearby.map((slug) => {
+              const nearbyZone = zonesDetail[slug];
               return (
                 <Link
-                  key={location.slug}
-                  href={`/${locale}/zonas/${location.slug}`}
+                  key={slug}
+                  href={`/${locale}/zonas/${slug}`}
                   className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-5 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-primary/30"
                 >
                   <p className="font-heading text-lg text-white">{nearbyZone.name}</p>
-                  <p className="mt-1 text-sm text-white/60">{nearbyZone.hero.subtitle}</p>
+                  <p className="mt-1 text-sm text-white/60">{nearbyZone.summary}</p>
                 </Link>
               );
             })}

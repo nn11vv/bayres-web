@@ -109,18 +109,19 @@ export const REGULAR_AREA_NAMES: Record<Exclude<ZoneSlug, "benidorm" | "altea" |
   villajoyosa: "Villajoyosa",
 };
 
-// "Atendemos todos los barrios, incluidos X, Y y Z." — locale-aware list.
-export function neighbourhoodsSentence(slug: ZoneSlug, locale: Locale): string | null {
-  const list = NEIGHBOURHOODS[slug];
-  if (!list || list.length === 0) return null;
-  const joiner = locale === "es" ? " y " : " and ";
-  const joined =
-    list.length === 1 ? list[0] : `${list.slice(0, -1).join(", ")}${joiner}${list[list.length - 1]}`;
-  if (locale === "es") {
-    return `Atendemos todos los barrios, ${list.length === 1 ? "incluido" : "incluidos"} ${joined}.`;
-  }
-  return `We cover every neighbourhood, including ${joined}.`;
-}
+// "Otras zonas cercanas" on each regular-area page, in this order.
+// On-request zones are not listed here and fall back to the other
+// on-request towns (see app/[locale]/zonas/[zona]/page.tsx).
+export const NEARBY_ZONES: Partial<Record<ZoneSlug, ZoneSlug[]>> = {
+  alicante: ["san-vicente-del-raspeig", "san-juan-de-alicante", "playa-san-juan"],
+  "san-vicente-del-raspeig": ["alicante", "san-juan-de-alicante", "mutxamel"],
+  "san-juan-de-alicante": ["mutxamel", "playa-san-juan", "el-campello"],
+  "playa-san-juan": ["san-juan-de-alicante", "el-campello", "alicante"],
+  "el-campello": ["playa-san-juan", "mutxamel", "villajoyosa"],
+  mutxamel: ["san-juan-de-alicante", "busot", "alicante"],
+  busot: ["mutxamel", "el-campello", "alicante"],
+  villajoyosa: ["el-campello", "playa-san-juan", "san-juan-de-alicante"],
+};
 
 // Service URL slugs are per-locale so /en/servicios/* can carry its own
 // English paths (e.g. for Ads landing pages) independent of the Spanish

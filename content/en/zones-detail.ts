@@ -1,411 +1,381 @@
 import type { ZoneDetailContent, ZoneSlug } from "@/lib/types";
 
+// Same four cards on the eight regular-area pages (2026 SEO copy).
+// Wooden blinds: repaired (cord or strap, strap winder and axle), never
+// newly installed; replacing them with aluminium can be assessed.
+const SERVICES: ZoneDetailContent["servicesOffered"] = [
+  {
+    icon: "persianas",
+    title: "Blind repair",
+    description:
+      "We repair many types of blind. On wooden blinds we carry out work such as replacing the cord or strap, the strap winder and the axle. We don't install new wooden blinds.",
+  },
+  {
+    icon: "persianas",
+    title: "Installation and switching to aluminium",
+    description:
+      "We install aluminium blinds. If you have a wooden blind and want to replace it, we can check the installation and look at switching it for an aluminium one.",
+  },
+  {
+    icon: "mosquiteras",
+    title: "Made-to-measure fly screens",
+    description:
+      "We fit roller, pleated and fixed fly screens, made to the size of your windows and doors.",
+  },
+  {
+    icon: "electricidad",
+    title: "Motorisation",
+    description:
+      "We motorise existing blinds. We check the system to see whether it can be adapted and what it needs.",
+  },
+];
+
+const WOOD_ANSWER =
+  "Yes. We can replace the cord or strap, the strap winder and the axle. We don't install new wooden blinds, but we can look at replacing an existing one with an aluminium blind.";
+
 export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
   "san-vicente-del-raspeig": {
     name: "San Vicente del Raspeig",
     slug: "san-vicente-del-raspeig",
+    seo: {
+      title: "Blind Repair in San Vicente del Raspeig",
+      description:
+        "Blind fitter in San Vicente del Raspeig. Repairs, aluminium blinds, made-to-measure fly screens and motorisation.",
+    },
     hero: {
       title: "Blind Repair in San Vicente del Raspeig",
-      subtitle: "Repairs, installation and fly screens. Regular service in the area.",
-      badge: "Regular service in the area",
+      badge: "Regular service in San Vicente del Raspeig",
     },
+    summary: "Repairs, aluminium, fly screens and motorisation for flats and detached houses.",
     intro:
-      "San Vicente del Raspeig is one of our regular service areas. We work on detached homes and flats alike, with the same approach as the rest of our area: we check first, and only replace what actually needs replacing.\n\nIf you need repairs, installation or made-to-measure fly screens in San Vicente, get in touch and we'll arrange a visit.",
+      "San Vicente del Raspeig is one of our regular areas. We work in flats and detached houses, checking each blind before recommending a repair or a replacement.\n\nWe repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds. Visits are arranged around the address and the team's availability.",
     localContext: {
-      title: "What we know about San Vicente del Raspeig",
+      title: "What you should know about San Vicente del Raspeig",
       points: [
-        "Regular service area.",
-        "We work on detached homes and flats alike.",
-        "Same approach across the area: check first before recommending a replacement.",
+        "We work in flats and detached houses.",
+        "Before suggesting a change, we check the condition of the blind and how it's installed.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Blind repair",
-        description: "Straps, cords, spindles and motors replaced.",
-      },
-      {
-        icon: "🦟",
-        title: "Made-to-measure fly screens",
-        description: "Pleated, roller and fixed.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorisation",
-        description: "We automate existing blinds.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "Do you work in San Vicente del Raspeig?",
-        answer: "Yes, it's one of our regular areas.",
+        question: "What work do you do in San Vicente del Raspeig?",
+        answer:
+          "We repair blinds, install aluminium models, fit made-to-measure fly screens and motorise existing blinds. The right solution depends on each installation.",
       },
       {
-        question: "Do you speak English in San Vicente del Raspeig?",
-        answer: "Yes, no problem.",
+        question: "Do you repair wooden blinds?",
+        answer:
+          "Yes. We replace cords or straps, strap winders and axles. We don't install new wooden blinds, but we can look at swapping an existing one for an aluminium blind.",
+      },
+      {
+        question: "Do you work in both flats and detached houses?",
+        answer: "Yes. We work in both types of home in San Vicente del Raspeig.",
+      },
+      {
+        question: "When can you come out?",
+        answer:
+          "It depends on the address and our availability. Tell us what work you need so we can confirm when we can come.",
       },
     ],
     cta: {
-      title: "Need help in San Vicente del Raspeig?",
-      subtitle: "Tell us what you need and we'll arrange a visit.",
+      title: "Need help with a blind in San Vicente?",
+      subtitle:
+        "Tell us what type of property it is and what you need repaired or installed. We'll get back to you to assess the job and arrange a visit.",
     },
   },
 
   "san-juan-de-alicante": {
     name: "San Juan de Alicante",
     slug: "san-juan-de-alicante",
+    seo: {
+      title: "Blind Repair in San Juan de Alicante",
+      description:
+        "Blind fitter in San Juan de Alicante. We repair blinds and install aluminium blinds and made-to-measure fly screens. We also motorise.",
+    },
     hero: {
       title: "Blind Repair in San Juan de Alicante",
-      subtitle: "Repairs, installation and fly screens. Regular service in the area.",
-      badge: "Regular service in the area",
+      badge: "Regular service in San Juan de Alicante",
     },
+    summary: "Repairs, aluminium, fly screens and motorisation for homes and residents' associations.",
     intro:
-      "We work in San Juan de Alicante regularly, in both private homes and residents' communities. We're just a few minutes from our base in Mutxamel, so we can usually arrange a visit quickly.\n\nWe repair stuck blinds, broken straps and mechanisms; we install new blinds and made-to-measure fly screens, and we motorise the ones you'd rather not raise and lower by hand.\n\nTell us what you need and we'll arrange a visit.",
+      "Persianas Bayres works regularly in San Juan de Alicante (Sant Joan d’Alacant), both in private homes and for residents' associations. We repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds.\n\nBefore recommending a repair or a replacement, we check the condition of the blind and explain the options. If several homes need something similar, we can look at the building's work as a whole.",
     localContext: {
-      title: "What we know about San Juan de Alicante",
+      title: "What you should know about San Juan de Alicante",
       points: [
-        "Regular service area.",
-        "We work on private homes and residents' communities alike.",
+        "We work in private homes and for residents' associations.",
+        "Visits are arranged around the address and the team's availability.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Blind repair",
-        description: "Straps, cords, spindles and motors replaced.",
-      },
-      {
-        icon: "🦟",
-        title: "Made-to-measure fly screens",
-        description: "Pleated, roller and fixed.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorisation",
-        description: "We automate existing blinds.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "Do you work in San Juan de Alicante?",
-        answer: "Yes, it's one of our regular areas.",
+        question: "What services do you offer in San Juan de Alicante?",
+        answer:
+          "We repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds.",
       },
       {
-        question: "Do you speak English in San Juan de Alicante?",
-        answer: "Yes, no problem.",
+        question: "Do you repair wooden blinds?",
+        answer: WOOD_ANSWER,
+      },
+      {
+        question: "How long does it take you to get here?",
+        answer:
+          "It depends on the address, the traffic and our availability. Tell us the area and what work you need so we can confirm when we can come.",
+      },
+      {
+        question: "Do you work with residents' associations?",
+        answer:
+          "Yes. We can check several blinds in the same building and quote for the work together.",
       },
     ],
     cta: {
-      title: "Need help in San Juan de Alicante?",
-      subtitle: "Tell us what you need and we'll arrange a visit.",
+      title: "Need a blind repaired in San Juan de Alicante?",
+      subtitle:
+        "Tell us what's happening and whether it's a private home or a residents' association. We'll look at your enquiry and let you know the next steps.",
     },
   },
 
   "playa-san-juan": {
-    name: "Playa San Juan",
+    name: "Playa de San Juan",
     slug: "playa-san-juan",
-    hero: {
-      title: "Blind Repair in Playa San Juan",
-      subtitle: "Repairs, installation and fly screens. A regular service area for us.",
-      badge: "Regular service area",
+    seo: {
+      title: "Blind Repair in Playa de San Juan",
+      description:
+        "Blind repair in Playa de San Juan. Aluminium blind installation, made-to-measure fly screens and motorisation.",
     },
+    hero: {
+      title: "Blind Repair in Playa de San Juan",
+      badge: "Service in Playa de San Juan",
+    },
+    summary: "Repairs and mechanism checks for flats and residents' associations by the sea.",
     intro:
-      "Playa San Juan is one of the areas we work in most: tall blocks of flats, sea views, and a salty breeze that doesn't do blinds any favours. The mechanism seizing up or the strap wearing out before its time is, by far, the most common issue we come across here.\n\nWe work in private flats and with the residents' associations of the tall buildings so typical of the area. Most blinds here are aluminium, built to handle the coastal weather, but even aluminium struggles over the years if the mechanism isn't looked after.\n\nFrom our base in Mutxamel we're there in 15-20 minutes, so when something's urgent we can usually sort it out quickly.\n\nBeyond repairs, we install a fair number of new fly screens, because flats with sea views tend to want their windows open without letting insects in, and we motorise blinds for residents who'd rather not raise and lower them by hand several times a day.",
+      "In Playa de San Juan we work in flats and for residents' associations, including multi-storey buildings. We repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds.\n\nThe sea air can affect the condition of the mechanisms over time. We check each blind before recommending a repair or a replacement, and arrange the visit around the address and our availability.",
     localContext: {
-      title: "What we know about Playa San Juan",
+      title: "What you should know about Playa de San Juan",
       points: [
-        "The sea breeze wears out straps and mechanisms faster: it's the issue we see most in the area.",
-        "Lots of tall blocks with aluminium blinds: we're used to working with residents' associations.",
-        "We're there in 15-20 minutes from our base in Mutxamel.",
+        "We work in private homes and for residents' associations.",
+        "On blinds exposed to the coastal air, we check the straps and mechanisms before suggesting a solution.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Blind repair",
-        description: "Straps, cords, axles and motors. We know the coastal wear and tear you get in Playa San Juan.",
-      },
-      {
-        icon: "🦟",
-        title: "Made-to-measure fly screens",
-        description: "Pleated, roller or fixed — popular in the sea-view flats around here.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorisation",
-        description: "We automate existing blinds — handy on higher floors where raising them by hand gets old fast.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "Do you work with residents' associations in Playa San Juan?",
+        question: "Does the sea air affect blinds?",
         answer:
-          "Yes. We take on private flats as well as the residents' associations that run the tall blocks in the area. When several neighbours need the same work, we quote per block and adjust the price.",
+          "It can add to the wear on some components. We check the blind and its mechanisms to work out what repair it needs; the solution depends on each installation.",
       },
       {
-        question: "How quickly can you get to Playa San Juan for an urgent job?",
-        answer:
-          "Playa San Juan is 15-20 minutes from our base in Mutxamel. If you call in the morning, we do what we can to get there the same day or the next.",
+        question: "Do you repair wooden blinds?",
+        answer: WOOD_ANSWER,
       },
       {
-        question: "Do you repair blinds damaged by the sea breeze?",
+        question: "When can you come out in Playa de San Juan?",
         answer:
-          "It's the most common job we do in the area. We replace corroded straps, mechanisms seized by salt, and bent slats. We work with PVC and aluminium, all sizes.",
-      },
-      {
-        question: "Is there an English-speaking service in Playa San Juan?",
-        answer:
-          "Yes, we work in both Spanish and English.",
+          "It depends on the address and our schedule. Tell us what you need so we can confirm when we can come.",
       },
     ],
     cta: {
-      title: "Need help in Playa San Juan?",
-      subtitle: "No-obligation quote. We'll explain the price before starting.",
+      title: "Got a blind that needs checking in Playa de San Juan?",
+      subtitle:
+        "Tell us whether you need a repair, a fly screen or motorisation, and which building or area the property is in.",
     },
   },
 
   "el-campello": {
     name: "El Campello",
     slug: "el-campello",
+    seo: {
+      title: "Blind Repair in El Campello",
+      description:
+        "Blind repair in El Campello. Aluminium blind installation, fly screens and motorisation for private homes.",
+    },
     hero: {
       title: "Blind Repair in El Campello",
-      subtitle: "Blinds, fly screens and full installations across the town.",
-      badge: "Regular service area",
+      badge: "Regular service in El Campello",
     },
+    summary: "Repairs, aluminium, fly screens and motorisation, including Coveta Fumà and Fabraquer.",
     intro:
-      "El Campello mixes long-time residents with holiday homes that fill up mostly in season, so we see a bit of everything here: large detached houses with big blinds, and flats near the sea where fly screens are the most requested job, thanks to how close everything is to the beach and green spaces.\n\nWe're only 10 minutes from El Campello from our base in Mutxamel, which makes it one of the areas we can reach fastest when something urgent comes up. Many of the detached houses in the town have oversized blinds, and that's where motorisation makes a real difference — raising a two-metre blind by hand is a different story to pressing a button.\n\nIf you've got a holiday home and only use it part of the year, we understand a problem often turns up right when you arrive — so tell us your dates and we'll do what we can to prioritise that visit.\n\nIn El Campello we do a bit of everything: repairing blinds with years of wear, fitting new fly screens for summer nights, and motorising blinds for anyone tired of fighting with cords.",
+      "In El Campello we work in flats and detached houses, both main residences and holiday homes. We repair blinds, install aluminium models, fit made-to-measure fly screens and motorise existing blinds.\n\nIn homes with large blinds, motorisation can make them easier to use. We first check the size and the mechanism to confirm which options suit the installation.",
     localContext: {
-      title: "What we know about El Campello",
+      title: "What you should know about El Campello",
       points: [
-        "High demand for fly screens thanks to the proximity to the sea and green spaces.",
-        "Detached houses with large blinds — motorisation makes a noticeable difference here.",
-        "We're there in 10 minutes from Mutxamel — one of our fastest response areas.",
+        "We work in all kinds of homes across the municipality.",
+        "We also cover Coveta Fumà and Fabraquer.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Blind repair",
-        description: "Straps, cords, axles and motors — including the oversized blinds typical of detached houses here.",
-      },
-      {
-        icon: "🦟",
-        title: "Made-to-measure fly screens",
-        description: "The most requested job in El Campello: pleated, roller or fixed for bug-free summer evenings.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorisation",
-        description: "We automate large blinds — a change that really stands out in the bigger houses around town.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "How quickly can you get to El Campello?",
-        answer:
-          "El Campello is just 10 minutes from our base in Mutxamel, so it's usually one of the areas where we respond fastest.",
+        question: "Do you repair wooden blinds?",
+        answer: WOOD_ANSWER,
       },
       {
-        question: "Do you fit fly screens in holiday homes?",
+        question: "Do you cover Coveta Fumà and Fabraquer?",
         answer:
-          "Yes. If you only use the property part of the year, tell us your dates and we'll do what we can to arrange the visit while you're there.",
+          "Yes. We also work in these parts of El Campello. Visits are arranged around the address and our availability.",
       },
       {
-        question: "Do you motorise large blinds in detached houses?",
-        answer: "Yes, it's one of the jobs we do most in El Campello. Motorisation makes a big difference on oversized blinds.",
-      },
-      {
-        question: "Is there an English-speaking service in El Campello?",
+        question: "Can large blinds be motorised?",
         answer:
-          "Yes, we work in both Spanish and English.",
+          "In many cases motorisation is an option. We check the size, condition and mechanism before confirming the solution.",
       },
     ],
     cta: {
-      title: "Need help in El Campello?",
-      subtitle: "No-obligation quote, urgent or not.",
+      title: "Need help with a blind in El Campello?",
+      subtitle:
+        "Tell us which part of El Campello the property is in and what needs checking. We'll get back to you to assess the job.",
     },
   },
 
   mutxamel: {
     name: "Mutxamel",
     slug: "mutxamel",
+    seo: {
+      title: "Blind Repair in Mutxamel",
+      description:
+        "Blind fitter in Mutxamel, where we're based. Repairs, aluminium installation, made-to-measure fly screens and motorisation.",
+    },
     hero: {
       title: "Blind Repair in Mutxamel",
-      subtitle: "Our home base. Neighbours who've known us from day one.",
-      badge: "Our base",
+      badge: "Our base is in Mutxamel",
     },
+    summary: "Our base: repairs, aluminium, fly screens and motorisation.",
     intro:
-      "Mutxamel isn't just another area for us — it's where our Alicante chapter started. Julián brings over 30 years of experience as a blind fitter from Buenos Aires — he's been in Alicante since 2023, when he settled in Mutxamel, and today Juan and Brisa work alongside him in the same town.\n\nThat means our relationship with a lot of customers in Mutxamel is a bit different: we know each other, we often know which building you're in, and quite often we already know what kind of blind your home has before we even arrive. The town has a mix of older housing — with the classic PVC blinds you'd expect — and newer builds where we're already seeing factory-fitted motorisation.\n\nBeing our base means there's no travel time in Mutxamel: if something's urgent, we're usually the first ones able to drop by. We repair straps, axles and motors on the old-style blinds, fit made-to-measure fly screens, and motorise the ones still being raised by hand.\n\nIf you're from Mutxamel, you've probably already met someone we've worked for. And if you're new to the town, we're happy to explain how we work before you decide anything.",
+      "Mutxamel is Persianas Bayres' base in Alicante. Julián has more than 30 years' experience in the trade and has worked in the area since 2023, together with the Persianas Bayres team.\n\nWe work on homes of different ages and types. We repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing systems. We check the installation before recommending a change.",
     localContext: {
-      title: "What we know about Mutxamel",
+      title: "What you should know about Mutxamel",
       points: [
-        "It's our base: no travel time, so we're often the first able to help.",
-        "We personally know a good share of the neighbours we work for in town.",
-        "A mix of older housing with classic PVC blinds and newer builds with factory motorisation.",
-        "Over 30 years of craft, in the same town we've lived in since 2023.",
+        "Our base is in Mutxamel.",
+        "We work on homes of different ages and with different blind systems.",
+        "We also work in Bonalba.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Blind repair",
-        description: "Straps, cords, axles and motors — we know the classic PVC blinds in the older homes well.",
-      },
-      {
-        icon: "🦟",
-        title: "Made-to-measure fly screens",
-        description: "Pleated, roller or fixed, measured and fitted without the back-and-forth since it's our own patch.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorisation",
-        description: "We automate old-style blinds — plenty of neighbours in Mutxamel have already made the switch.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "Is Persianas Bayres based in Mutxamel?",
-        answer: "Yes, that's where we've had our base since 2023, when Julián settled in Alicante with over 30 years of craft from Buenos Aires.",
-      },
-      {
-        question: "Do you handle same-day jobs in Mutxamel?",
+        question: "What services do you offer in Mutxamel?",
         answer:
-          "With no travel time involved, Mutxamel is usually where we can organise ourselves fastest when something's urgent.",
+          "We repair blinds, install aluminium models, fit made-to-measure fly screens and motorise existing blinds.",
       },
       {
-        question: "Do you repair old PVC blinds?",
-        answer: "Yes, it's one of the most common jobs in town: straps, axles and mechanisms on the classic PVC blinds.",
+        question: "Do you repair wooden blinds?",
+        answer: WOOD_ANSWER,
       },
       {
-        question: "Do you give a no-obligation quote in Mutxamel?",
-        answer: "Always. We explain what's needed and what it costs before starting anything.",
+        question: "When can you deal with a fault?",
+        answer:
+          "It depends on the type of job and our availability. Tell us what's happened and we'll confirm the scheduling options.",
+      },
+      {
+        question: "Do you work in Bonalba?",
+        answer:
+          "Yes. We take enquiries in Bonalba; visits are arranged around the address and our availability.",
       },
     ],
     cta: {
-      title: "Are you from Mutxamel?",
-      subtitle: "We're your neighbours. Get in touch, no obligation.",
+      title: "Live in Mutxamel?",
+      subtitle:
+        "Tell us what's wrong with the blind or what you need installed. We'll look at your case and advise you on the options.",
     },
   },
 
   alicante: {
     name: "Alicante",
     slug: "alicante",
+    seo: {
+      title: "Blind Repair in Alicante",
+      description:
+        "Blind repair in Alicante. Aluminium blind installation, made-to-measure fly screens and motorisation for homes and residents' associations.",
+    },
     hero: {
       title: "Blind Repair in Alicante",
-      subtitle: "Repairs and installation across the whole city.",
-      badge: "Regular service area",
+      badge: "Service in Alicante city",
     },
+    summary: "Repairs, aluminium, fly screens and motorisation for flats and residents' associations.",
     intro:
-      "Alicante city, along with Playa San Juan, is one of the areas where we see the widest variety of blinds: depending on how old the building is, we come across everything from older blinds to recently fitted aluminium ones. We work in private flats, but also with residents' associations deciding to renew several blinds in a building at once.\n\nThe density of blocks of flats in Alicante means urgent repairs on higher floors are one of the most common requests we get: a stuck blind on the third or fourth floor, with no service lift, is a real problem for whoever lives there, and we understand that.\n\nWe cover Alicante from our base in Mutxamel. Besides blinds, we fit a good number of fly screens in flats looking to air out the place without letting mosquitoes in, and we motorise blinds for residents who'd rather not raise and lower them by hand several times a day.\n\nIf your residents' association is thinking about renewing the blinds across the building, we also work by block, adjusting the quote when several flats need the same thing.",
+      "In Alicante city we work in private flats and for residents' associations. With such a mix of buildings we come across many types of blind, so we check each installation before suggesting a repair or a replacement.\n\nWe repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds. We cover the city from our base in Mutxamel, including neighbourhoods such as Villafranqueza, La Albufereta and Cabo de las Huertas. Visits are arranged around the address and our availability.",
     localContext: {
-      title: "What we know about Alicante",
+      title: "What you should know about Alicante",
       points: [
-        "Wide variety of blinds depending on building age: from older blinds to recent aluminium.",
-        "High demand for urgent repairs on higher floors with no service lift.",
-        "We work with residents' associations renewing several blinds in a building at once.",
-        "We cover the city from our base in Mutxamel.",
+        "We work in private homes and for residents' associations.",
+        "For residents' associations, we can check several blinds in the building and quote for the work as a whole.",
+        "Work on upper floors is planned around access and safety conditions.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Blind repair",
-        description: "From older blinds to recent aluminium — we adapt to whatever your building has.",
-      },
-      {
-        icon: "🦟",
-        title: "Made-to-measure fly screens",
-        description: "For flats wanting fresh air without the mosquitoes, popular across the city.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorisation",
-        description: "We automate existing blinds — handy on higher floors with no service lift.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
         question: "Do you repair blinds in upper-floor flats in Alicante?",
         answer:
-          "Yes. We look at the fault and the working conditions to decide how best to carry out the repair. Tell us the floor and the type of blind when you get in touch.",
-      },
-      {
-        question: "Do you work with residents' associations?",
-        answer:
-          "Yes. We can assess repairs or renewals across several homes in the same building and prepare a joint quote.",
-      },
-      {
-        question: "How long does it take you to get to Alicante?",
-        answer:
-          "It depends on the address, traffic and availability. Message us on WhatsApp and we'll confirm when we can come out.",
+          "Yes. We look at the fault, the height and the access before confirming how to carry out the job.",
       },
       {
         question: "Do you repair old wooden blinds?",
         answer:
-          "Yes. We carry out repairs such as replacing cords, strap winders and spindles. We don't install new wooden blinds. If the blind needs replacing, we recommend swapping it for an aluminium one.",
+          "Yes. We do repairs such as replacing the cord or strap, the strap winder and the axle. We don't install new wooden blinds, but we can look at replacing an existing one with an aluminium blind.",
+      },
+      {
+        question: "Do you work with residents' associations?",
+        answer:
+          "Yes. We can check several blinds in the same building and quote for the work together.",
+      },
+      {
+        question: "When can you come out in Alicante?",
+        answer:
+          "It depends on the address and our schedule. Tell us what's happening and which neighbourhood the property is in, and we'll confirm the options.",
       },
     ],
     cta: {
-      title: "Need help in Alicante?",
-      subtitle: "No-obligation quote, for your flat or your building.",
+      title: "Need a blind checked in Alicante?",
+      subtitle:
+        "Tell us the neighbourhood, the type of blind and what the problem is. We'll look at your enquiry and advise you on the next steps.",
     },
   },
 
   busot: {
     name: "Busot",
     slug: "busot",
+    seo: {
+      title: "Blind Repair in Busot",
+      description:
+        "Blind fitter in Busot: we repair blinds and install aluminium blinds, made-to-measure fly screens and motorisation for homes.",
+    },
     hero: {
       title: "Blind Repair in Busot",
-      subtitle: "Installation and repairs inland from Alicante.",
-      badge: "Regular service area",
+      badge: "Service in Busot and inland Alicante",
     },
+    summary: "Homes and villas: repairs, aluminium, fly screens and motorisation.",
     intro:
-      "Busot is a small inland village, and the type of work changes quite a bit compared to the coast: instead of one-off repairs, in Busot we're asked more often for full installations, especially in detached houses where blinds were sometimes left unresolved during the build.\n\nBeing a rural area with bigger-than-average houses, the blinds tend to be larger too, which makes motorisation particularly useful here — raising a standard blind by hand is one thing, raising a large country-house one is another.\n\nWe're in Busot in around 15 minutes from Mutxamel. It's not an area where we visit every day, but we know it well and have been working there regularly for years.\n\nIf you're building or renovating a property in Busot and haven't decided on blinds yet, we're happy to talk you through the PVC and aluminium options before you buy anything.",
+      "In Busot we work in homes and villas, including repairs, aluminium blind installation, made-to-measure fly screens and motorisation.\n\nIn homes with very large blinds, we check the size and the condition of the mechanism before assessing a repair or motorisation. If you're renovating, we can advise you on an aluminium installation suited to each opening.",
     localContext: {
-      title: "What we know about Busot",
+      title: "What you should know about Busot",
       points: [
-        "More demand for full installations than repairs: plenty of houses being built or renovated.",
-        "Larger-than-average blinds, typical of the village's rural housing.",
-        "Motorisation makes a particularly noticeable difference on large country-house blinds.",
-        "We're there in around 15 minutes from our base in Mutxamel.",
+        "We work in homes in the municipality and the surrounding area.",
+        "For large blinds, we check measurements and mechanisms before quoting.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Blind installation",
-        description: "New PVC and aluminium blinds for houses being built or renovated.",
-      },
-      {
-        icon: "🦟",
-        title: "Made-to-measure fly screens",
-        description: "Fixed, roller or pleated, fitted to the larger windows typical around the village.",
-      },
-      {
-        icon: "⚡",
-        title: "Motorisation",
-        description: "Especially useful on the large blinds you tend to find in Busot.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "Do you install new blinds in properties being built in Busot?",
+        question: "Do you install blinds in homes being renovated?",
         answer:
-          "Yes, it's one of the jobs we do most in the area. We talk you through the PVC and aluminium options before you decide.",
+          "Yes. We install aluminium blinds. We check the measurements and features of each opening before suggesting a solution.",
       },
       {
-        question: "Do you handle oversized blinds?",
-        answer: "Yes, it's common in Busot's houses. Motorisation tends to stand out a lot more than on a standard-sized blind.",
+        question: "Do you repair wooden blinds?",
+        answer: WOOD_ANSWER,
       },
       {
-        question: "How quickly can you get to Busot?",
-        answer: "Around 15 minutes from our base in Mutxamel.",
+        question: "When can you come out in Busot?",
+        answer:
+          "The date depends on the address and the team's availability. Get in touch and we'll confirm the options.",
       },
     ],
     cta: {
-      title: "Building or renovating in Busot?",
-      subtitle: "We'll talk you through the options before you decide.",
+      title: "Renovating, or need a blind repaired in Busot?",
+      subtitle:
+        "Tell us whether it's a repair, a replacement or a new installation. We'll look at the property's features and advise you.",
     },
   },
 
@@ -414,9 +384,9 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     slug: "benidorm",
     hero: {
       title: "Blind Repair in Benidorm",
-      subtitle: "Service on request, especially for residents' communities and multiple flats.",
       badge: "On request",
     },
+    summary: "Service on request, especially for residents' communities and multiple flats.",
     intro:
       "Benidorm is outside our regular service area, but we take enquiries, especially from residents' communities or owners of several flats at once.\n\nFor a small one-off repair, tell us about it and we'll see whether we can coordinate it with other visits.",
     localContext: {
@@ -429,17 +399,17 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
     servicesOffered: [
       {
-        icon: "🪟",
+        icon: "persianas",
         title: "Blind repair",
         description: "Straps, cords, spindles and motors replaced, on request.",
       },
       {
-        icon: "🦟",
+        icon: "mosquiteras",
         title: "Made-to-measure fly screens",
         description: "Pleated, roller and fixed, on request.",
       },
       {
-        icon: "⚡",
+        icon: "electricidad",
         title: "Motorisation",
         description: "We automate existing blinds, on request.",
       },
@@ -469,9 +439,9 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     slug: "javea",
     hero: {
       title: "Blind Repair in Jávea",
-      subtitle: "Service on request for larger jobs.",
       badge: "On request",
     },
+    summary: "Service on request for larger jobs.",
     intro:
       "Jávea sits outside our usual working area, on the northern coast of the province, but we take on enquiries for larger jobs: full installations of blinds and fly screens, or multi-property projects.\n\nIf your enquiry fits that description, message us with what you need (how many windows, what type of blind, whether it's a home or a residents' community) and we'll work out how to arrange a visit. For small one-off repairs, the trip usually isn't worth it.",
     localContext: {
@@ -484,12 +454,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
     servicesOffered: [
       {
-        icon: "🪟",
+        icon: "persianas",
         title: "Blind installation",
         description: "Full projects, subject to prior enquiry.",
       },
       {
-        icon: "🦟",
+        icon: "mosquiteras",
         title: "Made-to-measure fly screens",
         description: "For local properties, on request.",
       },
@@ -516,9 +486,9 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     slug: "altea",
     hero: {
       title: "Blind Repair in Altea",
-      subtitle: "Service on request for larger jobs.",
       badge: "On request",
     },
+    summary: "Service on request for larger jobs.",
     intro:
       "Altea has a very particular traditional architecture: houses with wooden blinds alongside more modern aluminium installations. On wooden blinds we carry out repairs such as replacing cords, strap winders and spindles; we don't install new wooden blinds, and if they need replacing we recommend swapping them for aluminium.\n\nAltea is outside our usual working area, so we take on enquiries on request, prioritising full installations or renovation projects over small one-off repairs. If you've got a traditionally built property, send us the details.",
     localContext: {
@@ -530,12 +500,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
     servicesOffered: [
       {
-        icon: "🪟",
+        icon: "persianas",
         title: "Blind repair",
         description: "Repairs on wooden and aluminium blinds. For replacements, we fit aluminium.",
       },
       {
-        icon: "🦟",
+        icon: "mosquiteras",
         title: "Made-to-measure fly screens",
         description: "On request.",
       },
@@ -561,46 +531,51 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
   villajoyosa: {
     name: "Villajoyosa",
     slug: "villajoyosa",
+    seo: {
+      title: "Blind Repair in Villajoyosa",
+      description:
+        "Blind fitter in Villajoyosa: we repair blinds, assess non-standard sizes and install aluminium blinds and fly screens.",
+    },
     hero: {
       title: "Blind Repair in Villajoyosa",
-      subtitle: "Repairs, installation and fly screens. Regular service in the area.",
-      badge: "Regular service in the area",
+      badge: "Regular service in Villajoyosa",
     },
+    summary: "Old town and newer homes: repairs, aluminium, fly screens and motorisation.",
     intro:
-      "Villajoyosa is a charming fishing town with a good deal of historic housing in the old quarter, which comes with fairly specific needs: smaller openings, older blinds, and buildings with heritage or unusual features.\n\nWe cover Villajoyosa regularly, both old-quarter properties and newer builds closer to the coast. Historic properties usually need bespoke solutions rather than standard installation — if you've got a property with blinds that don't fit standard sizes, send us the details and we'll go through your options.",
+      "In Villajoyosa we work on homes in the old town and in newer developments. We repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds.\n\nIn homes with unusual openings or sizes, we check the installation before suggesting a solution. That way we can confirm which repair or replacement is viable in each case.",
     localContext: {
-      title: "What we know about Villajoyosa",
+      title: "What you should know about Villajoyosa",
       points: [
-        "Historic housing in the old quarter with specific requirements.",
-        "Older openings and blinds that don't always fit standard sizes.",
-        "Between El Campello and Benidorm — within our regular coverage area.",
+        "We work on homes of different ages and types.",
+        "Measurements and compatibility are checked before we recommend an installation or replacement.",
       ],
     },
-    servicesOffered: [
-      {
-        icon: "🪟",
-        title: "Made-to-measure blinds",
-        description: "For historic properties with non-standard openings.",
-      },
-      {
-        icon: "🦟",
-        title: "Made-to-measure fly screens",
-        description: "Pleated, roller and fixed, for any type of home.",
-      },
-    ],
+    servicesOffered: SERVICES,
     faq: [
       {
-        question: "Do you work on historic properties in Villajoyosa?",
-        answer: "Yes. Old-quarter properties usually need bespoke measurements rather than standard installation, and it's something we do regularly.",
+        question: "Can you work on blinds from different periods?",
+        answer:
+          "Yes. We check the system and the condition of each blind before telling you which repair or replacement is viable.",
       },
       {
-        question: "Do you cover Villajoyosa regularly?",
-        answer: "Yes, it's one of our regular working areas, not just one-off requests.",
+        question: "Do you repair wooden blinds?",
+        answer: WOOD_ANSWER,
+      },
+      {
+        question: "When can you come out in Villajoyosa?",
+        answer:
+          "It depends on the address and our schedule. Tell us where the property is and what you need, and we'll confirm the options.",
+      },
+      {
+        question: "Can you work with non-standard sizes?",
+        answer:
+          "We first check the opening and the installation. Then we tell you which options could work; whether it's viable depends on each case.",
       },
     ],
     cta: {
-      title: "Got a property in Villajoyosa?",
-      subtitle: "Tell us what you need and we'll arrange a visit.",
+      title: "Need a blind checked in Villajoyosa?",
+      subtitle:
+        "Tell us where the property is and whether the measurements or mechanism have anything unusual about them. We'll advise you on the next steps.",
     },
   },
 };
