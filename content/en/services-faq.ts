@@ -15,9 +15,9 @@ export const servicesFaq: ServiceFaqContent[] = [
           "Yes, in most cases an existing blind can be motorised without replacing the whole thing. We check it during the visit and tell you if it's straightforward or needs some adaptation.",
       },
       {
-        question: "My blind is stuck and won't close — is that urgent for you?",
+        question: "My blind is stuck and won't close — what should I do?",
         answer:
-          "Yes. A stuck blind, especially on the ground floor, is a security issue and we treat it as a priority. We do what we can to get there the same day or the next.",
+          "Message us with what's happening and where the property is; let us know if it's a ground floor or the blind won't close. We arrange the visit around the address and our availability, and confirm the options with you.",
       },
       {
         question: "How much does it cost to repair a blind?",

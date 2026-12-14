@@ -14,7 +14,7 @@ const COPY: Record<string, { name: string; description: string }> = {
   },
   "playa-san-juan": {
     name: "Playa de San Juan",
-    description: "Our busiest area, just minutes from Mutxamel.",
+    description: "Our busiest area: flats and residents' associations by the sea.",
   },
   "el-campello": {
     name: "El Campello",

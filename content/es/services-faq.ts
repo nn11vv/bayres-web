@@ -15,9 +15,9 @@ export const servicesFaq: ServiceFaqContent[] = [
           "Sí, en la mayoría de los casos se puede motorizar una persiana existente sin cambiarla entera. Lo revisamos en la visita y te decimos si tu caso es sencillo o necesita alguna adaptación.",
       },
       {
-        question: "Mi persiana se atascó y no puedo cerrarla, ¿es urgente para vosotros?",
+        question: "Mi persiana se atascó y no puedo cerrarla, ¿qué hago?",
         answer:
-          "Sí. Una persiana atascada, sobre todo en planta baja, es un tema de seguridad y lo tratamos como prioridad. Hacemos lo posible por pasar el mismo día o al siguiente.",
+          "Escríbenos contando qué ocurre y dónde está la vivienda; si es una planta baja o la persiana no cierra, indícalo. Coordinamos la visita según la dirección y la disponibilidad, y te confirmamos las opciones.",
       },
       {
         question: "¿Cuánto cuesta reparar una persiana?",

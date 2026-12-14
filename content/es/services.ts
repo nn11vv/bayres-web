@@ -29,7 +29,7 @@ export const services: ServiceContent[] = [
       "Mosquiteras plisadas",
       "Mosquiteras enrollables",
       "Mosquiteras fijas a medida",
-      "Instalación rápida en Alicante y alrededores",
+      "Instalación en Alicante y alrededores",
     ],
   },
   {

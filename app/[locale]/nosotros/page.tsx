@@ -94,9 +94,8 @@ export default async function NosotrosPage({
               Cuando nos llamas, primero escuchamos qué está pasando.
               Después vamos, miramos la persiana o la ventana en cuestión, y
               te explicamos las opciones antes de tocar nada. El presupuesto
-              queda claro antes de empezar, sin sorpresas al final. Si es
-              una urgencia, la priorizamos: sabemos que una persiana
-              atascada un fin de semana no es solo una molestia.
+              queda claro antes de empezar, sin sorpresas al final.
+              Coordinamos la visita según la dirección y la agenda.
             </p>
             <p>
               Con más de 200 reseñas de 5 estrellas en Google, sabemos que
@@ -140,9 +139,8 @@ export default async function NosotrosPage({
               When you call, we listen first to what&apos;s going on. Then
               we come out, look at the blind or window in question, and
               explain the options before touching anything. The quote is
-              clear before we start, no surprises at the end. If it&apos;s
-              urgent, we prioritise it — a jammed blind on a weekend isn&apos;t
-              just an inconvenience.
+              clear before we start, no surprises at the end. We arrange
+              the visit around the address and our schedule.
             </p>
             <p>
               With over 200 five-star reviews on Google, we know reputation

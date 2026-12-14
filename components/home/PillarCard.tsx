@@ -1,11 +1,12 @@
 "use client";
 
-import { Languages, MapPin, Users, Wallet, Wrench, Zap } from "lucide-react";
+import { CalendarCheck, Languages, MapPin, Users, Wallet, Wrench, Zap } from "lucide-react";
 import { useSpotlightCard } from "@/lib/useSpotlightCard";
 import type { HomeContent } from "@/lib/types";
 
 const ICONS: Record<string, typeof Zap> = {
   zap: Zap,
+  calendar: CalendarCheck,
   users: Users,
   wallet: Wallet,
   languages: Languages,

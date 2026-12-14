@@ -10,7 +10,7 @@ export const home: HomeContent = {
     ctaWhatsApp: "Consulta por WhatsApp",
     ctaForm: "Pedir presupuesto",
     trustPills: [
-      "Priorizamos urgencias",
+      "Viviendas y comunidades",
       "Presupuesto sin compromiso",
       "English spoken",
       "Alicante y alrededores",
@@ -35,10 +35,10 @@ export const home: HomeContent = {
     subtitle: "No es marketing. Son las palabras de quienes ya nos eligieron.",
     pillars: [
       {
-        icon: "zap",
-        title: "Respuesta rápida cuando urge",
+        icon: "calendar",
+        title: "Te confirmamos cuándo podemos ir",
         description:
-          "Cuando algo no puede esperar, lo sabemos. Priorizamos las urgencias y hacemos lo posible por llegar en el día o al siguiente.",
+          "Cuéntanos qué ocurre y dónde está la vivienda. Coordinamos la visita según la dirección y la agenda.",
       },
       {
         icon: "users",

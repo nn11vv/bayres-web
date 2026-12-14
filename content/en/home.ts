@@ -10,7 +10,7 @@ export const home: HomeContent = {
     ctaWhatsApp: "Chat on WhatsApp",
     ctaForm: "Request a quote",
     trustPills: [
-      "Urgent jobs prioritised",
+      "Homes and residents' associations",
       "Free quote, no obligation",
       "English-speaking team",
       "Alicante & surrounding areas",
@@ -35,10 +35,10 @@ export const home: HomeContent = {
     subtitle: "Not marketing. Just the words of people who already chose us.",
     pillars: [
       {
-        icon: "zap",
-        title: "Fast response when it's urgent",
+        icon: "calendar",
+        title: "We confirm when we can come",
         description:
-          "We know some jobs can't wait. Urgent jobs get priority, and we do what we can to get there the same day or the next.",
+          "Tell us what's happening and where the property is. We arrange the visit around the address and our schedule.",
       },
       {
         icon: "users",
