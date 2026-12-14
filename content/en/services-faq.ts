@@ -7,7 +7,7 @@ export const servicesFaq: ServiceFaqContent[] = [
       {
         question: "What materials do you work with?",
         answer:
-          "We work with PVC and aluminium blinds, the two most common materials in local homes. Each wears differently and we know what to check for in each case.",
+          "We repair aluminium and PVC blinds, the two most common materials in local homes. We install aluminium and, if you prefer, PVC. On wooden blinds we replace the cord or strap, the strap winder and the axle; we don't install new wooden blinds, but we can look at switching them for aluminium or PVC.",
       },
       {
         question: "Can I motorise a blind I already have installed?",

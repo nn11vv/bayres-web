@@ -1,8 +1,9 @@
 import type { ZoneDetailContent, ZoneSlug } from "@/lib/types";
 
 // Mismas cuatro tarjetas en las ocho zonas habituales (textos SEO 2026).
-// Regla de madera: se reparan (cuerda o cinta, recogedor y eje), no se
-// instalan nuevas; se puede valorar su sustitución por aluminio.
+// Madera: se trabaja sobre cuerda o cinta, recogedor y eje (no se repara la
+// persiana como tal) y no se instalan nuevas; se puede valorar cambiarla
+// por aluminio o PVC. Se instala aluminio, y PVC si el cliente lo pide.
 const SERVICES: ZoneDetailContent["servicesOffered"] = [
   {
     icon: "persianas",
@@ -12,9 +13,9 @@ const SERVICES: ZoneDetailContent["servicesOffered"] = [
   },
   {
     icon: "persianas",
-    title: "Instalación y cambio a aluminio",
+    title: "Instalación de aluminio y PVC",
     description:
-      "Instalamos persianas de aluminio. Si tienes una persiana de madera y quieres renovarla, podemos revisar la instalación y valorar su sustitución por una de aluminio.",
+      "Instalamos persianas de aluminio y, si lo prefieres, de PVC. Si tienes una persiana de madera y quieres renovarla, podemos revisar la instalación y valorar su sustitución por una de aluminio o de PVC.",
   },
   {
     icon: "mosquiteras",
@@ -63,7 +64,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Reparáis persianas de madera?",
         answer:
-          "Sí. Hacemos cambios de cuerda o cinta, recogedor y eje. No instalamos persianas nuevas de madera; podemos valorar cambiar una existente por una persiana de aluminio.",
+          "Sí. Hacemos cambios de cuerda o cinta, recogedor y eje. No instalamos persianas nuevas de madera; podemos valorar cambiar una existente por una persiana de aluminio o de PVC.",
       },
       {
         question: "¿Atendéis pisos y viviendas unifamiliares?",
@@ -114,7 +115,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Reparáis persianas de madera?",
         answer:
-          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio o de PVC.",
       },
       {
         question: "¿Cuánto tardáis en llegar?",
@@ -166,7 +167,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Reparáis persianas de madera?",
         answer:
-          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio o de PVC.",
       },
       {
         question: "¿Cuándo podéis atenderme en Playa de San Juan?",
@@ -208,7 +209,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Reparáis persianas de madera?",
         answer:
-          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio o de PVC.",
       },
       {
         question: "¿Atendéis Coveta Fumà y Fabraquer?",
@@ -261,7 +262,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Reparáis persianas de madera?",
         answer:
-          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio o de PVC.",
       },
       {
         question: "¿Cuándo podéis atender una avería?",
@@ -314,7 +315,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Reparáis persianas de madera antiguas?",
         answer:
-          "Sí. Hacemos reparaciones como cambios de cuerda o cinta, recogedor y eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
+          "Sí. Hacemos reparaciones como cambios de cuerda o cinta, recogedor y eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio o de PVC.",
       },
       {
         question: "¿Trabajáis con comunidades de vecinos?",
@@ -361,12 +362,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Instaláis persianas para viviendas en reforma?",
         answer:
-          "Sí. Instalamos persianas de aluminio. Revisamos las medidas y las características de cada hueco antes de proponer una solución.",
+          "Sí. Instalamos persianas de aluminio y, si lo prefieres, de PVC. Revisamos las medidas y las características de cada hueco antes de proponer una solución.",
       },
       {
         question: "¿Reparáis persianas de madera?",
         answer:
-          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio o de PVC.",
       },
       {
         question: "¿Cuándo podéis atenderme en Busot?",
@@ -492,7 +493,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
     summary: "Servicio bajo consulta para trabajos grandes.",
     intro:
-      "Altea tiene una arquitectura tradicional muy particular: casas con persianas de madera junto a instalaciones más modernas de aluminio. En las de madera hacemos reparaciones como el cambio de cuerdas, recogedores y ejes; no instalamos persianas de madera nuevas, y si hay que renovarlas recomendamos sustituirlas por aluminio.\n\nAltea queda fuera de nuestra zona habitual, así que atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional, cuéntanos el caso con detalle.",
+      "Altea tiene una arquitectura tradicional muy particular: casas con persianas de madera junto a instalaciones más modernas de aluminio. En las de madera hacemos reparaciones como el cambio de cuerdas, recogedores y ejes; no instalamos persianas de madera nuevas, y si hay que renovarlas recomendamos sustituirlas por aluminio o PVC.\n\nAltea queda fuera de nuestra zona habitual, así que atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional, cuéntanos el caso con detalle.",
     localContext: {
       title: "Lo que sabemos de Altea",
       points: [
@@ -504,7 +505,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         icon: "persianas",
         title: "Reparación de persianas",
-        description: "Reparación de persianas de madera y aluminio. Para renovar, instalamos aluminio.",
+        description: "Reparación de persianas de madera, aluminio y PVC. Para renovar, instalamos aluminio o PVC.",
       },
       {
         icon: "mosquiteras",
@@ -516,7 +517,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Trabajáis con persianas de madera en Altea?",
         answer:
-          "Sí. Realizamos reparaciones como el cambio de cuerdas, recogedores y ejes. No realizamos instalaciones nuevas de estas persianas. Si la persiana necesita renovarse, recomendamos sustituirla por una de aluminio.",
+          "Sí. Realizamos reparaciones como el cambio de cuerdas, recogedores y ejes. No realizamos instalaciones nuevas de estas persianas. Si la persiana necesita renovarse, recomendamos sustituirla por una de aluminio o de PVC.",
       },
       {
         question: "¿Vais a Altea para trabajos pequeños?",
@@ -562,7 +563,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Reparáis persianas de madera?",
         answer:
-          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio.",
+          "Sí. Podemos cambiar la cuerda o cinta, el recogedor y el eje. No instalamos persianas nuevas de madera; podemos valorar sustituir una existente por una persiana de aluminio o de PVC.",
       },
       {
         question: "¿Cuándo podéis atenderme en Villajoyosa?",

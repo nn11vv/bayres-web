@@ -1,8 +1,9 @@
 import type { ZoneDetailContent, ZoneSlug } from "@/lib/types";
 
 // Same four cards on the eight regular-area pages (2026 SEO copy).
-// Wooden blinds: repaired (cord or strap, strap winder and axle), never
-// newly installed; replacing them with aluminium can be assessed.
+// Wooden blinds: work on the cord or strap, strap winder and axle (not the
+// blind itself), never newly installed; switching to aluminium or PVC can
+// be assessed. Aluminium is installed, and PVC on request.
 const SERVICES: ZoneDetailContent["servicesOffered"] = [
   {
     icon: "persianas",
@@ -12,9 +13,9 @@ const SERVICES: ZoneDetailContent["servicesOffered"] = [
   },
   {
     icon: "persianas",
-    title: "Installation and switching to aluminium",
+    title: "Aluminium and PVC installation",
     description:
-      "We install aluminium blinds. If you have a wooden blind and want to replace it, we can check the installation and look at switching it for an aluminium one.",
+      "We install aluminium blinds and, if you prefer, PVC ones. If you have a wooden blind and want to replace it, we can check the installation and look at switching it for an aluminium or PVC one.",
   },
   {
     icon: "mosquiteras",
@@ -31,7 +32,7 @@ const SERVICES: ZoneDetailContent["servicesOffered"] = [
 ];
 
 const WOOD_ANSWER =
-  "Yes. We can replace the cord or strap, the strap winder and the axle. We don't install new wooden blinds, but we can look at replacing an existing one with an aluminium blind.";
+  "Yes. We can replace the cord or strap, the strap winder and the axle. We don't install new wooden blinds, but we can look at replacing an existing one with an aluminium or PVC blind.";
 
 export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
   "san-vicente-del-raspeig": {
@@ -66,7 +67,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "Do you repair wooden blinds?",
         answer:
-          "Yes. We replace cords or straps, strap winders and axles. We don't install new wooden blinds, but we can look at swapping an existing one for an aluminium blind.",
+          "Yes. We replace cords or straps, strap winders and axles. We don't install new wooden blinds, but we can look at swapping an existing one for an aluminium or PVC blind.",
       },
       {
         question: "Do you work in both flats and detached houses?",
@@ -313,7 +314,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "Do you repair old wooden blinds?",
         answer:
-          "Yes. We do repairs such as replacing the cord or strap, the strap winder and the axle. We don't install new wooden blinds, but we can look at replacing an existing one with an aluminium blind.",
+          "Yes. We do repairs such as replacing the cord or strap, the strap winder and the axle. We don't install new wooden blinds, but we can look at replacing an existing one with an aluminium or PVC blind.",
       },
       {
         question: "Do you work with residents' communities?",
@@ -360,7 +361,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "Do you install blinds in homes being renovated?",
         answer:
-          "Yes. We install aluminium blinds. We check the measurements and features of each opening before suggesting a solution.",
+          "Yes. We install aluminium blinds and, if you prefer, PVC ones. We check the measurements and features of each opening before suggesting a solution.",
       },
       {
         question: "Do you repair wooden blinds?",
@@ -490,7 +491,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     },
     summary: "Service on request for larger jobs.",
     intro:
-      "Altea has a very particular traditional architecture: houses with wooden blinds alongside more modern aluminium installations. On wooden blinds we carry out repairs such as replacing cords, strap winders and spindles; we don't install new wooden blinds, and if they need replacing we recommend swapping them for aluminium.\n\nAltea is outside our usual working area, so we take on enquiries on request, prioritising full installations or renovation projects over small one-off repairs. If you've got a traditionally built property, send us the details.",
+      "Altea has a very particular traditional architecture: houses with wooden blinds alongside more modern aluminium installations. On wooden blinds we carry out repairs such as replacing cords, strap winders and spindles; we don't install new wooden blinds, and if they need replacing we recommend swapping them for aluminium or PVC.\n\nAltea is outside our usual working area, so we take on enquiries on request, prioritising full installations or renovation projects over small one-off repairs. If you've got a traditionally built property, send us the details.",
     localContext: {
       title: "What we know about Altea",
       points: [
@@ -502,7 +503,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         icon: "persianas",
         title: "Blind repair",
-        description: "Repairs on wooden and aluminium blinds. For replacements, we fit aluminium.",
+        description: "Repairs on wooden, aluminium and PVC blinds. For replacements, we fit aluminium or PVC.",
       },
       {
         icon: "mosquiteras",
@@ -514,7 +515,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "Do you work with wooden blinds in Altea?",
         answer:
-          "Yes. We carry out repairs such as replacing cords, strap winders and spindles. We don't install new wooden blinds. If the blind needs replacing, we recommend swapping it for an aluminium one.",
+          "Yes. We carry out repairs such as replacing cords, strap winders and spindles. We don't install new wooden blinds. If the blind needs replacing, we recommend swapping it for an aluminium or PVC one.",
       },
       {
         question: "Do you take on small jobs in Altea?",

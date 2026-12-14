@@ -7,7 +7,7 @@ export const servicesFaq: ServiceFaqContent[] = [
       {
         question: "¿Con qué materiales trabajan?",
         answer:
-          "Trabajamos con persianas de PVC y aluminio, los dos materiales más habituales en viviendas de la zona. Cada uno tiene su desgaste típico y sabemos qué buscar en cada caso.",
+          "Reparamos persianas de aluminio y de PVC, los dos materiales más habituales en viviendas de la zona. Instalamos aluminio y, si lo prefieres, PVC. En las de madera hacemos trabajos como el cambio de cuerda o cinta, recogedor y eje; no instalamos persianas nuevas de madera, pero podemos valorar cambiarlas por aluminio o PVC.",
       },
       {
         question: "¿Puedo motorizar una persiana que ya tengo instalada?",
