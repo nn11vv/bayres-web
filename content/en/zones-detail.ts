@@ -61,11 +61,10 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Regular service in the area",
     },
     intro:
-      "San Juan de Alicante is its own municipality, next to Playa San Juan. We cover it regularly, both private homes and residents' communities.\n\nNot to be confused with Playa de San Juan: San Juan de Alicante (Sant Joan d'Alacant) is a separate municipality, and Playa de San Juan has its own page.\n\nIf you need repairs, installation or made-to-measure fly screens in San Juan de Alicante, get in touch and we'll arrange a visit.",
+      "We work in San Juan de Alicante regularly, in both private homes and residents' communities. We're just a few minutes from our base in Mutxamel, so we can usually arrange a visit quickly.\n\nWe repair stuck blinds, broken straps and mechanisms; we install new blinds and made-to-measure fly screens, and we motorise the ones you'd rather not raise and lower by hand.\n\nTell us what you need and we'll arrange a visit.",
     localContext: {
       title: "What we know about San Juan de Alicante",
       points: [
-        "Its own municipality, next to Playa San Juan.",
         "Regular service area.",
         "We work on private homes and residents' communities alike.",
       ],
@@ -112,13 +111,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Regular service area",
     },
     intro:
-      "Playa San Juan is one of the areas we work in most: tall blocks of flats, sea views, and a salty breeze that doesn't do blinds any favours. The mechanism seizing up or the strap wearing out before its time is, by far, the most common issue we come across here.\n\nWe work in this area regularly, in both private flats and the residents' associations that run the tall buildings so typical of Playa San Juan. Most blinds here are aluminium, built to handle the coastal weather, but even aluminium struggles after years of salt exposure if the mechanism isn't looked after.\n\nPlaya San Juan also has a large community of foreign residents — British, Nordic, German — so in this particular area we use English almost as often as Spanish. From our base in Mutxamel we're there in 15-20 minutes, so when something's urgent in Playa San Juan we can usually sort it out quickly.\n\nBeyond repairs, we install a fair number of new fly screens here too — flats with sea views tend to want their windows open without letting insects in — and we motorise blinds for residents who'd rather not raise and lower them by hand several times a day.\n\nNot to be confused with San Juan de Alicante (Sant Joan d'Alacant), which is a separate municipality with its own page.",
+      "Playa San Juan is one of the areas we work in most: tall blocks of flats, sea views, and a salty breeze that doesn't do blinds any favours. The mechanism seizing up or the strap wearing out before its time is, by far, the most common issue we come across here.\n\nWe work in private flats and with the residents' associations of the tall buildings so typical of the area. Most blinds here are aluminium, built to handle the coastal weather, but even aluminium struggles over the years if the mechanism isn't looked after.\n\nFrom our base in Mutxamel we're there in 15-20 minutes, so when something's urgent we can usually sort it out quickly.\n\nBeyond repairs, we install a fair number of new fly screens, because flats with sea views tend to want their windows open without letting insects in, and we motorise blinds for residents who'd rather not raise and lower them by hand several times a day.",
     localContext: {
       title: "What we know about Playa San Juan",
       points: [
         "The sea breeze wears out straps and mechanisms faster: it's the issue we see most in the area.",
         "Lots of tall blocks with aluminium blinds: we're used to working with residents' associations.",
-        "A good share of our customers here are foreign residents: English-speaking service, no problem.",
         "We're there in 15-20 minutes from our base in Mutxamel.",
       ],
     },
@@ -158,7 +156,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "Is there an English-speaking service in Playa San Juan?",
         answer:
-          "Yes, no problem at all. A good share of our customers in the area are foreign residents and we're happy to help in English.",
+          "Yes, we work in both Spanish and English.",
       },
     ],
     cta: {
@@ -176,13 +174,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Regular service area",
     },
     intro:
-      "El Campello mixes long-time residents with holiday homes that fill up mostly in season, so we see a bit of everything here: large detached houses with big blinds, and flats near the sea where fly screens are the most requested job, thanks to how close everything is to the beach and green spaces.\n\nWe're only 10 minutes from El Campello from our base in Mutxamel, which makes it one of the areas we can reach fastest when something urgent comes up. Many of the detached houses in the town have oversized blinds, and that's where motorisation makes a real difference — raising a two-metre blind by hand is a different story to pressing a button.\n\nThere's also a sizeable community of retired British residents in El Campello, and we speak English with them regularly. If you've got a holiday home and only use it part of the year, we understand a problem often turns up right when you arrive — so tell us your dates and we'll do what we can to prioritise that visit.\n\nIn El Campello we do a bit of everything: repairing blinds with years of wear, fitting new fly screens for summer nights, and motorising blinds for anyone tired of fighting with cords.",
+      "El Campello mixes long-time residents with holiday homes that fill up mostly in season, so we see a bit of everything here: large detached houses with big blinds, and flats near the sea where fly screens are the most requested job, thanks to how close everything is to the beach and green spaces.\n\nWe're only 10 minutes from El Campello from our base in Mutxamel, which makes it one of the areas we can reach fastest when something urgent comes up. Many of the detached houses in the town have oversized blinds, and that's where motorisation makes a real difference — raising a two-metre blind by hand is a different story to pressing a button.\n\nIf you've got a holiday home and only use it part of the year, we understand a problem often turns up right when you arrive — so tell us your dates and we'll do what we can to prioritise that visit.\n\nIn El Campello we do a bit of everything: repairing blinds with years of wear, fitting new fly screens for summer nights, and motorising blinds for anyone tired of fighting with cords.",
     localContext: {
       title: "What we know about El Campello",
       points: [
         "High demand for fly screens thanks to the proximity to the sea and green spaces.",
         "Detached houses with large blinds — motorisation makes a noticeable difference here.",
-        "A sizeable community of retired British residents: English-speaking service as standard.",
         "We're there in 10 minutes from Mutxamel — one of our fastest response areas.",
       ],
     },
@@ -221,7 +218,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "Is there an English-speaking service in El Campello?",
         answer:
-          "Yes. There's a sizeable community of retired British residents in the area and we deal with English calls and visits regularly.",
+          "Yes, we work in both Spanish and English.",
       },
     ],
     cta: {
@@ -476,13 +473,13 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "On request",
     },
     intro:
-      "Jávea sits outside our usual working area, on the northern coast of the province, but we take on enquiries for larger jobs. It's an area with plenty of British residents and a fairly premium market, where higher-end blinds and fly screens tend to be the norm.\n\nWe don't travel to Jávea for a small one-off repair — the trip doesn't make sense for that — but we do for full installations or multi-property projects. If your enquiry fits that description, message us with the details and we'll see if we can arrange a visit.",
+      "Jávea sits outside our usual working area, on the northern coast of the province, but we take on enquiries for larger jobs: full installations of blinds and fly screens, or multi-property projects.\n\nIf your enquiry fits that description, message us with what you need (how many windows, what type of blind, whether it's a home or a residents' community) and we'll work out how to arrange a visit. For small one-off repairs, the trip usually isn't worth it.",
     localContext: {
-      title: "What we know about Jávea",
+      title: "How we work in Jávea",
       points: [
-        "A premium market: higher-end blinds and fly screens.",
-        "Plenty of British residents, English communication as standard.",
-        "Service on request, better suited to larger projects than one-off repairs.",
+        "Service on request: we assess each case before committing to a visit.",
+        "Geared to larger projects: full installations or several properties.",
+        "Blinds, fly screens and motorisation: made-to-measure installation and replacement.",
       ],
     },
     servicesOffered: [
@@ -505,7 +502,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
       {
         question: "Is there an English-speaking service in Jávea?",
-        answer: "Yes, no problem. It's an area with plenty of British residents.",
+        answer: "Yes, we work in both Spanish and English.",
       },
     ],
     cta: {
@@ -523,12 +520,11 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "On request",
     },
     intro:
-      "Altea has a large international community and a very particular traditional architecture: houses with wooden blinds alongside more modern aluminium installations. On wooden blinds we carry out repairs such as replacing cords, strap winders and spindles; we don't install new wooden blinds, and if they need replacing we recommend swapping them for aluminium.\n\nAs with other extended areas, in Altea we take on enquiries on request, prioritising full installations or renovation projects over small one-off repairs. If you've got a traditionally built property, send us the details.",
+      "Altea has a very particular traditional architecture: houses with wooden blinds alongside more modern aluminium installations. On wooden blinds we carry out repairs such as replacing cords, strap winders and spindles; we don't install new wooden blinds, and if they need replacing we recommend swapping them for aluminium.\n\nAs with other extended areas, in Altea we take on enquiries on request, prioritising full installations or renovation projects over small one-off repairs. If you've got a traditionally built property, send us the details.",
     localContext: {
       title: "What we know about Altea",
       points: [
         "Traditional architecture with a mix of wooden and aluminium blinds.",
-        "A large international resident community.",
         "Service on request, prioritising installation or renovation projects.",
       ],
     },

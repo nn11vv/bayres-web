@@ -61,11 +61,10 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "San Juan de Alicante es un municipio propio, junto a Playa San Juan. Atendemos aquí de forma habitual, tanto viviendas como comunidades de vecinos.\n\nNo hay que confundirlo con Playa de San Juan: San Juan de Alicante (Sant Joan d'Alacant) es un municipio aparte, y Playa de San Juan tiene su propia página.\n\nSi necesitas reparación, instalación o mosquiteras a medida en San Juan de Alicante, contáctanos y coordinamos una visita.",
+      "Trabajamos en San Juan de Alicante de forma habitual, tanto en viviendas particulares como en comunidades de vecinos. Estamos a pocos minutos desde nuestra base en Mutxamel, así que solemos poder organizar la visita con rapidez.\n\nReparamos persianas atascadas, cintas rotas y mecanismos; instalamos persianas nuevas y mosquiteras a medida, y motorizamos las que ya no quieres subir y bajar a mano.\n\nCuéntanos qué necesitas y coordinamos una visita.",
     localContext: {
       title: "Lo que sabemos de San Juan de Alicante",
       points: [
-        "Municipio propio, junto a Playa San Juan.",
         "Zona de servicio habitual.",
         "Atendemos tanto viviendas particulares como comunidades de vecinos.",
       ],
@@ -112,13 +111,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "Playa San Juan es una de las zonas donde más trabajamos: bloques de pisos altos, mucha vista al mar y una brisa marina que no perdona a las persianas. Es habitual que la sal del aire termine gripando el mecanismo o desgastando la cinta antes de tiempo, y ese es justamente el problema que más nos encontramos cuando vamos a Playa San Juan.\n\nTrabajamos aquí de forma habitual, tanto en viviendas particulares como en comunidades de vecinos de los edificios altos que caracterizan la zona. La mayoría son persianas de aluminio, pensadas para aguantar el clima costero, pero incluso el aluminio sufre con los años si el mecanismo no se cuida.\n\nPlaya San Juan también tiene una comunidad grande de residentes extranjeros —ingleses, nórdicos, alemanes— y por eso en esta zona en particular la atención en inglés se usa casi tanto como en español. Desde nuestra base en Mutxamel llegamos en 15-20 minutos, así que cuando algo urge en Playa San Juan, normalmente podemos organizarnos rápido.\n\nAdemás de reparación, en Playa San Juan instalamos bastantes mosquiteras nuevas —los pisos con vistas al mar suelen querer tener las ventanas abiertas sin bichos— y motorizamos persianas para vecinos que ya no quieren subir y bajar a mano varias veces al día.\n\nNo hay que confundirla con San Juan de Alicante (Sant Joan d'Alacant), que es un municipio aparte y tiene su propia página.",
+      "Playa San Juan es una de las zonas donde más trabajamos: bloques de pisos altos, mucha vista al mar y una brisa marina que no perdona a las persianas. Es habitual que la sal del aire termine gripando el mecanismo o desgastando la cinta antes de tiempo, y ese es justamente el problema que más nos encontramos aquí.\n\nTrabajamos en viviendas particulares y en comunidades de vecinos de los edificios altos que caracterizan la zona. La mayoría son persianas de aluminio, pensadas para aguantar el clima costero, pero incluso el aluminio sufre con los años si el mecanismo no se cuida.\n\nDesde nuestra base en Mutxamel llegamos en 15-20 minutos, así que cuando algo urge normalmente podemos organizarnos rápido.\n\nAdemás de reparación, instalamos bastantes mosquiteras nuevas, porque los pisos con vistas al mar suelen querer tener las ventanas abiertas sin bichos, y motorizamos persianas para vecinos que ya no quieren subir y bajar a mano varias veces al día.",
     localContext: {
       title: "Lo que sabemos de Playa San Juan",
       points: [
         "La brisa marina desgasta antes las cintas y mecanismos: es el problema que más vemos en la zona.",
         "Muchos bloques altos con persianas de aluminio: tenemos experiencia trabajando con comunidades de vecinos.",
-        "Buena parte de nuestros clientes en Playa San Juan son extranjeros: atendemos en inglés sin problema.",
         "Llegamos en 15-20 minutos desde nuestra base en Mutxamel.",
       ],
     },
@@ -161,7 +159,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Atendéis en inglés en Playa San Juan?",
         answer:
-          "Sí, sin problema. Buena parte de nuestros clientes en la zona son residentes extranjeros y atendemos en inglés sin problema.",
+          "Sí, atendemos en español e inglés.",
       },
     ],
     cta: {
@@ -179,13 +177,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "El Campello mezcla vivienda de toda la vida con segundas residencias que se llenan sobre todo en temporada. Eso hace que en la zona nos encontremos de todo: desde chalets con persianas grandes hasta pisos junto al mar donde lo que más se pide son mosquiteras, por la cercanía a zonas verdes y la playa.\n\nEstamos a solo 10 minutos de El Campello desde nuestra base en Mutxamel, así que es una de las zonas donde más rápido podemos llegar cuando hay una urgencia. Muchas viviendas unifamiliares del municipio tienen persianas de gran tamaño, y ahí la motorización suele ser una mejora que se nota mucho —no es lo mismo subir a mano una persiana de dos metros que apretar un botón.\n\nTambién hay una comunidad importante de jubilados ingleses residentes en El Campello, y con ellos hablamos en inglés de forma habitual. Si tienes una vivienda de temporada y solo la usas parte del año, entendemos que a veces se descubre un problema justo cuando llegas de vacaciones: por eso intentamos priorizar esas visitas cuando nos explicas la situación.\n\nEn El Campello hacemos de todo un poco: reparación de persianas con años de uso, instalación de mosquiteras nuevas para las noches de verano, y motorización para quien ya no quiere pelear con cintas.",
+      "El Campello mezcla vivienda de toda la vida con segundas residencias que se llenan sobre todo en temporada. Eso hace que en la zona nos encontremos de todo: desde chalets con persianas grandes hasta pisos junto al mar donde lo que más se pide son mosquiteras, por la cercanía a zonas verdes y la playa.\n\nEstamos a solo 10 minutos de El Campello desde nuestra base en Mutxamel, así que es una de las zonas donde más rápido podemos llegar cuando hay una urgencia. Muchas viviendas unifamiliares del municipio tienen persianas de gran tamaño, y ahí la motorización suele ser una mejora que se nota mucho —no es lo mismo subir a mano una persiana de dos metros que apretar un botón.\n\nSi tienes una vivienda de temporada y solo la usas parte del año, entendemos que a veces se descubre un problema justo cuando llegas de vacaciones: por eso intentamos priorizar esas visitas cuando nos explicas la situación.\n\nEn El Campello hacemos de todo un poco: reparación de persianas con años de uso, instalación de mosquiteras nuevas para las noches de verano, y motorización para quien ya no quiere pelear con cintas.",
     localContext: {
       title: "Lo que sabemos de El Campello",
       points: [
         "Mucha demanda de mosquiteras por la cercanía al mar y las zonas verdes del municipio.",
         "Viviendas unifamiliares con persianas grandes: la motorización se nota especialmente aquí.",
-        "Comunidad grande de residentes ingleses jubilados: atendemos en inglés sin problema.",
         "Llegamos en 10 minutos desde Mutxamel, una de las zonas más rápidas para nosotros.",
       ],
     },
@@ -228,7 +225,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "¿Habláis inglés en El Campello?",
         answer:
-          "Sí, hay una comunidad grande de residentes ingleses en la zona y atendemos en inglés habitualmente.",
+          "Sí, atendemos en español e inglés.",
       },
     ],
     cta: {
@@ -489,13 +486,13 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Bajo consulta",
     },
     intro:
-      "Jávea queda fuera de nuestra zona de trabajo habitual, en la costa norte de la provincia, pero atendemos consultas para trabajos de cierto tamaño. Es una zona con mucho residente británico y un mercado bastante premium, donde suelen buscar persianas y mosquiteras de gama alta.\n\nNo vamos a Jávea para una reparación puntual pequeña —el desplazamiento no lo justifica— pero sí para instalaciones completas o proyectos de varias viviendas. Si tu consulta es de ese tipo, escríbenos contando qué necesitas y evaluamos si podemos coordinar una visita.",
+      "Jávea queda fuera de nuestra zona de trabajo habitual, en la costa norte de la provincia, pero atendemos consultas para trabajos de cierto tamaño: instalaciones completas de persianas y mosquiteras o proyectos de varias viviendas.\n\nSi tu consulta es de ese tipo, escríbenos contándonos qué necesitas (cuántas ventanas, qué tipo de persiana, si es vivienda o comunidad) y evaluamos cómo coordinar una visita. Para reparaciones puntuales pequeñas, el desplazamiento no suele compensar.",
     localContext: {
-      title: "Lo que sabemos de Jávea",
+      title: "Cómo trabajamos en Jávea",
       points: [
-        "Zona con mercado premium: persianas y mosquiteras de gama alta.",
-        "Mucho residente británico, comunicación en inglés habitual.",
-        "Servicio bajo consulta, mejor para proyectos grandes que reparaciones puntuales.",
+        "Servicio bajo consulta: valoramos cada caso antes de comprometer una visita.",
+        "Pensado para proyectos grandes: instalaciones completas o varias viviendas.",
+        "Persianas, mosquiteras y motorización: instalación y sustitución a medida.",
       ],
     },
     servicesOffered: [
@@ -518,7 +515,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       },
       {
         question: "¿Habláis inglés en Jávea?",
-        answer: "Sí, sin problema. Es una zona con mucho residente británico.",
+        answer: "Sí, atendemos en español e inglés.",
       },
     ],
     cta: {
@@ -536,12 +533,11 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Bajo consulta",
     },
     intro:
-      "Altea es una zona con mucho residente internacional y arquitectura tradicional muy particular: casas con persianas de madera junto a instalaciones más modernas de aluminio. En las de madera hacemos reparaciones como el cambio de cuerdas, recogedores y ejes; no instalamos persianas de madera nuevas, y si hay que renovarlas recomendamos sustituirlas por aluminio.\n\nComo con otras zonas ampliadas, en Altea atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional, cuéntanos el caso con detalle.",
+      "Altea tiene una arquitectura tradicional muy particular: casas con persianas de madera junto a instalaciones más modernas de aluminio. En las de madera hacemos reparaciones como el cambio de cuerdas, recogedores y ejes; no instalamos persianas de madera nuevas, y si hay que renovarlas recomendamos sustituirlas por aluminio.\n\nComo con otras zonas ampliadas, en Altea atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional, cuéntanos el caso con detalle.",
     localContext: {
       title: "Lo que sabemos de Altea",
       points: [
         "Arquitectura tradicional con persianas de madera y aluminio combinadas.",
-        "Zona con mucho residente internacional.",
         "Servicio bajo consulta, priorizando proyectos de instalación o reforma.",
       ],
     },
