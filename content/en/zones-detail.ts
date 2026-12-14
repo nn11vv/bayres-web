@@ -97,13 +97,13 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       title: "Blind Repair in San Juan de Alicante",
       badge: "Regular service in San Juan de Alicante",
     },
-    summary: "Repairs, aluminium, fly screens and motorisation for homes and residents' associations.",
+    summary: "Repairs, aluminium, fly screens and motorisation for homes and residents' communities.",
     intro:
-      "Persianas Bayres works regularly in San Juan de Alicante (Sant Joan d’Alacant), both in private homes and for residents' associations. We repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds.\n\nBefore recommending a repair or a replacement, we check the condition of the blind and explain the options. If several homes need something similar, we can look at the building's work as a whole.",
+      "Persianas Bayres works regularly in San Juan de Alicante (Sant Joan d’Alacant), both in private homes and for residents' communities. We repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds.\n\nBefore recommending a repair or a replacement, we check the condition of the blind and explain the options. If several homes need something similar, we can look at the building's work as a whole.",
     localContext: {
       title: "What you should know about San Juan de Alicante",
       points: [
-        "We work in private homes and for residents' associations.",
+        "We work in private homes and for residents' communities.",
         "Visits are arranged around the address and the team's availability.",
       ],
     },
@@ -124,7 +124,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
           "It depends on the address, the traffic and our availability. Tell us the area and what work you need so we can confirm when we can come.",
       },
       {
-        question: "Do you work with residents' associations?",
+        question: "Do you work with residents' communities?",
         answer:
           "Yes. We can check several blinds in the same building and quote for the work together.",
       },
@@ -132,7 +132,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     cta: {
       title: "Need a blind repaired in San Juan de Alicante?",
       subtitle:
-        "Tell us what's happening and whether it's a private home or a residents' association. We'll look at your enquiry and let you know the next steps.",
+        "Tell us what's happening and whether it's a private home or a residents' community. We'll look at your enquiry and let you know the next steps.",
     },
   },
 
@@ -148,13 +148,13 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       title: "Blind Repair in Playa de San Juan",
       badge: "Service in Playa de San Juan",
     },
-    summary: "Repairs and mechanism checks for flats and residents' associations by the sea.",
+    summary: "Repairs and mechanism checks for flats and residents' communities by the sea.",
     intro:
-      "In Playa de San Juan we work in flats and for residents' associations, including multi-storey buildings. We repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds.\n\nThe sea air can affect the condition of the mechanisms over time. We check each blind before recommending a repair or a replacement, and arrange the visit around the address and our availability.",
+      "In Playa de San Juan we work in flats and for residents' communities, including multi-storey buildings. We repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds.\n\nThe sea air can affect the condition of the mechanisms over time. We check each blind before recommending a repair or a replacement, and arrange the visit around the address and our availability.",
     localContext: {
       title: "What you should know about Playa de San Juan",
       points: [
-        "We work in private homes and for residents' associations.",
+        "We work in private homes and for residents' communities.",
         "On blinds exposed to the coastal air, we check the straps and mechanisms before suggesting a solution.",
       ],
     },
@@ -286,20 +286,20 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     seo: {
       title: "Blind Repair in Alicante",
       description:
-        "Blind repair in Alicante. Aluminium blind installation, made-to-measure fly screens and motorisation for homes and residents' associations.",
+        "Blind repair in Alicante. Aluminium blind installation, made-to-measure fly screens and motorisation for homes and residents' communities.",
     },
     hero: {
       title: "Blind Repair in Alicante",
       badge: "Service in Alicante city",
     },
-    summary: "Repairs, aluminium, fly screens and motorisation for flats and residents' associations.",
+    summary: "Repairs, aluminium, fly screens and motorisation for flats and residents' communities.",
     intro:
-      "In Alicante city we work in private flats and for residents' associations. With such a mix of buildings we come across many types of blind, so we check each installation before suggesting a repair or a replacement.\n\nWe repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds. We cover the city from our base in Mutxamel, including neighbourhoods such as Villafranqueza, La Albufereta and Cabo de las Huertas. Visits are arranged around the address and our availability.",
+      "In Alicante city we work in private flats and for residents' communities. With such a mix of buildings we come across many types of blind, so we check each installation before suggesting a repair or a replacement.\n\nWe repair blinds, install aluminium blinds, fit made-to-measure fly screens and motorise existing blinds. We cover the city from our base in Mutxamel, including neighbourhoods such as Villafranqueza, La Albufereta and Cabo de las Huertas. Visits are arranged around the address and our availability.",
     localContext: {
       title: "What you should know about Alicante",
       points: [
-        "We work in private homes and for residents' associations.",
-        "For residents' associations, we can check several blinds in the building and quote for the work as a whole.",
+        "We work in private homes and for residents' communities.",
+        "For residents' communities, we can check several blinds in the building and quote for the work as a whole.",
         "Work on upper floors is planned around access and safety conditions.",
       ],
     },
@@ -316,7 +316,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
           "Yes. We do repairs such as replacing the cord or strap, the strap winder and the axle. We don't install new wooden blinds, but we can look at replacing an existing one with an aluminium blind.",
       },
       {
-        question: "Do you work with residents' associations?",
+        question: "Do you work with residents' communities?",
         answer:
           "Yes. We can check several blinds in the same building and quote for the work together.",
       },

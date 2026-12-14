@@ -10,7 +10,7 @@ export const home: HomeContent = {
     ctaWhatsApp: "Chat on WhatsApp",
     ctaForm: "Request a quote",
     trustPills: [
-      "Homes and residents' associations",
+      "Homes and residents' communities",
       "Free quote, no obligation",
       "English-speaking team",
       "Alicante & surrounding areas",
