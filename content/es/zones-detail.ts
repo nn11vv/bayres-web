@@ -38,11 +38,11 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "¿Trabajan en San Vicente del Raspeig?",
+        question: "¿Trabajáis en San Vicente del Raspeig?",
         answer: "Sí, es una de nuestras zonas habituales.",
       },
       {
-        question: "¿Atienden en inglés en San Vicente del Raspeig?",
+        question: "¿Atendéis en inglés en San Vicente del Raspeig?",
         answer: "Sí, sin problema.",
       },
     ],
@@ -89,11 +89,11 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "¿Trabajan en San Juan de Alicante?",
+        question: "¿Trabajáis en San Juan de Alicante?",
         answer: "Sí, es una de nuestras zonas habituales.",
       },
       {
-        question: "¿Atienden en inglés en San Juan de Alicante?",
+        question: "¿Atendéis en inglés en San Juan de Alicante?",
         answer: "Sí, sin problema.",
       },
     ],
@@ -144,22 +144,22 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "¿Trabajan en comunidades de vecinos de Playa San Juan?",
+        question: "¿Trabajáis en comunidades de vecinos de Playa San Juan?",
         answer:
           "Sí. Atendemos tanto viviendas particulares como comunidades de los bloques altos de la zona. Cuando varios vecinos necesitan lo mismo, presupuestamos por bloque y ajustamos el precio.",
       },
       {
-        question: "¿Cuánto tardan en llegar a Playa San Juan si es urgente?",
+        question: "¿Cuánto tardáis en llegar a Playa San Juan si es urgente?",
         answer:
           "Playa San Juan está a 15-20 minutos de nuestra base en Mutxamel. Si llamas por la mañana, hacemos lo posible por llegar el mismo día o al siguiente.",
       },
       {
-        question: "¿Reparan persianas dañadas por la brisa marina?",
+        question: "¿Reparáis persianas dañadas por la brisa marina?",
         answer:
           "Es el trabajo que más hacemos en la zona. Cambiamos cintas oxidadas, mecanismos gripados por la sal y lamas dobladas. Trabajamos con PVC y aluminio, todas las medidas.",
       },
       {
-        question: "¿Atienden en inglés en Playa San Juan?",
+        question: "¿Atendéis en inglés en Playa San Juan?",
         answer:
           "Sí, sin problema. Buena parte de nuestros clientes en la zona son residentes extranjeros y atendemos en inglés sin problema.",
       },
@@ -211,22 +211,22 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "¿Cuánto tardan en llegar a El Campello?",
+        question: "¿Cuánto tardáis en llegar a El Campello?",
         answer:
           "El Campello está a solo 10 minutos de nuestra base en Mutxamel, así que suele ser una de las zonas donde respondemos más rápido.",
       },
       {
-        question: "¿Instalan mosquiteras en viviendas de temporada?",
+        question: "¿Instaláis mosquiteras en viviendas de temporada?",
         answer:
           "Sí. Si solo usas la vivienda parte del año, cuéntanos las fechas y hacemos lo posible por coordinar la visita cuando estés.",
       },
       {
-        question: "¿Motorizan persianas grandes de chalet?",
+        question: "¿Motorizáis persianas grandes de chalet?",
         answer:
           "Sí, es uno de los trabajos que más hacemos en El Campello. Las persianas de gran tamaño se notan mucho al motorizarlas.",
       },
       {
-        question: "¿Hablan inglés en El Campello?",
+        question: "¿Habláis inglés en El Campello?",
         answer:
           "Sí, hay una comunidad grande de residentes ingleses en la zona y atendemos en inglés habitualmente.",
       },
@@ -282,17 +282,17 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
           "Sí, es donde tenemos nuestra base desde 2023, cuando Julián se instaló en Alicante con más de 30 años de oficio desde Buenos Aires.",
       },
       {
-        question: "¿Atienden urgencias el mismo día en Mutxamel?",
+        question: "¿Atendéis urgencias el mismo día en Mutxamel?",
         answer:
           "Al no tener desplazamiento, en Mutxamel suele ser donde más rápido podemos organizarnos cuando algo urge.",
       },
       {
-        question: "¿Reparan persianas de PVC antiguas?",
+        question: "¿Reparáis persianas de PVC antiguas?",
         answer:
           "Sí, es uno de los trabajos más habituales en el pueblo: cintas, ejes y mecanismos de las persianas clásicas de PVC.",
       },
       {
-        question: "¿Hacen presupuesto sin compromiso en Mutxamel?",
+        question: "¿Hacéis presupuesto sin compromiso en Mutxamel?",
         answer: "Sí, siempre. Te explicamos qué hace falta y cuánto cuesta antes de empezar nada.",
       },
     ],
@@ -405,17 +405,17 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "¿Instalan persianas nuevas en viviendas en construcción en Busot?",
+        question: "¿Instaláis persianas nuevas en viviendas en construcción en Busot?",
         answer:
           "Sí, es uno de los trabajos que más hacemos en la zona. Te explicamos las opciones de PVC y aluminio antes de decidir.",
       },
       {
-        question: "¿Trabajan con persianas de gran tamaño?",
+        question: "¿Trabajáis con persianas de gran tamaño?",
         answer:
           "Sí, es habitual en los chalets de Busot. Ahí la motorización suele notarse mucho más que en una persiana estándar.",
       },
       {
-        question: "¿Cuánto tardan en llegar a Busot?",
+        question: "¿Cuánto tardáis en llegar a Busot?",
         answer: "Unos 15 minutos desde nuestra base en Mutxamel.",
       },
     ],
@@ -466,11 +466,11 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
         answer: "Sí, bajo consulta: cuéntanos el caso y te decimos si podemos coordinarlo.",
       },
       {
-        question: "¿Atienden comunidades de propietarios con varios apartamentos?",
+        question: "¿Atendéis comunidades de propietarios con varios apartamentos?",
         answer: "Sí. Cuéntanos cuántas unidades necesitan revisión y vemos cómo coordinar la visita.",
       },
       {
-        question: "¿Hablan inglés en Benidorm?",
+        question: "¿Habláis inglés en Benidorm?",
         answer: "Sí, sin problema.",
       },
     ],
@@ -512,12 +512,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "¿Trabajan en Jávea?",
+        question: "¿Trabajáis en Jávea?",
         answer:
           "Bajo consulta, sobre todo para instalaciones completas o proyectos de varias viviendas. Para reparaciones puntuales pequeñas, el desplazamiento no siempre lo justifica.",
       },
       {
-        question: "¿Hablan inglés en Jávea?",
+        question: "¿Habláis inglés en Jávea?",
         answer: "Sí, sin problema. Es una zona con mucho residente británico.",
       },
     ],
@@ -564,7 +564,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
           "Sí. Realizamos reparaciones como el cambio de cuerdas, recogedores y ejes. No realizamos instalaciones nuevas de estas persianas. Si la persiana necesita renovarse, recomendamos sustituirla por una de aluminio.",
       },
       {
-        question: "¿Van a Altea para trabajos pequeños?",
+        question: "¿Vais a Altea para trabajos pequeños?",
         answer:
           "Priorizamos proyectos de instalación completa o reforma. Para casos puntuales, cuéntanos el detalle y vemos si podemos coordinar.",
       },
@@ -607,12 +607,12 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "¿Trabajan en viviendas históricas de Villajoyosa?",
+        question: "¿Trabajáis en viviendas históricas de Villajoyosa?",
         answer:
           "Sí. Las viviendas del casco antiguo suelen necesitar medidas a medida más que instalación estándar, y es algo que hacemos habitualmente.",
       },
       {
-        question: "¿Atienden Villajoyosa de forma habitual?",
+        question: "¿Atendéis Villajoyosa de forma habitual?",
         answer:
           "Sí, es una de nuestras zonas de trabajo regular, no solo bajo consulta puntual.",
       },
