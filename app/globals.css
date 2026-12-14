@@ -5,6 +5,9 @@
      gated behind prefers-color-scheme. */
   --background: #0a0a0f;
   --foreground: #ffffff;
+  /* Blind slats on the appointment form (light tint for the dark theme;
+     a light theme would use rgba(0, 0, 0, 0.08)). */
+  --slat-color: rgba(255, 255, 255, 0.08);
   /* Native UI (select popups, scrollbars, autofill) renders dark too. */
   color-scheme: dark;
 }
@@ -246,6 +249,108 @@ select option[value=""]:checked {
   animation-delay: 300ms;
   animation-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1);
   animation-fill-mode: forwards;
+}
+
+/* Appointment form blind roll — components/ui/AppointmentForm.tsx.
+   On a successful submit the form rolls up like a blind (bottom edge
+   rising), showing faint slats while it moves; the confirmation then
+   fades in on the same grid cell and the tick draws itself. Written by
+   hand for the same reason as the icon animations above (cubic-bezier
+   inside Tailwind brackets generates nothing). */
+.appointment-stack {
+  display: grid;
+}
+
+.appointment-stack > * {
+  grid-area: 1 / 1;
+}
+
+.appointment-form {
+  position: relative;
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 0.7s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* Slats: 10px band + 2px gap. The site is dark-only, so the band is a
+   light tint (the 8% black of a light theme would vanish on #0a0a0f);
+   the 2px gaps read as the joints between slats. */
+.appointment-form::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    var(--slat-color) 0 10px,
+    transparent 10px 12px
+  );
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.appointment-form.is-rolled {
+  clip-path: inset(0 0 100% 0);
+}
+
+.appointment-form.is-rolled::after {
+  opacity: 1;
+}
+
+/* The slot covers the form's cell from the start (for aria-live) —
+   it must not swallow clicks on the fields underneath. */
+.appointment-confirmation-slot {
+  pointer-events: none;
+}
+
+.appointment-confirmation {
+  height: 100%;
+  pointer-events: auto;
+  animation: appointment-confirm-in 0.45s ease-out 0.45s both;
+}
+
+@keyframes appointment-confirm-in {
+  from {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+}
+
+.appointment-check-path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: appointment-check-draw 0.5s cubic-bezier(0.65, 0, 0.35, 1) 0.9s forwards;
+}
+
+@keyframes appointment-check-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .appointment-form,
+  .appointment-form::after {
+    transition: none;
+  }
+
+  .appointment-form.is-rolled::after {
+    opacity: 0;
+  }
+
+  .appointment-confirmation {
+    animation: none;
+  }
+
+  .appointment-check-path {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
 }
 
 /* Floating WhatsApp bubble — subtle idle pulse so it doesn't disappear

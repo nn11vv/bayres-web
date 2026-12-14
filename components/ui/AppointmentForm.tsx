@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState, type FormEvent } from "react";
+import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
 import type { Locale, ServiceContent } from "@/lib/types";
 import { isServiceAvailable } from "@/lib/constants";
@@ -34,7 +34,8 @@ const LABELS: Record<Locale, Record<string, string>> = {
     description: "Cuéntanos más (opcional)",
     submit: "Enviar solicitud",
     submitting: "Enviando…",
-    success: "Recibido. Te contactamos por WhatsApp para confirmar la visita.",
+    successTitle: "¡Solicitud enviada!",
+    successText: "Te respondemos a la brevedad.",
     error: "No se pudo enviar. Prueba de nuevo o escríbenos por WhatsApp.",
   },
   en: {
@@ -47,7 +48,8 @@ const LABELS: Record<Locale, Record<string, string>> = {
     description: "Tell us more (optional)",
     submit: "Send request",
     submitting: "Sending…",
-    success: "Got it. We'll contact you on WhatsApp to confirm the visit.",
+    successTitle: "Request sent!",
+    successText: "We'll get back to you shortly.",
     error: "Couldn't send it. Try again or message us on WhatsApp.",
   },
 };
@@ -84,6 +86,7 @@ export default function AppointmentForm({
   const uid = useId();
   const fieldId = (field: string) => `${uid}-${field}`;
   const [status, setStatus] = useState<FormStatus>("idle");
+  const confirmationRef = useRef<HTMLDivElement>(null);
   const bookableServices = services.filter((service) => isServiceAvailable(service.slug));
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -123,89 +126,138 @@ export default function AppointmentForm({
     }
   }
 
-  if (status === "success") {
-    return <p className="text-sm text-primary-bright">{labels.success}</p>;
-  }
+  const isSuccess = status === "success";
 
+  // The form goes inert on success, which drops focus from the submit
+  // button: hand it to the confirmation so keyboard users aren't sent
+  // back to the top of the page.
+  useEffect(() => {
+    if (isSuccess) confirmationRef.current?.focus({ preventScroll: true });
+  }, [isSuccess]);
+
+  // Form and confirmation share one grid cell (styles in globals.css,
+  // "Appointment form blind roll"), so the card keeps the form's height
+  // and nothing jumps when the form rolls up.
   return (
-    <form onSubmit={handleSubmit} className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-      <div className="sm:col-span-1">
-        <label htmlFor={fieldId("name")} className={labelClass}>
-          {labels.name}
-        </label>
-        <input id={fieldId("name")} name="name" type="text" required className={fieldClass} />
-      </div>
-
-      <div className="sm:col-span-1">
-        <label htmlFor={fieldId("phone")} className={labelClass}>
-          {labels.phone}
-        </label>
-        <input id={fieldId("phone")} name="phone" type="tel" required className={fieldClass} />
-      </div>
-
-      <div className="sm:col-span-1">
-        <label htmlFor={fieldId("service")} className={labelClass}>
-          {labels.service}
-        </label>
-        <select id={fieldId("service")} name="service" required defaultValue="" className={fieldClass}>
-          <option value="" disabled>
-            {labels.servicePlaceholder}
-          </option>
-          {bookableServices.map((service) => (
-            <option key={service.slug} value={service.slug}>
-              {service.title}
-            </option>
-          ))}
-        </select>
-      </div>
-
-      <div className="sm:col-span-1">
-        <label htmlFor={fieldId("time")} className={labelClass}>
-          {labels.time}
-        </label>
-        <select id={fieldId("time")} name="time" required defaultValue="" className={fieldClass}>
-          <option value="" disabled>
-            {labels.timePlaceholder}
-          </option>
-          {TIME_SLOTS[locale].map((slot) => (
-            <option key={slot.value} value={slot.value}>
-              {slot.label}
-            </option>
-          ))}
-        </select>
-      </div>
-
-      <div className="sm:col-span-2">
-        <label htmlFor={fieldId("description")} className={labelClass}>
-          {labels.description}
-        </label>
-        <textarea id={fieldId("description")} name="description" rows={3} className={fieldClass} />
-      </div>
-
-      <div className="sm:col-span-2">
-        <button
-          type="submit"
-          disabled={status === "loading"}
-          className={cn(
-            "w-full rounded-full bg-primary px-6 py-3 text-sm font-medium text-white transition-all duration-200 hover:scale-[1.02] hover:bg-primary-bright hover:brightness-110 disabled:opacity-60 disabled:hover:scale-100",
-          )}
-        >
-          {status === "loading" ? labels.submitting : labels.submit}
-        </button>
-        {status === "error" && (
-          <p className="mt-2 text-sm text-red-400">{labels.error}</p>
+    <div className="appointment-stack">
+      <form
+        onSubmit={handleSubmit}
+        inert={isSuccess}
+        className={cn(
+          "appointment-form grid grid-cols-1 gap-4 sm:grid-cols-2",
+          isSuccess && "is-rolled",
         )}
-        <p className="mt-3 text-xs leading-relaxed text-white/50">
-          {PRIVACY_NOTICE[locale].before}{" "}
-          <Link
-            href={`/${locale}/privacidad`}
-            className="underline underline-offset-2 transition-colors hover:text-white"
+      >
+        <div className="sm:col-span-1">
+          <label htmlFor={fieldId("name")} className={labelClass}>
+            {labels.name}
+          </label>
+          <input id={fieldId("name")} name="name" type="text" required className={fieldClass} />
+        </div>
+
+        <div className="sm:col-span-1">
+          <label htmlFor={fieldId("phone")} className={labelClass}>
+            {labels.phone}
+          </label>
+          <input id={fieldId("phone")} name="phone" type="tel" required className={fieldClass} />
+        </div>
+
+        <div className="sm:col-span-1">
+          <label htmlFor={fieldId("service")} className={labelClass}>
+            {labels.service}
+          </label>
+          <select id={fieldId("service")} name="service" required defaultValue="" className={fieldClass}>
+            <option value="" disabled>
+              {labels.servicePlaceholder}
+            </option>
+            {bookableServices.map((service) => (
+              <option key={service.slug} value={service.slug}>
+                {service.title}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div className="sm:col-span-1">
+          <label htmlFor={fieldId("time")} className={labelClass}>
+            {labels.time}
+          </label>
+          <select id={fieldId("time")} name="time" required defaultValue="" className={fieldClass}>
+            <option value="" disabled>
+              {labels.timePlaceholder}
+            </option>
+            {TIME_SLOTS[locale].map((slot) => (
+              <option key={slot.value} value={slot.value}>
+                {slot.label}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div className="sm:col-span-2">
+          <label htmlFor={fieldId("description")} className={labelClass}>
+            {labels.description}
+          </label>
+          <textarea id={fieldId("description")} name="description" rows={3} className={fieldClass} />
+        </div>
+
+        <div className="sm:col-span-2">
+          <button
+            type="submit"
+            disabled={status === "loading"}
+            className={cn(
+              "w-full rounded-full bg-primary px-6 py-3 text-sm font-medium text-white transition-all duration-200 hover:scale-[1.02] hover:bg-primary-bright hover:brightness-110 disabled:opacity-60 disabled:hover:scale-100",
+            )}
           >
-            {PRIVACY_NOTICE[locale].link}
-          </Link>
-          .
-        </p>
+            {status === "loading" ? labels.submitting : labels.submit}
+          </button>
+          {status === "error" && (
+            <p className="mt-2 text-sm text-red-400">{labels.error}</p>
+          )}
+          <p className="mt-3 text-xs leading-relaxed text-white/50">
+            {PRIVACY_NOTICE[locale].before}{" "}
+            <Link
+              href={`/${locale}/privacidad`}
+              className="underline underline-offset-2 transition-colors hover:text-white"
+            >
+              {PRIVACY_NOTICE[locale].link}
+            </Link>
+            .
+          </p>
+        </div>
+      </form>
+
+      {/* Live region stays mounted so screen readers pick up the content
+          when it is inserted on success. */}
+      <div aria-live="polite" className="appointment-confirmation-slot">
+        {isSuccess && (
+          <div
+            ref={confirmationRef}
+            tabIndex={-1}
+            className="appointment-confirmation flex flex-col items-center justify-center text-center focus:outline-none"
+          >
+            <svg
+              className="appointment-check h-16 w-16 text-primary-bright"
+              viewBox="0 0 52 52"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle cx="26" cy="26" r="24" stroke="currentColor" strokeOpacity="0.25" strokeWidth="2" />
+              <path
+                className="appointment-check-path"
+                d="M15 27l7.5 7.5L37 19"
+                stroke="currentColor"
+                strokeWidth="3.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                pathLength={1}
+              />
+            </svg>
+            <p className="mt-5 font-heading text-xl text-white">{labels.successTitle}</p>
+            <p className="mt-2 text-sm text-white/70">{labels.successText}</p>
+          </div>
+        )}
       </div>
-    </form>
+    </div>
   );
 }
