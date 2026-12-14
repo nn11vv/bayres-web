@@ -300,21 +300,21 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Regular service area",
     },
     intro:
-      "Alicante city, along with Playa San Juan, is one of the areas where we see the widest variety of blinds: depending on how old the building is, we come across everything from 1970s wooden blinds to recently fitted aluminium ones. We work in private flats, but also with residents' associations deciding to renew several blinds in a building at once.\n\nThe density of blocks of flats in Alicante means urgent repairs on higher floors are one of the most common requests we get: a stuck blind on the third or fourth floor, with no service lift, is a real problem for whoever lives there, and we understand that.\n\nWe're in Alicante in around 15 minutes from Mutxamel, which lets us respond quickly to most enquiries from the city. Besides blinds, we fit a good number of fly screens in flats looking to air out the place without letting mosquitoes in, and we motorise blinds for residents who'd rather not raise and lower them by hand several times a day.\n\nIf your residents' association is thinking about renewing the blinds across the building, we also work by block, adjusting the quote when several flats need the same thing.",
+      "Alicante city, along with Playa San Juan, is one of the areas where we see the widest variety of blinds: depending on how old the building is, we come across everything from older blinds to recently fitted aluminium ones. We work in private flats, but also with residents' associations deciding to renew several blinds in a building at once.\n\nThe density of blocks of flats in Alicante means urgent repairs on higher floors are one of the most common requests we get: a stuck blind on the third or fourth floor, with no service lift, is a real problem for whoever lives there, and we understand that.\n\nWe cover Alicante from our base in Mutxamel. Besides blinds, we fit a good number of fly screens in flats looking to air out the place without letting mosquitoes in, and we motorise blinds for residents who'd rather not raise and lower them by hand several times a day.\n\nIf your residents' association is thinking about renewing the blinds across the building, we also work by block, adjusting the quote when several flats need the same thing.",
     localContext: {
       title: "What we know about Alicante",
       points: [
-        "Wide variety of blinds depending on building age: from old wooden ones to recent aluminium.",
+        "Wide variety of blinds depending on building age: from older blinds to recent aluminium.",
         "High demand for urgent repairs on higher floors with no service lift.",
         "We work with residents' associations renewing several blinds in a building at once.",
-        "We're in the city in around 15 minutes from our base in Mutxamel.",
+        "We cover the city from our base in Mutxamel.",
       ],
     },
     servicesOffered: [
       {
         icon: "🪟",
         title: "Blind repair",
-        description: "From old wooden blinds to recent aluminium — we adapt to whatever your building has.",
+        description: "From older blinds to recent aluminium — we adapt to whatever your building has.",
       },
       {
         icon: "🦟",
@@ -329,22 +329,24 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "Do you handle urgent repairs on higher floors in Alicante?",
+        question: "Do you repair blinds in upper-floor flats in Alicante?",
         answer:
-          "Yes, it's one of the most frequent requests in the city. We prioritise urgent jobs where the blind affects the home's security.",
+          "Yes. We look at the fault and the working conditions to decide how best to carry out the repair. Tell us the floor and the type of blind when you get in touch.",
       },
       {
-        question: "Do you work with residents' associations in Alicante?",
-        answer: "Yes. If several flats in a building need blinds renewed, we quote per block and adjust the price.",
+        question: "Do you work with residents' associations?",
+        answer:
+          "Yes. We can assess repairs or renewals across several homes in the same building and prepare a joint quote.",
       },
       {
-        question: "How quickly can you get to Alicante city?",
+        question: "How long does it take you to get to Alicante?",
         answer:
-          "Around 15 minutes from our base in Mutxamel, so it's usually one of the areas where we respond fastest.",
+          "It depends on the address, traffic and availability. Message us on WhatsApp and we'll confirm when we can come out.",
       },
       {
         question: "Do you repair old wooden blinds?",
-        answer: "Yes, we come across plenty of buildings in Alicante with 1970s wooden blinds and repair them regularly.",
+        answer:
+          "Yes. We carry out repairs such as replacing cords, strap winders and spindles. We don't install new wooden blinds. If the blind needs replacing, we recommend swapping it for an aluminium one.",
       },
     ],
     cta: {
@@ -521,7 +523,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "On request",
     },
     intro:
-      "Altea has a large international community and a very particular traditional architecture: houses with wooden blinds combined with more modern aluminium installations. It's a combination that takes knowing both materials well.\n\nAs with other extended areas, in Altea we take on enquiries on request, prioritising full installations or renovation projects over small one-off repairs. If you've got a traditionally built property and need to repair or replace wooden blinds, send us the details.",
+      "Altea has a large international community and a very particular traditional architecture: houses with wooden blinds alongside more modern aluminium installations. On wooden blinds we carry out repairs such as replacing cords, strap winders and spindles; we don't install new wooden blinds, and if they need replacing we recommend swapping them for aluminium.\n\nAs with other extended areas, in Altea we take on enquiries on request, prioritising full installations or renovation projects over small one-off repairs. If you've got a traditionally built property, send us the details.",
     localContext: {
       title: "What we know about Altea",
       points: [
@@ -533,8 +535,8 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     servicesOffered: [
       {
         icon: "🪟",
-        title: "Wooden & aluminium blinds",
-        description: "Repair and installation adapted to the area's traditional architecture.",
+        title: "Blind repair",
+        description: "Repairs on wooden and aluminium blinds. For replacements, we fit aluminium.",
       },
       {
         icon: "🦟",
@@ -546,7 +548,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       {
         question: "Do you work with wooden blinds in Altea?",
         answer:
-          "Yes, it's common in the area's traditional architecture. Tell us the condition of the blind and we'll work out the best solution.",
+          "Yes. We carry out repairs such as replacing cords, strap winders and spindles. We don't install new wooden blinds. If the blind needs replacing, we recommend swapping it for an aluminium one.",
       },
       {
         question: "Do you take on small jobs in Altea?",

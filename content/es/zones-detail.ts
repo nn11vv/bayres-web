@@ -311,21 +311,21 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Servicio habitual en la zona",
     },
     intro:
-      "Alicante ciudad es, junto con Playa San Juan, una de las zonas donde más variedad de persianas nos encontramos: según la antigüedad del edificio, vemos desde persianas de madera de los años setenta hasta instalaciones de aluminio recientes. Trabajamos en pisos particulares, pero también con comunidades de vecinos que deciden renovar varias persianas del edificio a la vez.\n\nLa densidad de bloques de pisos en Alicante hace que la reparación urgente en plantas altas sea de lo que más nos piden: una persiana atascada en un tercero o un cuarto piso, sin ascensor de servicio, es un problema real para quien vive ahí, y lo entendemos.\n\nLlegamos a Alicante en unos 15 minutos desde Mutxamel, lo que nos permite responder rápido a la mayoría de consultas de la ciudad. Además de persianas, en Alicante instalamos bastantes mosquiteras en pisos que buscan ventilar sin dejar entrar mosquitos, y hacemos motorización para vecinos que prefieren no depender de subir y bajar a mano varias veces al día.\n\nSi tu comunidad de vecinos está pensando en renovar las persianas del edificio, también trabajamos por bloques, ajustando el presupuesto cuando hay varias viviendas con la misma necesidad.",
+      "Alicante ciudad es, junto con Playa San Juan, una de las zonas donde más variedad de persianas nos encontramos: según la antigüedad del edificio, vemos desde persianas antiguas hasta instalaciones de aluminio recientes. Trabajamos en pisos particulares, pero también con comunidades de vecinos que deciden renovar varias persianas del edificio a la vez.\n\nLa densidad de bloques de pisos en Alicante hace que la reparación urgente en plantas altas sea de lo que más nos piden: una persiana atascada en un tercero o un cuarto piso, sin ascensor de servicio, es un problema real para quien vive ahí, y lo entendemos.\n\nAtendemos Alicante desde nuestra base en Mutxamel. Además de persianas, en Alicante instalamos bastantes mosquiteras en pisos que buscan ventilar sin dejar entrar mosquitos, y hacemos motorización para vecinos que prefieren no depender de subir y bajar a mano varias veces al día.\n\nSi tu comunidad de vecinos está pensando en renovar las persianas del edificio, también trabajamos por bloques, ajustando el presupuesto cuando hay varias viviendas con la misma necesidad.",
     localContext: {
       title: "Lo que sabemos de Alicante",
       points: [
-        "Mucha variedad de persianas según la antigüedad del edificio: desde madera antigua hasta aluminio reciente.",
+        "Mucha variedad de persianas según la antigüedad del edificio: desde persianas antiguas hasta aluminio reciente.",
         "Alta demanda de reparación urgente en pisos altos sin ascensor de servicio.",
         "Trabajamos con comunidades de vecinos que renuevan varias persianas del edificio a la vez.",
-        "Llegamos a la ciudad en unos 15 minutos desde nuestra base en Mutxamel.",
+        "Atendemos la ciudad desde nuestra base en Mutxamel.",
       ],
     },
     servicesOffered: [
       {
         icon: "🪟",
         title: "Reparación de persianas",
-        description: "De madera antigua a aluminio reciente: nos adaptamos a la persiana que tenga tu edificio.",
+        description: "De persianas antiguas a aluminio reciente: nos adaptamos a la persiana que tenga tu edificio.",
       },
       {
         icon: "🦟",
@@ -340,24 +340,24 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "¿Reparan persianas urgentes en pisos altos de Alicante?",
+        question: "¿Reparáis persianas en pisos altos de Alicante?",
         answer:
-          "Sí, es una de las consultas más frecuentes en la ciudad. Priorizamos las urgencias cuando la persiana afecta la seguridad de la vivienda.",
+          "Sí. Revisamos la avería y las condiciones del trabajo para valorar cómo realizar la reparación. Cuéntanos la altura y el tipo de persiana al hacer la consulta.",
       },
       {
-        question: "¿Trabajan con comunidades de vecinos en Alicante?",
+        question: "¿Trabajáis con comunidades de vecinos?",
         answer:
-          "Sí. Si varios vecinos del edificio necesitan renovar persianas, presupuestamos por bloque y ajustamos el precio.",
+          "Sí. Podemos valorar reparaciones o renovaciones en varias viviendas del mismo edificio y preparar un presupuesto conjunto.",
       },
       {
-        question: "¿Cuánto tardan en llegar a Alicante ciudad?",
+        question: "¿Cuánto tardáis en llegar a Alicante?",
         answer:
-          "Unos 15 minutos desde nuestra base en Mutxamel, así que suele ser una de las zonas donde respondemos más rápido.",
+          "El tiempo depende de la dirección, el tráfico y la disponibilidad. Consúltanos por WhatsApp y te confirmaremos cuándo podemos atenderte.",
       },
       {
-        question: "¿Reparan persianas de madera antiguas?",
+        question: "¿Reparáis persianas de madera antiguas?",
         answer:
-          "Sí, en Alicante nos encontramos bastantes edificios con persianas de madera de los años setenta y las reparamos habitualmente.",
+          "Sí. Realizamos reparaciones como el cambio de cuerdas, recogedores y ejes. No realizamos instalaciones nuevas de estas persianas. Si la persiana necesita renovarse, recomendamos sustituirla por una de aluminio.",
       },
     ],
     cta: {
@@ -536,7 +536,7 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
       badge: "Bajo consulta",
     },
     intro:
-      "Altea es una zona con mucho residente internacional y arquitectura tradicional muy particular: casas con persianas de madera combinadas con instalaciones más modernas de aluminio. Es una combinación que requiere conocer bien ambos materiales.\n\nComo con otras zonas ampliadas, en Altea atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional y necesitas reemplazar o reparar persianas de madera, cuéntanos el caso con detalle.",
+      "Altea es una zona con mucho residente internacional y arquitectura tradicional muy particular: casas con persianas de madera junto a instalaciones más modernas de aluminio. En las de madera hacemos reparaciones como el cambio de cuerdas, recogedores y ejes; no instalamos persianas de madera nuevas, y si hay que renovarlas recomendamos sustituirlas por aluminio.\n\nComo con otras zonas ampliadas, en Altea atendemos consultas bajo demanda, priorizando proyectos de instalación completa o reformas antes que reparaciones puntuales pequeñas. Si tienes una vivienda de arquitectura tradicional, cuéntanos el caso con detalle.",
     localContext: {
       title: "Lo que sabemos de Altea",
       points: [
@@ -548,8 +548,8 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     servicesOffered: [
       {
         icon: "🪟",
-        title: "Persianas de madera y aluminio",
-        description: "Reparación e instalación adaptada a la arquitectura tradicional de la zona.",
+        title: "Reparación de persianas",
+        description: "Reparación de persianas de madera y aluminio. Para renovar, instalamos aluminio.",
       },
       {
         icon: "🦟",
@@ -559,9 +559,9 @@ export const zonesDetail: Record<ZoneSlug, ZoneDetailContent> = {
     ],
     faq: [
       {
-        question: "¿Trabajan con persianas de madera en Altea?",
+        question: "¿Trabajáis con persianas de madera en Altea?",
         answer:
-          "Sí, es habitual en la arquitectura tradicional de la zona. Cuéntanos el estado de la persiana y evaluamos la mejor solución.",
+          "Sí. Realizamos reparaciones como el cambio de cuerdas, recogedores y ejes. No realizamos instalaciones nuevas de estas persianas. Si la persiana necesita renovarse, recomendamos sustituirla por una de aluminio.",
       },
       {
         question: "¿Van a Altea para trabajos pequeños?",
